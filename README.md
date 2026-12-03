@@ -1,4 +1,4 @@
-# ThermoScene-LWIR
+# ThermoScene
 
 **A real-time-capable facet thermal model, ray-traced 8-14 um rendering, and calibration tools for
 fitting surface properties to LWIR camera recordings.**
@@ -28,7 +28,15 @@ generic. Not affiliated with any company.
 > I specified the physics scope, the verification gates and the experiment design, and checked the
 > results; implementation was AI-assisted.
 
-## Status (v0.1.1-rc1)
+## Building visualization and P1 study (v0.1.2-rc1)
+
+- [Project scope](docs/PROJECT_SCOPE.md): staged evidence and acceptance gates.
+- [Unreal building playback](docs/BUILDING_UNREAL_PLAYBACK.md): C++ plugin source and three archived synthetic surface-temperature samples; editor build pending.
+- [Thermal Master P1 study](docs/P1_BUILDING_STUDY.md): instrument specifications, data provenance and civilian observations; no recorded measurements yet.
+
+The legacy synthetic camera field of view is not the manufacturer-listed P1 field of view; the original simulation results remain unchanged.
+
+## Prior status (v0.1.1-rc1)
 
 The verification maintenance release candidate adds five building-envelope regression cases without changing
 the physical models or existing simulation results. See [verification evidence and limitations](docs/VERIFICATION_EVIDENCE.md) and [changelog](CHANGELOG.md).

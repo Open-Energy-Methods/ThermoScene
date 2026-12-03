@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.1.2-rc1
+
+- Rename public project to ThermoScene.
+- Add building-temperature DataTable export, Python data checks and uncompiled Unreal plugin source.
+- Add P1 instrument inventory, observation template and staged project scope.
+- No changes to existing physical models or simulation results.
+
 ## 0.1.1-rc1
 
 - Add five analytical regression cases for civilian building-envelope heat transfer: conservation of

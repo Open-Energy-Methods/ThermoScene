@@ -1,0 +1,10 @@
+{
+  "FileVersion": 3,
+  "Version": 1,
+  "VersionName": "0.1.0",
+  "FriendlyName": "ThermoScene Building Playback",
+  "Description": "Civilian building-envelope surface temperature data playback.",
+  "Category": "Scientific Visualization",
+  "CanContainContent": false,
+  "Modules": [{"Name": "ThermoScenePlayback", "Type": "Runtime", "LoadingPhase": "Default"}]
+}
