@@ -28,13 +28,13 @@ generic. Not affiliated with any company.
 > I specified the physics scope, the verification gates and the experiment design, and checked the
 > results; implementation was AI-assisted.
 
-## Building visualization and P1 study (v0.1.2-rc1)
+## Building visualization and P1 study (v0.1.3-rc1)
 
 - [Project scope](docs/PROJECT_SCOPE.md): staged evidence and acceptance gates.
 - [Unreal building playback](docs/BUILDING_UNREAL_PLAYBACK.md): C++ plugin source and three archived synthetic surface-temperature samples; editor build pending.
 - [Thermal Master P1 study](docs/P1_BUILDING_STUDY.md): instrument specifications, data provenance and civilian observations; no recorded measurements yet.
 
-The legacy synthetic camera field of view is not the manufacturer-listed P1 field of view; the original simulation results remain unchanged.
+The legacy synthetic camera field of view is not the manufacturer-listed P1 field of view; the original simulation results remain unchanged. The P1 observation checker and Unreal editor automation test source have been added. Native editor execution and real observations are still pending.
 
 ## Prior status (v0.1.1-rc1)
 
@@ -152,7 +152,7 @@ thermometer readings of the water.
   a clear sky looks.
 * **Camera.** The standard thermography equation
   W = ε τ W_obj + (1 − ε) τ W_refl + (1 − τ) W_atm, inverted for the camera's settings, with NETD
-  noise. The defaults copy a Thermal Master P1: 160 × 120, 52° × 39° field of view, NETD 0.04 K.
+  noise. The legacy synthetic defaults use 160 × 120, 52° × 39° field of view and NETD 0.04 K; they are not a verified Thermal Master P1 model.
 
 ## Verification (G1-G4, G6)
 
@@ -181,7 +181,7 @@ and the C++ tests:
 | Python shadow rays, same scene (brute force, no BVH) | 214 ms per step |
 | Python reference render, 160 × 120 / 320 × 240 | 0.7 s / 3.1 s |
 
-The thermal physics fits comfortably inside a frame budget. Shadow rays and image formation are what
+The component timings depend on workload and hardware; 41 ms alone exceeds a 60 Hz frame budget (16.7 ms). Shadow rays and image formation are what
 a game engine does on the GPU. The Python renderer is the reference that an engine rendering should
 match, not the real-time path.
 

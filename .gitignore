@@ -3,3 +3,6 @@ __pycache__/
 *.pyc
 cpp/build/
 .venv/
+
+# Local observation data
+data/local/

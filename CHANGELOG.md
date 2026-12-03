@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.1.3-rc1
+
+- Add P1 civilian observation record-quality checker and nine tests.
+- Add source-only Unreal editor automation test for building playback.
+- Clarify legacy camera assumptions and component timing limits.
+- No new physics or sensor models; no new measurements or Unreal build claims.
+
 ## 0.1.2-rc1
 
 - Rename public project to ThermoScene.

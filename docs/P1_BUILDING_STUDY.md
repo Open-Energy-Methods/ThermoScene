@@ -40,3 +40,19 @@ for P-series PC analysis, but does not establish raw per-pixel export for this u
   the geometry, material properties and boundary conditions differ.
 - Share only anonymized measurement data and permitted images. Do not commit raw
   images of identifiable people, addresses, or private interiors.
+
+## Record-quality gate (v0.1.3-rc1)
+
+Make a local copy of the template and enter actual observations. Run:
+
+```sh
+python scripts/check_p1_observations.py data/local/observations.csv --output data/local/observation_audit.json
+```
+
+The checker rejects malformed records, absent required metadata, timestamps
+without timezone, invalid numerical fields and duplicate observation keys. An
+empty template exits nonzero; rows with and without contact references are counted
+separately. A successful record-quality gate does not validate instrument accuracy,
+verify file contents or establish agreement with a physical model. Raw data and
+identifiable imagery belong in a private local folder, not in Git. Synthetic test
+fixtures are used only for automated checker tests.

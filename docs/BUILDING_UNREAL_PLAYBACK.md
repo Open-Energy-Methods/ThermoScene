@@ -47,3 +47,20 @@ Native UE build, Blueprint level, materials, legends, and recordings are local
 acceptance tasks, not supplied assets. No `.uasset` or `.umap` files are shipped.
 For a later full-day building display, save the original simulation time series
 from the Python model, including its timestamps; do not synthesize missing hours.
+
+## Native automation acceptance (v0.1.3-rc1)
+
+The plugin now contains an editor automation test named
+`ThermoScene.Building.PlaybackValues`. After a successful local development-editor
+build, open Tools > Test Automation (menu location varies by UE version), select
+that test, run it, and save the result and engine version. It constructs a
+transient DataTable from the archived values, tests out-of-order insertion,
+endpoints, interpolation and invalid inputs. It does not import the CSV asset or
+verify the level/material setup; perform those checks separately. Source has not
+been compiled against Unreal here. References: Epic's [C++ automation tests](https://dev.epicgames.com/documentation/unreal-engine/write-cplusplus-tests-in-unreal-engine)
+and [UDataTable::AddRow](https://dev.epicgames.com/documentation/unreal-engine/API/Runtime/Engine/UDataTable/AddRow).
+
+Record the following in a local acceptance log: engine version, OS, compiler,
+Git commit, build success/warnings, automation test result, DataTable import
+result, three numerical spot checks and fixed legend range. Keep the gate open
+until editor evidence exists. No thermal sensor rendering is tested here.

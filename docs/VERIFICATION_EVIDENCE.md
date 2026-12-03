@@ -53,3 +53,19 @@ ctest --test-dir cpp/build -C Release --output-on-failure
 The full test collection contains 39 Python cases after adding five new cases. A collection count
 is not a passing count. Actual test execution should be reported with the software environment and
 observed outcome.
+
+## v0.1.3-rc1 execution record
+
+Local environment: Python 3.13.5, NumPy 2.3.5, SciPy 1.17.0, Numba 0.65.1,
+pytest 9.0.2, GNU C++ 14.2.0. `pvlib` is absent locally; full solar-reference
+acceptance therefore remains open. Test collection: 50 cases.
+
+- Focused run (`tests/test_p1_observation_audit.py`, `tests/test_building_playback_data.py`,
+  `tests/test_building_envelope.py`, `tests/test_thermal.py`): 20 passed.
+- Standalone C++ Release build and CTest: 1/1 passed.
+- Full baseline Python run: stopped while still executing; not a passing claim.
+- Unreal editor automation: source added, not built or run.
+- P1 measurement records: none collected. Checker tests use synthetic fixtures.
+
+The release remains a release candidate. No physics or rendering implementation
+has changed in this revision.
