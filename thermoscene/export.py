@@ -47,7 +47,7 @@ def write_atlas(frames_K, path):
     from PIL import Image
     arr = np.clip((np.asarray(frames_K) - T_MIN) / (T_MAX - T_MIN), 0, 1)
     img = np.round(arr * 65535).astype(np.uint16)
-    Image.fromarray(img, mode="I;16").save(path)
+    Image.fromarray(img).save(path)          # uint16 2-D array -> 16-bit greyscale PNG
 
 
 def read_atlas(path):
@@ -60,7 +60,7 @@ def write_colormap(path, name="inferno"):
     import matplotlib
     from PIL import Image
     rgb = (matplotlib.colormaps[name](np.linspace(0, 1, 256))[:, :3] * 255).round().astype(np.uint8)
-    Image.fromarray(rgb[None, :, :], mode="RGB").save(path)
+    Image.fromarray(rgb[None, :, :]).save(path)
 
 
 def export(out_dir, mesh, frames_K, frame_times, cameras=None, display_range_C=(0.0, 70.0)):

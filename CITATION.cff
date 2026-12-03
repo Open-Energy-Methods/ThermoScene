@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "ThermoScene-LWIR: real-time facet thermal model and ray-traced LWIR rendering with camera calibration tools"
+version: 0.1.0
+date-released: 2026-12-03
+license: MIT
+authors:
+  - family-names: Sivaprasadan
+    given-names: Abhijith
+    orcid: "https://orcid.org/0009-0009-8429-1266"

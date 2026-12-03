@@ -1,0 +1,102 @@
+{
+  "radiometry": {
+    "band_vs_exact_series_max_rel": 4.551914400963142e-15,
+    "whole_spectrum_vs_stefan_boltzmann_rel": -2.091660178393795e-13,
+    "inversion_max_error_K": 0.0,
+    "lookup_table_max_rel": 3.7799391343629196e-06
+  },
+  "sun": {
+    "max_angle_vs_nrel_spa_deg": 0.014897828746423274,
+    "samples": 3149,
+    "sites": 5
+  },
+  "wall": {
+    "cases": "(segments, dt) = (10, 60 s), (20, 30 s), (40, 15 s), (80, 7.5 s)",
+    "max_error_K": [
+      0.11211896190292236,
+      0.05497194297640817,
+      0.027218166582031245,
+      0.013542600727532772
+    ],
+    "observed_order": [
+      1.0282629145267457,
+      1.0141255820949222,
+      1.0070650686904137
+    ]
+  },
+  "view_factors": [
+    {
+      "X": 1.0,
+      "Y": 1.0,
+      "L": 1.0,
+      "analytic": 0.19982489569838746,
+      "ray_traced": 0.19945703125,
+      "rel_diff": -0.001840934019266105
+    },
+    {
+      "X": 2.0,
+      "Y": 1.0,
+      "L": 0.5,
+      "analytic": 0.5089886690414376,
+      "ray_traced": 0.5085859375,
+      "rel_diff": -0.0007912387169560775
+    },
+    {
+      "X": 1.0,
+      "Y": 3.0,
+      "L": 2.0,
+      "analytic": 0.14641457793119683,
+      "ray_traced": 0.14614921875,
+      "rel_diff": -0.0018123822432594139
+    }
+  ],
+  "cavity": {
+    "eps": 0.3,
+    "specular": 1.0,
+    "rows": [
+      {
+        "depth": 0,
+        "deficit_rel": -0.18138224850501106,
+        "predicted_rel": -0.18138236166109614,
+        "max_abs_rel_error_vs_prediction": 1.1315608513067829e-07
+      },
+      {
+        "depth": 1,
+        "deficit_rel": -0.1269675073911044,
+        "predicted_rel": -0.1269676531627673,
+        "max_abs_rel_error_vs_prediction": 1.4577166275030103e-07
+      },
+      {
+        "depth": 2,
+        "deficit_rel": -0.08887718861137017,
+        "predicted_rel": -0.08887735721393711,
+        "max_abs_rel_error_vs_prediction": 1.6860256692194343e-07
+      },
+      {
+        "depth": 4,
+        "deficit_rel": -0.043549709263486336,
+        "predicted_rel": -0.04354990503482918,
+        "max_abs_rel_error_vs_prediction": 1.9577134305782632e-07
+      },
+      {
+        "depth": 8,
+        "deficit_rel": -0.010456116591596176,
+        "predicted_rel": -0.010456332198862484,
+        "max_abs_rel_error_vs_prediction": 2.156072666175733e-07
+      }
+    ]
+  },
+  "car_scene_costs": {
+    "facets": 1946,
+    "view_rays_per_facet": 96,
+    "scene_build_s": 5.508354902267456,
+    "shadow_rays_ms": 214.29705619812012,
+    "longwave_and_solar_inputs_ms": 1.7762184143066406,
+    "thermal_solve_ms": 2.0081281661987305,
+    "energy_residual_rel_max": 1.2856569962567703e-11,
+    "render_s": {
+      "160x120": 0.6774013042449951,
+      "320x240": 3.0637693405151367
+    }
+  }
+}

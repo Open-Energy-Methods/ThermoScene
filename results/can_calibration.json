@@ -1,0 +1,73 @@
+{
+  "setup": {
+    "T_room": 295.15,
+    "T_water0": 333.15,
+    "camera_offset_K": 1.0,
+    "netd_K": 0.04,
+    "frames": 81,
+    "duration_s": 2400.0
+  },
+  "E1_tape_reference": {
+    "eps_median": 0.08092015963355723,
+    "eps_ci95": [
+      0.03116695383399108,
+      0.125627220236237
+    ],
+    "eps_sd": 0.02414228426397768,
+    "T_surface_median": 330.69364446077293,
+    "true_eps": 0.05,
+    "readings": {
+      "tape": 330.6854103959713,
+      "metal": 298.9140892597359,
+      "n_tape_px": 776,
+      "n_metal_px": 1550
+    }
+  },
+  "E2_cooling_fit": {
+    "area_weighted_eps_of_full_model": 0.3237642585551331,
+    "posteriors": {
+      "camera only": {
+        "m_h_mean": 0.9833132602161359,
+        "m_h_sd": 0.21108845339648868,
+        "eps_mean": 0.2707155971973043,
+        "eps_sd": 0.17878457842085096,
+        "corr": -0.9999200672264184
+      },
+      "thermometer only": {
+        "m_h_mean": 0.9575665834124071,
+        "m_h_sd": 0.264607019782891,
+        "eps_mean": 0.3886389650722474,
+        "eps_sd": 0.23213015518113614,
+        "corr": -0.9934746081944569
+      },
+      "camera + thermometer": {
+        "m_h_mean": 1.1444098578674946,
+        "m_h_sd": 0.1354336738712049,
+        "eps_mean": 0.1349952020510652,
+        "eps_sd": 0.11465662952989811,
+        "corr": -0.9998029412782277
+      },
+      "camera + thermometer, 0.15 K model allowance": {
+        "m_h_mean": 1.1150162755241804,
+        "m_h_sd": 0.17677170308384976,
+        "eps_mean": 0.1685895135271791,
+        "eps_sd": 0.1500909197088116,
+        "corr": -0.9984482575533115
+      }
+    },
+    "m_h_given_E1_emissivity": {
+      "m_h_mean": 0.9075972803716912,
+      "m_h_sd": 0.021699990640930707,
+      "m_h_ci95": [
+        0.8610874139015116,
+        0.9470560498550264
+      ],
+      "eps_from_E1": "metal emissivity distribution from E1, tape 0.95",
+      "model_allowance_K": 0.15
+    },
+    "fit_from_s": 120.0,
+    "note": "m_h = 1 means the natural-convection correlations used by the full model; the lumped fit is a reduced model of the full one, so exact recovery is not expected"
+  },
+  "water_drop_K": 11.656611505360218,
+  "tape_reading_minus_water_K_at_end": -0.16098675760292736
+}

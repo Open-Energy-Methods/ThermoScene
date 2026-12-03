@@ -76,6 +76,14 @@ def environment_radiance(scene, T_air, sky, band=DEFAULT_BAND):
     return L.mean(axis=1)
 
 
+def far_field_brightness(scene, mask, T_air, sky, band=DEFAULT_BAND):
+    """Band brightness temperature of the mean radiance leaving the facets in `mask`
+    (emitted plus diffusely reflected). Use it as the rendered far-field ground beyond the mesh,
+    so the horizon looks like the open ground it stands in for, not like a blackbody."""
+    L = scene.eps_band * band.radiance(scene.T) + (1 - scene.eps_band) * environment_radiance(scene, T_air, sky, band)
+    return float(band.temperature(np.mean(L[mask])))
+
+
 def render(scene, camera, T_air, sky=None, depth=3, beta=0.0, band=DEFAULT_BAND, rng=None):
     """Return dict with band radiance image L (W m^-2 sr^-1), apparent temperature image (K, as the
     camera would report with its emissivity / reflected-temperature settings), facet-id image and

@@ -1,0 +1,39 @@
+{
+  "facets": 1946,
+  "frames": 9,
+  "frame_times": [
+    "07:00",
+    "08:00",
+    "09:00",
+    "10:00",
+    "11:00",
+    "12:00",
+    "13:00",
+    "14:00",
+    "15:00"
+  ],
+  "atlas_T_min_K": 233.15,
+  "atlas_T_max_K": 373.15,
+  "display_range_C": [
+    0.0,
+    70.0
+  ],
+  "decode": "T_K = T_min + value * (T_max - T_min), value in 0..1 (16-bit, linear, not sRGB)",
+  "sample_uv": "u from the mesh texture coordinate; v = (frame + 0.5) / frames",
+  "axes": "scene x = east, y = north, z = up, metres; Unreal: X = 100 x, Y = -100 y, Z = 100 z (cm, left-handed); confirm orientation against the reference renders after import",
+  "cameras": {
+    "reference": {
+      "position": [
+        7.2,
+        -5.6,
+        3.1
+      ],
+      "target": [
+        0.0,
+        0.0,
+        0.75
+      ],
+      "hfov_deg": 52.0
+    }
+  }
+}

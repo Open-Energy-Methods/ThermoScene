@@ -1,0 +1,16 @@
+# camera_eps_setting = 0.95
+# refl_C = 
+# room_C = 
+# water_kg = 
+# can_radius_m = 
+# can_height_m = 
+# tape_fraction = 
+# camera_offset_sd_K = 1.0
+# noise_sd_K = 0.05
+# thermometer_sd_K = 0.3
+# model_allowance_K = 0.15
+# settle_s = 120
+t_s,tape_C,metal_C,thermometer_C
+0,,,
+30,,,
+60,,,

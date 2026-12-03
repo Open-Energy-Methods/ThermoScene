@@ -1,0 +1,67 @@
+{
+  "facets": 1944,
+  "steps": 2160,
+  "step_s": 120.0,
+  "wall_clock_s": 371.4339325428009,
+  "mean_step_ms": 171.9601539550004,
+  "speed_up_vs_real_time": 697.836081441299,
+  "surface_C": {
+    "9.0": {
+      "east wall": 35.4,
+      "south wall": 20.01,
+      "west wall": 19.58,
+      "north wall": 19.6,
+      "roof": 41.63,
+      "open ground": 29.7,
+      "air": 16.95
+    },
+    "13.0": {
+      "east wall": 35.97,
+      "south wall": 38.12,
+      "west wall": 24.73,
+      "north wall": 24.06,
+      "roof": 64.86,
+      "open ground": 49.64,
+      "air": 22.17
+    },
+    "18.0": {
+      "east wall": 30.72,
+      "south wall": 36.58,
+      "west wall": 43.26,
+      "north wall": 25.83,
+      "roof": 47.64,
+      "open ground": 45.34,
+      "air": 21.28
+    }
+  },
+  "peak_C": {
+    "east wall": [
+      38.66,
+      11.0
+    ],
+    "south wall": [
+      42.19,
+      15.333333333333334
+    ],
+    "west wall": [
+      43.93,
+      19.0
+    ],
+    "north wall": [
+      27.33,
+      20.666666666666668
+    ],
+    "roof": [
+      65.61,
+      14.0
+    ],
+    "open ground": [
+      52.44,
+      15.0
+    ],
+    "air": [
+      23.0,
+      15.0
+    ]
+  }
+}
