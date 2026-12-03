@@ -1,0 +1,23 @@
+cmake_minimum_required(VERSION 3.16)
+project(thermoscene_core CXX)
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+if(NOT CMAKE_BUILD_TYPE)
+  set(CMAKE_BUILD_TYPE Release)
+endif()
+
+add_library(thermoscene_core INTERFACE)
+target_include_directories(thermoscene_core INTERFACE ${CMAKE_CURRENT_SOURCE_DIR}/include)
+
+enable_testing()
+add_executable(test_core tests/test_core.cpp)
+target_link_libraries(test_core PRIVATE thermoscene_core)
+if(MSVC)
+  target_compile_options(test_core PRIVATE /W4)
+else()
+  target_compile_options(test_core PRIVATE -Wall -Wextra -Wpedantic)
+endif()
+add_test(NAME core COMMAND test_core ${CMAKE_CURRENT_SOURCE_DIR}/tests/golden_case.txt)
+
+add_executable(bench_core tests/bench_core.cpp)
+target_link_libraries(bench_core PRIVATE thermoscene_core)
