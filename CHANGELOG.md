@@ -1,0 +1,14 @@
+# Changelog
+
+## 0.1.1-rc1
+
+- Add five analytical regression cases for civilian building-envelope heat transfer: conservation of
+  layer heat capacity and resistance across three discretisations, zero-gradient equilibrium,
+  and insulated thermal mass with prescribed heat input.
+- Document the boundary between numerical verification, synthetic examples, component benchmarks,
+  and experimental validation in `docs/VERIFICATION_EVIDENCE.md`.
+- No changes to the thermal solver, scene rendering, camera model, or existing simulation results.
+
+## 0.1.0
+
+- Initial thermal model, synthetic demos, calibration study, C++ core and engine export.

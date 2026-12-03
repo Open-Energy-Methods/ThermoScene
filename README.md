@@ -28,7 +28,10 @@ generic. Not affiliated with any company.
 > I specified the physics scope, the verification gates and the experiment design, and checked the
 > results; implementation was AI-assisted.
 
-## Status (v0.1.0)
+## Status (v0.1.1-rc1)
+
+The verification maintenance release candidate adds five building-envelope regression cases without changing
+the physical models or existing simulation results. See [verification evidence and limitations](docs/VERIFICATION_EVIDENCE.md) and [changelog](CHANGELOG.md).
 
 | Gate | Requirement | Status |
 |---|---|---|
@@ -223,7 +226,7 @@ thermoscene/
   export.py       game-engine export (OBJ, 16-bit atlas, palette)
 cpp/              header-only C++17 core, tests, benchmark
 scripts/          verification, demos, export, fitting real recordings
-docs/             EXPERIMENTS.md, UNREAL.md
+docs/             EXPERIMENTS.md, UNREAL.md, VERIFICATION_EVIDENCE.md
 data/templates/   CSV template for recordings
 results/          JSON records and figures from the scripts
 exports/car/      ready-made Unreal playback assets (OBJ, atlas, palette, reference renders)

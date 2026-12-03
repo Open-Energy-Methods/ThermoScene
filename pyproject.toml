@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "thermoscene"
-version = "0.1.0"
+version = "0.1.1rc1"
 description = "Real-time facet thermal model and ray-traced LWIR rendering, with camera calibration tools"
 requires-python = ">=3.10"
 dependencies = ["numpy>=1.26", "scipy>=1.11", "numba>=0.59", "matplotlib>=3.8"]
