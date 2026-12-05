@@ -1,66 +1,57 @@
-# Unreal Engine building temperature demonstrator
+# ThermoScene building demonstrator
 
-Status: source and CSV ready; Unreal Editor compilation and execution pending.
-This is a scientific visualization of physical mean surface temperatures, not a
-thermal-camera renderer or a live solver. Data are three archived synthetic
-samples (09:00, 13:00, 18:00), not a 24-hour record. Linear interpolation is a
-display convenience, not new physical results.
+Open the saved building level to explore three precomputed, synthetic samples of building-envelope temperatures. Each wall and the roof has a separate material instance. The Level Blueprint samples the imported DataTable and sets material parameters during playback.
 
-## Local setup
+| Key | Sample hour | Reference value from the CSV |
+| --- | --- | --- |
+| 1 | 09:00 | East wall 35.40 °C |
+| 2 | 13:00 | Roof 64.86 °C |
+| 3 | 18:00 | West wall 43.26 °C |
 
-1. Confirm UE 5 version. Install its supported Visual Studio C++ toolchain if not
-   already available. Create a blank C++ project named `ThermoSceneBuilding`.
-   See https://dev.epicgames.com/documentation/en-us/unreal-engine/unreal-engine-cpp-quick-start .
-2. Close the editor. Copy `unreal/Plugins/ThermoScenePlayback/` into the project's
-   `Plugins/` folder. Reopen/build the project, enable the plugin if necessary,
-   and restart. Save the build log and engine version.
-3. Import `unreal/Data/BuildingSamples.csv` as a DataTable, selecting
-   `BuildingTemperatureRow` as the row structure. See Epic's documentation:
-   https://dev.epicgames.com/documentation/unreal-engine/data-driven-gameplay-elements?lang=en-US .
-4. Place five separate cube meshes as four walls and a roof, and a ground plane.
-   Label each by its orientation; this is schematic geometry, not a replica.
-5. Create a simple Unlit material with scalar `TemperatureC` and a fixed,
-   documented colour ramp (e.g. 0–70 °C). Create a dynamic material instance
-   for each surface. In a Blueprint, call `Sample Building Temperature` with
-   the imported DataTable and a selectable hour. On success, use the matching
-   output for each surface's material parameter. On failure, show an unavailable
-   message rather than inventing values. Display numeric values and units alongside
-   the colours. Keep display range fixed across the sequence.
-6. Record 09:00, 13:00 and 18:00 screenshots, plus a short animation if desired.
-   Explicitly label the source as synthetic and interpolated frames as such.
+Values between archived hours are linearly interpolated for display. The project plays archived output from the building simulation. The dashboard widget and its `UpdateDashboard` function are under development. Thermal Master P1 experimental validation is outstanding.
 
-## Acceptance checks (to perform in UE)
+## Build and launch on Windows
 
-| Check | Expected |
-|---|---|
-| 09:00 east wall | 35.40 °C |
-| 13:00 roof | 64.86 °C |
-| 18:00 west wall | 43.26 °C |
-| 11:00 east wall | 35.685 °C (linear interpolation only) |
-| 08:00 and 19:00 | Function returns false |
-| Missing/wrong DataTable | Function returns false |
-| Editor build | No errors; record warnings and UE version |
+1. Install Unreal Engine 5.8.4 and Visual Studio with Game development with C++, MSVC and the Windows SDK.
+2. From the repository root, run `git lfs pull` before opening the project. Unreal requires the full binary packages.
+3. Build the `MyProjectEditor` target for Win64 Development. Set `$engine` to the installation directory containing the engine’s `Engine` subdirectory. Run the following PowerShell commands from the repository’s `unreal/` directory.
 
-## Remaining work
+```powershell
+$project = (Resolve-Path .\MyProject.uproject).Path
+& "$engine\Engine\Build\BatchFiles\Build.bat" MyProjectEditor Win64 Development "-Project=$project" -WaitMutex
+& "$engine\Engine\Binaries\Win64\UnrealEditor.exe" $project /Game/ThermoScene/Maps/L_BuildingThermalLab
+```
 
-Native UE build, Blueprint level, materials, legends, and recordings are local
-acceptance tasks, not supplied assets. No `.uasset` or `.umap` files are shipped.
-For a later full-day building display, save the original simulation time series
-from the Python model, including its timestamps; do not synthesize missing hours.
+Launching the editor executable directly also works on machines where the project’s engine association is unregistered. In the editor, click Play, focus the game viewport and press 1, 2 or 3. The in-editor automation test is named `ThermoScene.Building.PlaybackValues`.
 
-## Native automation acceptance (v0.1.3-rc1)
+## Project files
 
-The plugin now contains an editor automation test named
-`ThermoScene.Building.PlaybackValues`. After a successful local development-editor
-build, open Tools > Test Automation (menu location varies by UE version), select
-that test, run it, and save the result and engine version. It constructs a
-transient DataTable from the archived values, tests out-of-order insertion,
-endpoints, interpolation and invalid inputs. It does not import the CSV asset or
-verify the level/material setup; perform those checks separately. Source has not
-been compiled against Unreal here. References: Epic's [C++ automation tests](https://dev.epicgames.com/documentation/unreal-engine/write-cplusplus-tests-in-unreal-engine)
-and [UDataTable::AddRow](https://dev.epicgames.com/documentation/unreal-engine/API/Runtime/Engine/UDataTable/AddRow).
+| Path | Contents |
+| --- | --- |
+| `MyProject.uproject`, `Source/` | Project descriptor, build targets and the MyProject C++ module |
+| `Config/` | Engine, editor, game and input defaults |
+| `Content/ThermoScene/Maps/` | Saved building level and Level Blueprint |
+| `Content/ThermoScene/Data/`, `Data/` | Imported DataTable and source CSV |
+| `Content/ThermoScene/Materials/` | Temperature material and five surface instances |
+| `Content/ThermoScene/UI/` | Dashboard widget |
+| `Plugins/ThermoScenePlayback/` | Sampling library and its Unreal automation test |
 
-Record the following in a local acceptance log: engine version, OS, compiler,
-Git commit, build success/warnings, automation test result, DataTable import
-result, three numerical spot checks and fixed legend range. Keep the gate open
-until editor evidence exists. No thermal sensor rendering is tested here.
+## Verification coverage
+
+On 5 December 2026 the consolidated editor target built on Windows 11 with Unreal Engine 5.8.4, Visual Studio 2026, MSVC 14.44 and SDK 10.0.22621. The engine loaded all nine project packages and their direct project and engine asset references. The level contained the north, south, east and west walls and roof. The three saved DataTable rows matched the CSV across every numeric field.
+
+| Headless game input | Roof temperature reported by the Level Blueprint |
+| --- | ---: |
+| 1 (09:00) | 41.63 °C |
+| 2 (13:00) | 64.86 °C |
+| 3 (18:00) | 47.64 °C |
+
+The check injected the named keys through Unreal’s input system in separate game sessions and read the Blueprint output after startup. The existing editor automation test, `ThermoScene.Building.PlaybackValues`, passed.
+
+The numerical automation test builds an in-memory table and exercises the three archived hours, 11:00 interpolation, duplicate times, a missing table and out-of-range hours. The level uses the saved DataTable. Check its rows against the CSV and exercise the level’s key bindings independently of the plugin test.
+
+Visual acceptance remains open for viewport colours, dashboard text and units, the fixed display range and the three reference screenshots. The dashboard needs an automated widget-update test. Experimental acceptance requires timestamped Thermal Master P1 observations and an independent temperature reference.
+
+## Asset provenance
+
+The level uses built-in Unreal assets from the locally installed engine. Keep Epic’s notices in the generated project module and targets. Epic’s terms govern its template material. [Unreal Engine EULA, sections 1 and 5(b)](https://www.unrealengine.com/eula/unreal)

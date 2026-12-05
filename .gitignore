@@ -6,3 +6,30 @@ cpp/build/
 
 # Local observation data
 data/local/
+
+# Unreal and Visual Studio generated files
+Binaries/
+Intermediate/
+DerivedDataCache/
+Saved/
+.vs/
+*.sln
+*.slnx
+*.suo
+*.user
+*.VC.db
+*.pdb
+*.dmp
+*.log
+
+# Local Python and native build outputs
+.ruff_cache/
+.mypy_cache/
+*.pyo
+*.egg-info/
+venv/
+build/
+dist/
+*.o
+*.dll
+*.exe

@@ -18,23 +18,27 @@ settings. This repository builds that chain end to end and checks each link:
    display for its emissivity and reflected-temperature settings, with NETD noise.
 4. **Calibration:** tools fit band emissivity and convection to camera readings, with uncertainty and
    identifiability made explicit.
-5. **Engine path:** a header-only C++ port of the thermal step for game engines, and an export for
-   Unreal Engine playback.
+5. **Engine path:** a header-only C++ port of the thermal step for game engines, and a playable
+   Unreal building-envelope demonstrator.
 
-It is a research prototype. **All results below are from synthetic scenes;** real recordings with a
-Thermal Master P1 and the Unreal stages are the next steps (see Status). Geometry is deliberately
+It is a research prototype. **All results below are from synthetic scenes;** experimental validation with a
+Thermal Master P1 is outstanding. Geometry is deliberately
 generic. Not affiliated with any company.
 
 > I specified the physics scope, the verification gates and the experiment design, and checked the
 > results; implementation was AI-assisted.
 
-## Building visualization and P1 study (v0.1.3-rc1)
+## Run the building demonstrator
 
-- [Project scope](docs/PROJECT_SCOPE.md): staged evidence and acceptance gates.
-- [Unreal building playback](docs/BUILDING_UNREAL_PLAYBACK.md): C++ plugin source and three archived synthetic surface-temperature samples; editor build pending.
-- [Thermal Master P1 study](docs/P1_BUILDING_STUDY.md): instrument specifications, data provenance and civilian observations; no recorded measurements yet.
+The Unreal project plays three precomputed, synthetic building-envelope samples. Its Level Blueprint drives the four walls and roof. Press **1** for 09:00, **2** for 13:00 and **3** for 18:00. The dashboard widget and its `UpdateDashboard` function are still under development.
 
-The legacy synthetic camera field of view is not the manufacturer-listed P1 field of view; the original simulation results remain unchanged. The P1 observation checker and Unreal editor automation test source have been added. Native editor execution and real observations are still pending.
+1. Install Git LFS, Unreal Engine 5.8.4 and Visual Studio with Game development with C++ and a Windows SDK.
+2. Run `git lfs install`, clone this repository, then run `git lfs pull` in the clone.
+3. Build `MyProjectEditor` for Win64 Development and open `unreal/MyProject.uproject`. The startup level is `L_BuildingThermalLab`. Select **Play** and focus the viewport.
+
+The playback guide includes the PowerShell build and launch commands, expected temperature readings and outstanding checks. The P1 protocol describes the measurements still needed for experimental validation. [Playback guide](docs/BUILDING_UNREAL_PLAYBACK.md) · [P1 study](docs/P1_BUILDING_STUDY.md) · [Project scope](docs/PROJECT_SCOPE.md)
+
+The 5 December 2026 Windows verification run passed all 50 Python tests (Python 3.11.9), the standalone C++ test (GCC 13.2), and the Unreal playback automation test. The consolidated Win64 editor target built with Unreal Engine 5.8.4. The saved level opened, the DataTable matched all three CSV rows, and headless key input produced the expected roof temperature at each hour. Dashboard updates, rendered colours and physical P1 measurements remain outstanding.
 
 ## Prior status (v0.1.1-rc1)
 
@@ -50,7 +54,7 @@ the physical models or existing simulation results. See [verification evidence a
 | G5 | Calibration procedure on synthetic recordings | **Done, two findings** (below) |
 | G6 | C++ core reproduces the Python model | **Passed** |
 | G7 | Real recordings with a handheld LWIR camera | **Next:** protocol and fitting script ready ([`docs/EXPERIMENTS.md`](docs/EXPERIMENTS.md)) |
-| G8 | Unreal Engine 5 playback | **Next:** export ready and tested; editor steps written ([`docs/UNREAL.md`](docs/UNREAL.md)) |
+| G8 | Unreal Engine 5 playback | Building project integrated. See [playback checks](docs/BUILDING_UNREAL_PLAYBACK.md). |
 | G9 | Live C++ coupling inside the engine | Planned |
 
 ## Results (synthetic)
@@ -232,7 +236,9 @@ thermoscene/
   scenes.py       demonstration scenes
   calibration.py  tape-reference emissivity, cooling-curve posterior
   export.py       game-engine export (OBJ, 16-bit atlas, palette)
+unreal/           MyProject.uproject, Config/, Source/, Content/ThermoScene/, Plugins/, Data/
 cpp/              header-only C++17 core, tests, benchmark
+tests/            scientific model, building export and observation-audit regressions
 scripts/          verification, demos, export, fitting real recordings
 docs/             EXPERIMENTS.md, UNREAL.md, VERIFICATION_EVIDENCE.md
 data/templates/   CSV template for recordings
