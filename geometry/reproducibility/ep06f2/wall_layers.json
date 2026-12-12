@@ -1,0 +1,334 @@
+{
+  "status": "PASS_hypothetical_wall_benchmark_not_building_validation",
+  "scope": "Civilian indoor heating-load sensitivity; no actual construction identified",
+  "target": {
+    "thickness_m": 0.3,
+    "U_W_m2K": 0.4,
+    "film_R_m2K_W_indoor_outdoor": [
+      0.13,
+      0.04
+    ]
+  },
+  "mineral_fibre_slab_reference": {
+    "k_W_mK": 0.035,
+    "rho_kg_m3": 30.0,
+    "cp_J_kgK": 1000.0,
+    "source_url": "https://help.iesve.com/ve2026/table_6_thermal_conductivity__specific_heat_capacity_and_density.htm",
+    "source_table": "Table 6, Mineral Fibre Slab",
+    "status": "scenario_only"
+  },
+  "forcing": {
+    "period_h": 24,
+    "indoor_mean_C": 20,
+    "indoor_amplitude_K": 1,
+    "outdoor_C": 0,
+    "convention": "steady periodic; exp(i omega t); indoor heat flux positive into wall"
+  },
+  "cases": {
+    "homogeneous_low": {
+      "layers_indoor_to_outdoor": [
+        {
+          "material": "lightweight_low",
+          "thickness_m": 0.3,
+          "k_W_mK": 0.13,
+          "rho_kg_m3": 481.0,
+          "cp_J_kgK": 837.0
+        }
+      ],
+      "total_thickness_m": 0.3,
+      "U_W_m2K": 0.40360136603539276,
+      "areal_capacity_J_m2K": 120779.09999999999,
+      "steady_heat_loss_W_m2_at_20K": 8.072027320707855,
+      "continuum_indoor_admittance": {
+        "real_W_m2K": 1.3212001943789642,
+        "imag_W_m2K": 0.9706427096810806,
+        "amplitude_W_m2K": 1.6394258822783185,
+        "phase_lead_deg": 36.30351181117859
+      },
+      "mesh": [
+        {
+          "cells_per_layer": 8,
+          "steady_U_error_W_m2K": 0.0,
+          "steady_flux_spread_W_m2": 7.105427357601002e-15,
+          "harmonic_energy_residual_W_m2": 4.440892098500626e-16,
+          "complex_admittance_error_W_m2K": 0.05360540800607405,
+          "real_W_m2K": 1.3432890291735229,
+          "imag_W_m2K": 0.9217998683948044,
+          "amplitude_W_m2K": 1.6291532810851852,
+          "phase_lead_deg": 34.45892704656779
+        },
+        {
+          "cells_per_layer": 16,
+          "steady_U_error_W_m2K": 1.6653345369377348e-16,
+          "steady_flux_spread_W_m2": 2.1316282072803006e-14,
+          "harmonic_energy_residual_W_m2": 7.021666937153402e-16,
+          "complex_admittance_error_W_m2K": 0.013467946549187877,
+          "real_W_m2K": 1.3272255443756988,
+          "imag_W_m2K": 0.9585977629535674,
+          "amplitude_W_m2K": 1.637204115797097,
+          "phase_lead_deg": 35.83895746111592,
+          "observed_order": 1.9928486543691541
+        },
+        {
+          "cells_per_layer": 32,
+          "steady_U_error_W_m2K": 1.1102230246251565e-16,
+          "steady_flux_spread_W_m2": 1.1901590823981678e-13,
+          "harmonic_energy_residual_W_m2": 2.7465400791133423e-15,
+          "complex_admittance_error_W_m2K": 0.0033701221817547073,
+          "real_W_m2K": 1.3227375315920271,
+          "imag_W_m2K": 0.9676436568617246,
+          "amplitude_W_m2K": 1.6388925602817592,
+          "phase_lead_deg": 36.1871956846139,
+          "observed_order": 1.9986570990946457
+        },
+        {
+          "cells_per_layer": 64,
+          "steady_U_error_W_m2K": 1.6653345369377348e-16,
+          "steady_flux_spread_W_m2": 1.8118839761882555e-13,
+          "harmonic_energy_residual_W_m2": 9.336440972175736e-15,
+          "complex_admittance_error_W_m2K": 0.0008427101879586132,
+          "real_W_m2K": 1.321586457359726,
+          "imag_W_m2K": 0.9698937361364328,
+          "amplitude_W_m2K": 1.63929394059556,
+          "phase_lead_deg": 36.27442224966883,
+          "observed_order": 1.9996924245082728
+        }
+      ]
+    },
+    "homogeneous_cast": {
+      "layers_indoor_to_outdoor": [
+        {
+          "material": "lightweight_cast",
+          "thickness_m": 0.3,
+          "k_W_mK": 0.38,
+          "rho_kg_m3": 1200.0,
+          "cp_J_kgK": 1000.0
+        }
+      ],
+      "total_thickness_m": 0.3,
+      "U_W_m2K": 1.0422380691168402,
+      "areal_capacity_J_m2K": 360000.0,
+      "steady_heat_loss_W_m2_at_20K": 20.844761382336806,
+      "continuum_indoor_admittance": {
+        "real_W_m2K": 3.2054682564663617,
+        "imag_W_m2K": 1.552879517772776,
+        "amplitude_W_m2K": 3.561805937994335,
+        "phase_lead_deg": 25.847729351811427
+      },
+      "mesh": [
+        {
+          "cells_per_layer": 8,
+          "steady_U_error_W_m2K": 2.220446049250313e-16,
+          "steady_flux_spread_W_m2": 4.618527782440651e-14,
+          "harmonic_energy_residual_W_m2": 1.790180836524724e-15,
+          "complex_admittance_error_W_m2K": 0.08727682200668917,
+          "real_W_m2K": 3.21173366513397,
+          "imag_W_m2K": 1.465827876123608,
+          "amplitude_W_m2K": 3.530422708143592,
+          "phase_lead_deg": 24.531847267324327
+        },
+        {
+          "cells_per_layer": 16,
+          "steady_U_error_W_m2K": 0.0,
+          "steady_flux_spread_W_m2": 8.171241461241152e-14,
+          "harmonic_energy_residual_W_m2": 8.005932084973442e-16,
+          "complex_admittance_error_W_m2K": 0.02197093367422795,
+          "real_W_m2K": 3.207758242220597,
+          "imag_W_m2K": 1.5310282502634822,
+          "amplitude_W_m2K": 3.5544001524362776,
+          "phase_lead_deg": 25.514637463380133,
+          "observed_order": 1.9900023903908344
+        },
+        {
+          "cells_per_layer": 32,
+          "steady_U_error_W_m2K": 2.220446049250313e-16,
+          "steady_flux_spread_W_m2": 1.2434497875801753e-13,
+          "harmonic_energy_residual_W_m2": 9.780050345373876e-15,
+          "complex_admittance_error_W_m2K": 0.005500975767452466,
+          "real_W_m2K": 3.206086556232223,
+          "imag_W_m2K": 1.5474134003395668,
+          "amplitude_W_m2K": 3.559983038948845,
+          "phase_lead_deg": 25.76421820881501,
+          "observed_order": 1.99783672682193
+        },
+        {
+          "cells_per_layer": 64,
+          "steady_U_error_W_m2K": 1.5543122344752192e-15,
+          "steady_flux_spread_W_m2": 6.323830348264892e-13,
+          "harmonic_energy_residual_W_m2": 2.3515771187863035e-14,
+          "complex_admittance_error_W_m2K": 0.0013757391886915762,
+          "real_W_m2K": 3.205625701181039,
+          "imag_W_m2K": 1.5515128175579807,
+          "amplitude_W_m2K": 3.5613520128062506,
+          "phase_lead_deg": 25.82683699554687,
+          "observed_order": 1.9994805565012612
+        }
+      ]
+    },
+    "external_insulation": {
+      "layers_indoor_to_outdoor": [
+        {
+          "material": "lightweight_cast",
+          "thickness_m": 0.24061159420289852,
+          "k_W_mK": 0.38,
+          "rho_kg_m3": 1200.0,
+          "cp_J_kgK": 1000.0
+        },
+        {
+          "material": "mineral_fibre_slab",
+          "thickness_m": 0.05938840579710146,
+          "k_W_mK": 0.035,
+          "rho_kg_m3": 30.0,
+          "cp_J_kgK": 1000.0
+        }
+      ],
+      "total_thickness_m": 0.3,
+      "U_W_m2K": 0.4,
+      "areal_capacity_J_m2K": 290515.56521739124,
+      "steady_heat_loss_W_m2_at_20K": 8.0,
+      "continuum_indoor_admittance": {
+        "real_W_m2K": 3.196454995652324,
+        "imag_W_m2K": 1.5333845296666178,
+        "amplitude_W_m2K": 3.545221101010713,
+        "phase_lead_deg": 25.627690868262373
+      },
+      "mesh": [
+        {
+          "cells_per_layer": 8,
+          "steady_U_error_W_m2K": 6.106226635438361e-16,
+          "steady_flux_spread_W_m2": 8.348877145181177e-14,
+          "harmonic_energy_residual_W_m2": 1.1957467920563633e-15,
+          "complex_admittance_error_W_m2K": 0.05581783281983291,
+          "real_W_m2K": 3.202604973775201,
+          "imag_W_m2K": 1.4779065319576976,
+          "amplitude_W_m2K": 3.5271640641247304,
+          "phase_lead_deg": 24.771912883424903
+        },
+        {
+          "cells_per_layer": 16,
+          "steady_U_error_W_m2K": 3.885780586188048e-16,
+          "steady_flux_spread_W_m2": 1.0480505352461478e-13,
+          "harmonic_energy_residual_W_m2": 3.4755478145461824e-15,
+          "complex_admittance_error_W_m2K": 0.014016700847255318,
+          "real_W_m2K": 3.198300038009659,
+          "imag_W_m2K": 1.5194897924851851,
+          "amplitude_W_m2K": 3.540899936823866,
+          "phase_lead_deg": 25.412063088422524,
+          "observed_order": 1.9935792936271886
+        },
+        {
+          "cells_per_layer": 32,
+          "steady_U_error_W_m2K": 1.8318679906315083e-15,
+          "steady_flux_spread_W_m2": 4.796163466380676e-13,
+          "harmonic_energy_residual_W_m2": 1.162292691274871e-14,
+          "complex_admittance_error_W_m2K": 0.0035077350939989797,
+          "real_W_m2K": 3.196935618575212,
+          "imag_W_m2K": 1.5299098775839386,
+          "amplitude_W_m2K": 3.5441531545411205,
+          "phase_lead_deg": 25.57368403127696,
+          "observed_order": 1.9985351139441527
+        },
+        {
+          "cells_per_layer": 64,
+          "steady_U_error_W_m2K": 2.6645352591003757e-15,
+          "steady_flux_spread_W_m2": 8.22453216642316e-13,
+          "harmonic_energy_residual_W_m2": 1.1824787332143625e-14,
+          "complex_admittance_error_W_m2K": 0.000877151017504638,
+          "real_W_m2K": 3.196576363385272,
+          "imag_W_m2K": 1.5325158158006593,
+          "amplitude_W_m2K": 3.5449548900701924,
+          "phase_lead_deg": 25.61418300079598,
+          "observed_order": 1.9996426434437697
+        }
+      ]
+    },
+    "internal_insulation": {
+      "layers_indoor_to_outdoor": [
+        {
+          "material": "mineral_fibre_slab",
+          "thickness_m": 0.05938840579710146,
+          "k_W_mK": 0.035,
+          "rho_kg_m3": 30.0,
+          "cp_J_kgK": 1000.0
+        },
+        {
+          "material": "lightweight_cast",
+          "thickness_m": 0.24061159420289852,
+          "k_W_mK": 0.38,
+          "rho_kg_m3": 1200.0,
+          "cp_J_kgK": 1000.0
+        }
+      ],
+      "total_thickness_m": 0.3,
+      "U_W_m2K": 0.4,
+      "areal_capacity_J_m2K": 290515.56521739124,
+      "steady_heat_loss_W_m2_at_20K": 8.0,
+      "continuum_indoor_admittance": {
+        "real_W_m2K": 0.5152208506954411,
+        "imag_W_m2K": 0.0723556020317749,
+        "amplitude_W_m2K": 0.5202767130448129,
+        "phase_lead_deg": 7.994114758127988
+      },
+      "mesh": [
+        {
+          "cells_per_layer": 8,
+          "steady_U_error_W_m2K": 3.3306690738754696e-16,
+          "steady_flux_spread_W_m2": 3.9968028886505635e-14,
+          "harmonic_energy_residual_W_m2": 1.6819626914145303e-15,
+          "complex_admittance_error_W_m2K": 0.0012327977475307373,
+          "real_W_m2K": 0.5144250887690274,
+          "imag_W_m2K": 0.0714140324683399,
+          "amplitude_W_m2K": 0.5193583887725419,
+          "phase_lead_deg": 7.903458781391708
+        },
+        {
+          "cells_per_layer": 16,
+          "steady_U_error_W_m2K": 2.220446049250313e-16,
+          "steady_flux_spread_W_m2": 3.8191672047105385e-14,
+          "harmonic_energy_residual_W_m2": 7.752952570751715e-16,
+          "complex_admittance_error_W_m2K": 0.00030868387316482357,
+          "real_W_m2K": 0.5150240217336928,
+          "imag_W_m2K": 0.07211781201228477,
+          "amplitude_W_m2K": 0.5200487686478898,
+          "phase_lead_deg": 7.971186918090734,
+          "observed_order": 1.9977341129054624
+        },
+        {
+          "cells_per_layer": 32,
+          "steady_U_error_W_m2K": 6.106226635438361e-16,
+          "steady_flux_spread_W_m2": 1.127986593019159e-13,
+          "harmonic_energy_residual_W_m2": 9.898988201804338e-15,
+          "complex_admittance_error_W_m2K": 7.719749431551285e-05,
+          "real_W_m2K": 0.5151717792530502,
+          "imag_W_m2K": 0.07229600801638514,
+          "amplitude_W_m2K": 0.5202198332569211,
+          "phase_lead_deg": 7.988366623578497,
+          "observed_order": 1.9995041867561212
+        },
+        {
+          "cells_per_layer": 64,
+          "steady_U_error_W_m2K": 6.106226635438361e-16,
+          "steady_flux_spread_W_m2": 2.3447910280083306e-13,
+          "harmonic_energy_residual_W_m2": 5.067065212488345e-15,
+          "complex_admittance_error_W_m2K": 1.930097247511608e-05,
+          "real_W_m2K": 0.5152085913803903,
+          "imag_W_m2K": 0.07234069442522753,
+          "amplitude_W_m2K": 0.5202624998037915,
+          "phase_lead_deg": 7.992676718736202,
+          "observed_order": 1.9998804819173712
+        }
+      ]
+    }
+  },
+  "limitations": [
+    "Layer thicknesses fitted to declared U and total thickness, not measured.",
+    "Film resistances are illustrative combined boundary resistances.",
+    "One-dimensional constant-property sensible conduction; no solar, moisture, thermal bridges, finishes or whole-building transient calculation.",
+    "Indoor sinusoidal heating-load sensitivity is not a thermostat recovery or equipment sizing test."
+  ],
+  "input_sha256": {
+    "audit": "7ea1b3b6d69021a0ad4109697e2ebd5a882605c14ecdebf8dc58e83d39334d9a",
+    "materials": "bfb87d1189853fac5902fabe573ea7a4a002b4828b086c6633c0c072046077eb"
+  },
+  "numpy_version": "2.2.6"
+}

@@ -1,0 +1,655 @@
+{
+  "status": "PASS_drawing_geometry_consistency_not_solver_ready",
+  "source": {
+    "doi": "10.15129/8a86bbbb-7be8-4a87-be76-0372985ea228",
+    "attribution": "Paul Strachan and Ingo Heusler, Annex 58 Twin_House_1 modelling specification v6 (2014); Fraunhofer IBP drawings, University of Strathclyde dataset (2015), CC BY 4.0 as declared by publisher; third-party items may differ.",
+    "archive_sha256": "0e5759ef7cfe59f7b93b89321c10864886187bf62de95c9c1a76f432e5049f50",
+    "source_file_sha256": {
+      "Supplementary_files/Empirical_Modelling_Specification_200514.pdf": "f9a9bd5dd6dc447562f909ec3bc53d5b489d1f5c71b5da90e541883ef9161e6e",
+      "Supplementary_files/Specification_files/Layout_drawings/Zwillingshäuser_Plansatz.pdf": "feccff9d8f12da684d18d5f467c80fa95a3c1477514b61ee3a28e420ab9cdf12",
+      "Supplementary_files/Specification_files/Construction_details/door_dimensions.jpg": "f3ff4f036094df364b573749802486a4a0fae2af4051dea60de24758a628c7ec",
+      "Supplementary_files/Specification_files/Layout_drawings/Internal and external door.jpg": "5a2eda3250576c76e1aa1c9f3d6ed3bd55e776e2df7853cada7da092e9f81b83"
+    },
+    "transcription": "Plan sheet 3, dimensions in metres; spec pp. 6–11 and 14–15 override outdated glazing and door layout."
+  },
+  "coordinate_system": "NW interior origin; x east, y south",
+  "height": {
+    "O5_measured_m": 2.495,
+    "N2_candidate_m": 2.495,
+    "N2_independent_measurement": null,
+    "spec_layer_derived_m": 2.483
+  },
+  "rooms": {
+    "kitchen": {
+      "bounds_xy_m": [
+        0,
+        0,
+        2.835,
+        2.625
+      ],
+      "width_m": 2.835,
+      "length_m": 2.625,
+      "area_m2": 7.441875,
+      "printed_area_m2": 7.44,
+      "air_volume_candidate_m3": 18.567478125,
+      "floor_area_m2": 7.441875,
+      "ceiling_area_m2": 7.441875,
+      "perimeter_m": 10.92,
+      "external_clear_face_length_m": 5.46,
+      "shared_clear_face_length_m": 5.46,
+      "junction_end_face_residual_m": 0,
+      "junction_end_face_residual_m2": 0.0
+    },
+    "lobby": {
+      "bounds_xy_m": [
+        2.98,
+        0,
+        5.205,
+        2.625
+      ],
+      "width_m": 2.225,
+      "length_m": 2.625,
+      "area_m2": 5.840625,
+      "printed_area_m2": 5.84,
+      "air_volume_candidate_m3": 14.572359375000001,
+      "floor_area_m2": 5.840625,
+      "ceiling_area_m2": 5.840625,
+      "perimeter_m": 9.7,
+      "external_clear_face_length_m": 2.225,
+      "shared_clear_face_length_m": 7.475,
+      "junction_end_face_residual_m": 0,
+      "junction_end_face_residual_m2": 0.0
+    },
+    "living": {
+      "bounds_xy_m": [
+        0,
+        2.895,
+        5.205,
+        9.36
+      ],
+      "width_m": 5.205,
+      "length_m": 6.465,
+      "area_m2": 33.650325,
+      "printed_area_m2": 33.65,
+      "air_volume_candidate_m3": 83.95756087500001,
+      "floor_area_m2": 33.650325,
+      "ceiling_area_m2": 33.650325,
+      "perimeter_m": 23.34,
+      "external_clear_face_length_m": 11.67,
+      "shared_clear_face_length_m": 11.25,
+      "junction_end_face_residual_m": 0.41999999999999993,
+      "junction_end_face_residual_m2": 1.0478999999999998
+    },
+    "bedroom": {
+      "bounds_xy_m": [
+        5.475,
+        0,
+        9.36,
+        2.88
+      ],
+      "width_m": 3.885,
+      "length_m": 2.88,
+      "area_m2": 11.188799999999999,
+      "printed_area_m2": 11.19,
+      "air_volume_candidate_m3": 27.916055999999998,
+      "floor_area_m2": 11.188799999999999,
+      "ceiling_area_m2": 11.188799999999999,
+      "perimeter_m": 13.53,
+      "external_clear_face_length_m": 6.765,
+      "shared_clear_face_length_m": 6.365,
+      "junction_end_face_residual_m": 0.39999999999999947,
+      "junction_end_face_residual_m2": 0.9979999999999987
+    },
+    "corridor": {
+      "bounds_xy_m": [
+        5.475,
+        3.025,
+        7.125,
+        6.335
+      ],
+      "width_m": 1.6500000000000004,
+      "length_m": 3.31,
+      "area_m2": 5.461500000000001,
+      "printed_area_m2": 5.46,
+      "air_volume_candidate_m3": 13.626442500000003,
+      "floor_area_m2": 5.461500000000001,
+      "ceiling_area_m2": 5.461500000000001,
+      "perimeter_m": 9.920000000000002,
+      "external_clear_face_length_m": 0,
+      "shared_clear_face_length_m": 9.920000000000002,
+      "junction_end_face_residual_m": 0,
+      "junction_end_face_residual_m2": 0.0
+    },
+    "bath": {
+      "bounds_xy_m": [
+        7.27,
+        3.025,
+        9.36,
+        6.335
+      ],
+      "width_m": 2.09,
+      "length_m": 3.31,
+      "area_m2": 6.9178999999999995,
+      "printed_area_m2": 6.92,
+      "air_volume_candidate_m3": 17.260160499999998,
+      "floor_area_m2": 6.9178999999999995,
+      "ceiling_area_m2": 6.9178999999999995,
+      "perimeter_m": 10.8,
+      "external_clear_face_length_m": 3.31,
+      "shared_clear_face_length_m": 7.49,
+      "junction_end_face_residual_m": 0,
+      "junction_end_face_residual_m2": 0.0
+    },
+    "child": {
+      "bounds_xy_m": [
+        5.475,
+        6.48,
+        9.36,
+        9.36
+      ],
+      "width_m": 3.885,
+      "length_m": 2.879999999999999,
+      "area_m2": 11.188799999999995,
+      "printed_area_m2": 11.19,
+      "air_volume_candidate_m3": 27.91605599999999,
+      "floor_area_m2": 11.188799999999995,
+      "ceiling_area_m2": 11.188799999999995,
+      "perimeter_m": 13.529999999999998,
+      "external_clear_face_length_m": 6.764999999999999,
+      "shared_clear_face_length_m": 6.619999999999999,
+      "junction_end_face_residual_m": 0.14499999999999957,
+      "junction_end_face_residual_m2": 0.36177499999999896
+    }
+  },
+  "partitions": [
+    {
+      "rooms": [
+        "kitchen",
+        "lobby"
+      ],
+      "wall_normal_axis": "x",
+      "clear_overlap_length_m": 2.625,
+      "drawing_wall_gap_m": 0.14500000000000002,
+      "candidate_construction": "int_wall_2",
+      "gross_shared_area_m2": 6.549375,
+      "opening_kind": "none",
+      "nominal_plan_opening_m2": 0,
+      "measured_sealed_leaf_m2": null,
+      "net_opaque_plan_basis_m2": 6.549375,
+      "net_opaque_leaf_basis_candidate_m2": null
+    },
+    {
+      "rooms": [
+        "kitchen",
+        "living"
+      ],
+      "wall_normal_axis": "y",
+      "clear_overlap_length_m": 2.835,
+      "drawing_wall_gap_m": 0.27,
+      "candidate_construction": "intwall_1",
+      "gross_shared_area_m2": 7.0733250000000005,
+      "opening_kind": "sealed_door",
+      "nominal_plan_opening_m2": 1.82325,
+      "measured_sealed_leaf_m2": 1.8513000000000002,
+      "net_opaque_plan_basis_m2": 5.250075000000001,
+      "net_opaque_leaf_basis_candidate_m2": 5.222025
+    },
+    {
+      "rooms": [
+        "lobby",
+        "living"
+      ],
+      "wall_normal_axis": "y",
+      "clear_overlap_length_m": 2.225,
+      "drawing_wall_gap_m": 0.27,
+      "candidate_construction": "intwall_1",
+      "gross_shared_area_m2": 5.551375,
+      "opening_kind": "sealed_door",
+      "nominal_plan_opening_m2": 1.82325,
+      "measured_sealed_leaf_m2": 1.8513000000000002,
+      "net_opaque_plan_basis_m2": 3.7281250000000004,
+      "net_opaque_leaf_basis_candidate_m2": 3.700075
+    },
+    {
+      "rooms": [
+        "lobby",
+        "bedroom"
+      ],
+      "wall_normal_axis": "x",
+      "clear_overlap_length_m": 2.625,
+      "drawing_wall_gap_m": 0.2699999999999996,
+      "candidate_construction": "intwall_1",
+      "gross_shared_area_m2": 6.549375,
+      "opening_kind": "none",
+      "nominal_plan_opening_m2": 0,
+      "measured_sealed_leaf_m2": null,
+      "net_opaque_plan_basis_m2": 6.549375,
+      "net_opaque_leaf_basis_candidate_m2": null
+    },
+    {
+      "rooms": [
+        "living",
+        "corridor"
+      ],
+      "wall_normal_axis": "x",
+      "clear_overlap_length_m": 3.31,
+      "drawing_wall_gap_m": 0.2699999999999996,
+      "candidate_construction": "intwall_1",
+      "gross_shared_area_m2": 8.25845,
+      "opening_kind": "open_doorway",
+      "nominal_plan_opening_m2": 1.82325,
+      "measured_sealed_leaf_m2": null,
+      "net_opaque_plan_basis_m2": 6.4352,
+      "net_opaque_leaf_basis_candidate_m2": null
+    },
+    {
+      "rooms": [
+        "living",
+        "child"
+      ],
+      "wall_normal_axis": "x",
+      "clear_overlap_length_m": 2.879999999999999,
+      "drawing_wall_gap_m": 0.2699999999999996,
+      "candidate_construction": "intwall_1",
+      "gross_shared_area_m2": 7.185599999999998,
+      "opening_kind": "none",
+      "nominal_plan_opening_m2": 0,
+      "measured_sealed_leaf_m2": null,
+      "net_opaque_plan_basis_m2": 7.185599999999998,
+      "net_opaque_leaf_basis_candidate_m2": null
+    },
+    {
+      "rooms": [
+        "bedroom",
+        "corridor"
+      ],
+      "wall_normal_axis": "y",
+      "clear_overlap_length_m": 1.6500000000000004,
+      "drawing_wall_gap_m": 0.14500000000000002,
+      "candidate_construction": "int_wall_2",
+      "gross_shared_area_m2": 4.1167500000000015,
+      "opening_kind": "sealed_door",
+      "nominal_plan_opening_m2": 1.82325,
+      "measured_sealed_leaf_m2": 1.8513000000000002,
+      "net_opaque_plan_basis_m2": 2.2935000000000016,
+      "net_opaque_leaf_basis_candidate_m2": 2.2654500000000013
+    },
+    {
+      "rooms": [
+        "bedroom",
+        "bath"
+      ],
+      "wall_normal_axis": "y",
+      "clear_overlap_length_m": 2.09,
+      "drawing_wall_gap_m": 0.14500000000000002,
+      "candidate_construction": "int_wall_2",
+      "gross_shared_area_m2": 5.21455,
+      "opening_kind": "none",
+      "nominal_plan_opening_m2": 0,
+      "measured_sealed_leaf_m2": null,
+      "net_opaque_plan_basis_m2": 5.21455,
+      "net_opaque_leaf_basis_candidate_m2": null
+    },
+    {
+      "rooms": [
+        "corridor",
+        "bath"
+      ],
+      "wall_normal_axis": "x",
+      "clear_overlap_length_m": 3.31,
+      "drawing_wall_gap_m": 0.14499999999999957,
+      "candidate_construction": "int_wall_2",
+      "gross_shared_area_m2": 8.25845,
+      "opening_kind": "open_doorway",
+      "nominal_plan_opening_m2": 1.82325,
+      "measured_sealed_leaf_m2": null,
+      "net_opaque_plan_basis_m2": 6.4352,
+      "net_opaque_leaf_basis_candidate_m2": null
+    },
+    {
+      "rooms": [
+        "corridor",
+        "child"
+      ],
+      "wall_normal_axis": "y",
+      "clear_overlap_length_m": 1.6500000000000004,
+      "drawing_wall_gap_m": 0.14500000000000046,
+      "candidate_construction": "int_wall_2",
+      "gross_shared_area_m2": 4.1167500000000015,
+      "opening_kind": "open_doorway",
+      "nominal_plan_opening_m2": 1.82325,
+      "measured_sealed_leaf_m2": null,
+      "net_opaque_plan_basis_m2": 2.2935000000000016,
+      "net_opaque_leaf_basis_candidate_m2": null
+    },
+    {
+      "rooms": [
+        "bath",
+        "child"
+      ],
+      "wall_normal_axis": "y",
+      "clear_overlap_length_m": 2.09,
+      "drawing_wall_gap_m": 0.14500000000000046,
+      "candidate_construction": "int_wall_2",
+      "gross_shared_area_m2": 5.21455,
+      "opening_kind": "none",
+      "nominal_plan_opening_m2": 0,
+      "measured_sealed_leaf_m2": null,
+      "net_opaque_plan_basis_m2": 5.21455,
+      "net_opaque_leaf_basis_candidate_m2": null
+    }
+  ],
+  "external_faces": [
+    {
+      "room": "kitchen",
+      "facade": "N",
+      "length_m": 2.835,
+      "gross_internal_face_m2": 7.0733250000000005,
+      "window_assembly_without_housing_m2": 0,
+      "housing_projected_area_m2": 0,
+      "entrance_measured_area_m2": 0,
+      "opaque_including_unresolved_housing_candidate_m2": 7.0733250000000005,
+      "opaque_if_full_housing_inside_face_candidate_m2": 7.0733250000000005
+    },
+    {
+      "room": "kitchen",
+      "facade": "W",
+      "length_m": 2.625,
+      "gross_internal_face_m2": 6.549375,
+      "window_assembly_without_housing_m2": 1.89,
+      "housing_projected_area_m2": 0.2500000000000002,
+      "entrance_measured_area_m2": 0,
+      "opaque_including_unresolved_housing_candidate_m2": 4.659375000000001,
+      "opaque_if_full_housing_inside_face_candidate_m2": 4.409375000000001,
+      "west_north_segment_m": 2.625,
+      "west_south_segment_m": 0
+    },
+    {
+      "room": "lobby",
+      "facade": "N",
+      "length_m": 2.225,
+      "gross_internal_face_m2": 5.551375,
+      "window_assembly_without_housing_m2": 0,
+      "housing_projected_area_m2": 0,
+      "entrance_measured_area_m2": 1.9946249999999999,
+      "opaque_including_unresolved_housing_candidate_m2": 3.55675,
+      "opaque_if_full_housing_inside_face_candidate_m2": 3.55675
+    },
+    {
+      "room": "living",
+      "facade": "S",
+      "length_m": 5.205,
+      "gross_internal_face_m2": 12.986475,
+      "window_assembly_without_housing_m2": 7.77,
+      "housing_projected_area_m2": 0.8900000000000001,
+      "entrance_measured_area_m2": 0,
+      "opaque_including_unresolved_housing_candidate_m2": 5.216475000000001,
+      "opaque_if_full_housing_inside_face_candidate_m2": 4.326475
+    },
+    {
+      "room": "living",
+      "facade": "W",
+      "length_m": 6.465,
+      "gross_internal_face_m2": 16.130175,
+      "window_assembly_without_housing_m2": 1.89,
+      "housing_projected_area_m2": 0.2500000000000002,
+      "entrance_measured_area_m2": 0,
+      "opaque_including_unresolved_housing_candidate_m2": 14.240175,
+      "opaque_if_full_housing_inside_face_candidate_m2": 13.990175,
+      "west_north_segment_m": 1.7849999999999997,
+      "west_south_segment_m": 4.68
+    },
+    {
+      "room": "bedroom",
+      "facade": "N",
+      "length_m": 3.885,
+      "gross_internal_face_m2": 9.693075,
+      "window_assembly_without_housing_m2": 1.89,
+      "housing_projected_area_m2": 0.2500000000000002,
+      "entrance_measured_area_m2": 0,
+      "opaque_including_unresolved_housing_candidate_m2": 7.803075000000001,
+      "opaque_if_full_housing_inside_face_candidate_m2": 7.553075000000001
+    },
+    {
+      "room": "bedroom",
+      "facade": "E",
+      "length_m": 2.88,
+      "gross_internal_face_m2": 7.1856,
+      "window_assembly_without_housing_m2": 0,
+      "housing_projected_area_m2": 0,
+      "entrance_measured_area_m2": 0,
+      "opaque_including_unresolved_housing_candidate_m2": 7.1856,
+      "opaque_if_full_housing_inside_face_candidate_m2": 7.1856
+    },
+    {
+      "room": "bath",
+      "facade": "E",
+      "length_m": 3.31,
+      "gross_internal_face_m2": 8.25845,
+      "window_assembly_without_housing_m2": 1.89,
+      "housing_projected_area_m2": 0.2500000000000002,
+      "entrance_measured_area_m2": 0,
+      "opaque_including_unresolved_housing_candidate_m2": 6.36845,
+      "opaque_if_full_housing_inside_face_candidate_m2": 6.11845
+    },
+    {
+      "room": "child",
+      "facade": "S",
+      "length_m": 3.885,
+      "gross_internal_face_m2": 9.693075,
+      "window_assembly_without_housing_m2": 1.89,
+      "housing_projected_area_m2": 0.2500000000000002,
+      "entrance_measured_area_m2": 0,
+      "opaque_including_unresolved_housing_candidate_m2": 7.803075000000001,
+      "opaque_if_full_housing_inside_face_candidate_m2": 7.553075000000001
+    },
+    {
+      "room": "child",
+      "facade": "E",
+      "length_m": 2.879999999999999,
+      "gross_internal_face_m2": 7.185599999999998,
+      "window_assembly_without_housing_m2": 0,
+      "housing_projected_area_m2": 0,
+      "entrance_measured_area_m2": 0,
+      "opaque_including_unresolved_housing_candidate_m2": 7.185599999999998,
+      "opaque_if_full_housing_inside_face_candidate_m2": 7.185599999999998
+    }
+  ],
+  "facades": {
+    "N": {
+      "room_clear_length_m": 8.945,
+      "partition_end_gap_m": 0.41499999999999915,
+      "continuous_internal_reference_length_m": 9.36,
+      "gross_clear_face_m2": 22.317775,
+      "opaque_candidate_without_housing_deduction_m2": 18.43315,
+      "opaque_candidate_full_housing_deduction_m2": 18.18315
+    },
+    "E": {
+      "room_clear_length_m": 9.069999999999999,
+      "partition_end_gap_m": 0.2900000000000009,
+      "continuous_internal_reference_length_m": 9.36,
+      "gross_clear_face_m2": 22.629649999999998,
+      "opaque_candidate_without_housing_deduction_m2": 20.739649999999997,
+      "opaque_candidate_full_housing_deduction_m2": 20.489649999999997
+    },
+    "S": {
+      "room_clear_length_m": 9.09,
+      "partition_end_gap_m": 0.2699999999999996,
+      "continuous_internal_reference_length_m": 9.36,
+      "gross_clear_face_m2": 22.67955,
+      "opaque_candidate_without_housing_deduction_m2": 13.019550000000002,
+      "opaque_candidate_full_housing_deduction_m2": 11.879550000000002
+    },
+    "W": {
+      "room_clear_length_m": 9.09,
+      "partition_end_gap_m": 0.2699999999999996,
+      "continuous_internal_reference_length_m": 9.36,
+      "gross_clear_face_m2": 22.679550000000003,
+      "opaque_candidate_without_housing_deduction_m2": 18.89955,
+      "opaque_candidate_full_housing_deduction_m2": 18.39955
+    }
+  },
+  "windows": [
+    {
+      "room": "kitchen",
+      "facade": "W",
+      "type": 1,
+      "height_with_housing_m": 1.74,
+      "height_without_housing_m": 1.54,
+      "width_m": 1.23,
+      "area_with_housing_m2": 2.14,
+      "area_without_housing_m2": 1.89,
+      "glass_m2": 1.29,
+      "frame_m2": 0.6,
+      "glass_edge_m": 4.62,
+      "housing_height_exceeds_clear_room_height": false
+    },
+    {
+      "room": "living",
+      "facade": "W",
+      "type": 1,
+      "height_with_housing_m": 1.74,
+      "height_without_housing_m": 1.54,
+      "width_m": 1.23,
+      "area_with_housing_m2": 2.14,
+      "area_without_housing_m2": 1.89,
+      "glass_m2": 1.29,
+      "frame_m2": 0.6,
+      "glass_edge_m": 4.62,
+      "housing_height_exceeds_clear_room_height": false
+    },
+    {
+      "room": "bedroom",
+      "facade": "N",
+      "type": 1,
+      "height_with_housing_m": 1.74,
+      "height_without_housing_m": 1.54,
+      "width_m": 1.23,
+      "area_with_housing_m2": 2.14,
+      "area_without_housing_m2": 1.89,
+      "glass_m2": 1.29,
+      "frame_m2": 0.6,
+      "glass_edge_m": 4.62,
+      "housing_height_exceeds_clear_room_height": false
+    },
+    {
+      "room": "bath",
+      "facade": "E",
+      "type": 1,
+      "height_with_housing_m": 1.74,
+      "height_without_housing_m": 1.54,
+      "width_m": 1.23,
+      "area_with_housing_m2": 2.14,
+      "area_without_housing_m2": 1.89,
+      "glass_m2": 1.29,
+      "frame_m2": 0.6,
+      "glass_edge_m": 4.62,
+      "housing_height_exceeds_clear_room_height": false
+    },
+    {
+      "room": "child",
+      "facade": "S",
+      "type": 1,
+      "height_with_housing_m": 1.74,
+      "height_without_housing_m": 1.54,
+      "width_m": 1.23,
+      "area_with_housing_m2": 2.14,
+      "area_without_housing_m2": 1.89,
+      "glass_m2": 1.29,
+      "frame_m2": 0.6,
+      "glass_edge_m": 4.62,
+      "housing_height_exceeds_clear_room_height": false
+    },
+    {
+      "room": "living",
+      "facade": "S",
+      "type": 2,
+      "height_with_housing_m": 2.57,
+      "height_without_housing_m": 2.37,
+      "width_m": 1.11,
+      "area_with_housing_m2": 2.85,
+      "area_without_housing_m2": 2.63,
+      "glass_m2": 1.84,
+      "frame_m2": 0.79,
+      "glass_edge_m": 6.04,
+      "housing_height_exceeds_clear_room_height": true
+    },
+    {
+      "room": "living",
+      "facade": "S",
+      "type": 3,
+      "height_with_housing_m": 1.74,
+      "height_without_housing_m": 1.54,
+      "width_m": 3.34,
+      "area_with_housing_m2": 5.81,
+      "area_without_housing_m2": 5.14,
+      "glass_m2": 4.11,
+      "frame_m2": 1.03,
+      "glass_edge_m": 14.4,
+      "housing_height_exceeds_clear_room_height": false
+    }
+  ],
+  "entrance": {
+    "room": "lobby",
+    "measured_dimensions_m": [
+      0.985,
+      2.025
+    ],
+    "measured_gross_m2": 1.9946249999999999,
+    "plan_dimensions_m": [
+      1,
+      2
+    ],
+    "glass_dimensions_m": [
+      0.585,
+      0.535
+    ],
+    "glass_m2": 0.312975
+  },
+  "bridge_length_candidates": {
+    "external_wall_floor_and_ceiling_continuous_reference_length_each_m": 37.44,
+    "external_corner_vertical_length_candidate_m": 9.98,
+    "internal_wall_clear_overlap_length_by_drawing_gap_m": {
+      "0.145": 13.415000000000001,
+      "0.27": 13.875
+    },
+    "window_sill_and_lintel_width_sum_each_candidate_m": 10.600000000000001,
+    "window_reveal_length_both_sides_without_housing_candidate_m": 23.22,
+    "support_column_count": 4,
+    "note": "No psi multiplication: junction lengths and treatment of door cutouts, housing and mixed insulation require B2 review."
+  },
+  "totals": {
+    "structural_footprint_m2": 101.00250000000001,
+    "interior_bounding_area_m2": 87.60959999999999,
+    "room_area_m2": 81.689825,
+    "partition_footprint_m2": 5.919774999999987,
+    "room_volume_candidate_m3": 203.81611337500001,
+    "external_clear_face_gross_m2": 90.306525,
+    "shared_partition_gross_one_side_m2": 68.08855000000001,
+    "shared_partition_net_plan_one_side_m2": 57.14905000000001,
+    "room_junction_end_faces_m2": 2.4076749999999976,
+    "window_without_housing_m2": 17.22,
+    "window_with_housing_m2": 19.36
+  },
+  "checks": [
+    "archive SHA/CRC/count",
+    "source file hashes",
+    "dimension chain",
+    "seven printed room areas within rounding",
+    "nonoverlap",
+    "11 adjacency pairs",
+    "three sealed doors and three open doorways",
+    "positive net candidate areas",
+    "facade length closure",
+    "window area closure"
+  ],
+  "unresolved": [
+    "Drawing dimensions are not an as-built survey; N2 height and column displacement unknown.",
+    "Plan gap 0.145/0.27 m differs from layer sums 0.135/0.26 m; keep geometry and material thickness separate.",
+    "Opening rough sizes vs sealed leaf measurements differ; clear open doorway dimensions unverified.",
+    "Type 2 housing-inclusive height 2.57 m exceeds 2.495 m; do not subtract full housing blindly.",
+    "South living room as-built glazing overrides plan; exact sill/reveal/under-type-3 area and housing intersection unresolved.",
+    "Room junction end faces and thermal bridge length allocation not integrated.",
+    "DWG not parsed; no solver integration or empirical validation."
+  ]
+}

@@ -1,0 +1,1143 @@
+{
+  "local_provenance_fixture": true,
+  "self_tests": {
+    "instant_energy_residual_W": 1.5796103980392218e-08,
+    "directional_J_error": 8.626862205417815e-11,
+    "exterior_surface_count": 28
+  },
+  "houses": {
+    "N2": {
+      "constant12": {
+        "intervals": 2,
+        "blind_switches": 0,
+        "heater_kWh": 16.38546673022326,
+        "phase_heater_kWh": {
+          "initialization": 16.38546673022326
+        },
+        "final_air_C": [
+          29.071189391124676,
+          29.263768693891507,
+          26.0952645373892,
+          28.94597122537516,
+          27.08838272508484,
+          28.846105866480002,
+          28.65762280651097
+        ],
+        "max_integrated_energy_J": 9.274110198020935e-06,
+        "max_surface_W": 2.727810421987442e-09,
+        "max_instant_energy_W": 1.7214006220456213e-08,
+        "max_heater_ledger_W": 1.8189894035458565e-12,
+        "max_wall_residual_J_m2": 2.8501381166279316e-07,
+        "probe_jacobian_max_abs_delta": 1.2237210810644994e-10,
+        "steady_probe_max_abs_delta": 7.706280058528137e-11,
+        "retries": 0,
+        "wall_mapping": {
+          "assembly": "extwall_Ws",
+          "room": "living",
+          "boundary": "W",
+          "area_m2": 10.7316,
+          "outer_surface_id": 12,
+          "inner_surface_id": 13,
+          "first_cell": 487,
+          "last_cell": 566,
+          "BL1_left_cell": 518,
+          "BL1_right_cell": 519,
+          "BL1_depth_m": 0.09,
+          "flux_sign": "outside to room positive"
+        },
+        "file": "N2_replay_60min.csv",
+        "sha256": "2e53e4fd7fca6c353d9a0066e8679d8f92fd157d75e93e36de88242c3f6a617a",
+        "leakage_register": {
+          "house": "N2",
+          "variant": "wind_stack",
+          "source_spec_sha256": "f9a9bd5dd6dc447562f909ec3bc53d5b489d1f5c71b5da90e541883ef9161e6e",
+          "whole_ground_floor_n50_1_h": 1.62,
+          "postexperiment_cluster_n50_1_h": 2.2,
+          "preliminary_O5_cluster_n50_1_h": 2.49,
+          "volume_candidate_m3": 203.81611337500001,
+          "volume_by_room_m3": {
+            "kitchen": 18.567478125,
+            "lobby": 14.572359375000001,
+            "living": 83.95756087500001,
+            "bedroom": 27.916055999999998,
+            "corridor": 13.626442500000003,
+            "bath": 17.260160499999998,
+            "child": 27.91605599999999
+          },
+          "Q50_m3_h": 330.18210366750003,
+          "exponent": 0.65,
+          "local_wind_multiplier": 0.6,
+          "reference_density_kg_m3": 1.2,
+          "groups": [
+            [
+              "kitchen"
+            ],
+            [
+              "lobby"
+            ],
+            [
+              "bedroom"
+            ],
+            [
+              "living",
+              "corridor",
+              "bath",
+              "child"
+            ]
+          ],
+          "links": [
+            {
+              "room": "kitchen",
+              "facade": "N",
+              "height_relative_to_midplane_m": -0.9980000000000001,
+              "flow_coefficient_m3_h_Pa_n": 1.0169451138224344
+            },
+            {
+              "room": "kitchen",
+              "facade": "N",
+              "height_relative_to_midplane_m": 0.9980000000000001,
+              "flow_coefficient_m3_h_Pa_n": 1.0169451138224344
+            },
+            {
+              "room": "kitchen",
+              "facade": "W",
+              "height_relative_to_midplane_m": -0.9980000000000001,
+              "flow_coefficient_m3_h_Pa_n": 0.9416158461318836
+            },
+            {
+              "room": "kitchen",
+              "facade": "W",
+              "height_relative_to_midplane_m": 0.9980000000000001,
+              "flow_coefficient_m3_h_Pa_n": 0.9416158461318836
+            },
+            {
+              "room": "lobby",
+              "facade": "N",
+              "height_relative_to_midplane_m": -0.9980000000000001,
+              "flow_coefficient_m3_h_Pa_n": 0.7981315267213108
+            },
+            {
+              "room": "lobby",
+              "facade": "N",
+              "height_relative_to_midplane_m": 0.9980000000000001,
+              "flow_coefficient_m3_h_Pa_n": 0.7981315267213108
+            },
+            {
+              "room": "living",
+              "facade": "S",
+              "height_relative_to_midplane_m": -0.9980000000000001,
+              "flow_coefficient_m3_h_Pa_n": 1.8670897063300778
+            },
+            {
+              "room": "living",
+              "facade": "S",
+              "height_relative_to_midplane_m": 0.9980000000000001,
+              "flow_coefficient_m3_h_Pa_n": 1.8670897063300778
+            },
+            {
+              "room": "living",
+              "facade": "W",
+              "height_relative_to_midplane_m": -0.9980000000000001,
+              "flow_coefficient_m3_h_Pa_n": 2.319065312473382
+            },
+            {
+              "room": "living",
+              "facade": "W",
+              "height_relative_to_midplane_m": 0.9980000000000001,
+              "flow_coefficient_m3_h_Pa_n": 2.319065312473382
+            },
+            {
+              "room": "bedroom",
+              "facade": "N",
+              "height_relative_to_midplane_m": -0.9980000000000001,
+              "flow_coefficient_m3_h_Pa_n": 1.3935914522751878
+            },
+            {
+              "room": "bedroom",
+              "facade": "N",
+              "height_relative_to_midplane_m": 0.9980000000000001,
+              "flow_coefficient_m3_h_Pa_n": 1.3935914522751878
+            },
+            {
+              "room": "bedroom",
+              "facade": "E",
+              "height_relative_to_midplane_m": -0.9980000000000001,
+              "flow_coefficient_m3_h_Pa_n": 1.0330870997561237
+            },
+            {
+              "room": "bedroom",
+              "facade": "E",
+              "height_relative_to_midplane_m": 0.9980000000000001,
+              "flow_coefficient_m3_h_Pa_n": 1.0330870997561237
+            },
+            {
+              "room": "bath",
+              "facade": "E",
+              "height_relative_to_midplane_m": -0.9980000000000001,
+              "flow_coefficient_m3_h_Pa_n": 1.1873327431224894
+            },
+            {
+              "room": "bath",
+              "facade": "E",
+              "height_relative_to_midplane_m": 0.9980000000000001,
+              "flow_coefficient_m3_h_Pa_n": 1.1873327431224894
+            },
+            {
+              "room": "child",
+              "facade": "S",
+              "height_relative_to_midplane_m": -0.9980000000000001,
+              "flow_coefficient_m3_h_Pa_n": 1.3935914522751878
+            },
+            {
+              "room": "child",
+              "facade": "S",
+              "height_relative_to_midplane_m": 0.9980000000000001,
+              "flow_coefficient_m3_h_Pa_n": 1.3935914522751878
+            },
+            {
+              "room": "child",
+              "facade": "E",
+              "height_relative_to_midplane_m": -0.9980000000000001,
+              "flow_coefficient_m3_h_Pa_n": 1.0330870997561235
+            },
+            {
+              "room": "child",
+              "facade": "E",
+              "height_relative_to_midplane_m": 0.9980000000000001,
+              "flow_coefficient_m3_h_Pa_n": 1.0330870997561235
+            }
+          ],
+          "notes": [
+            "Whole floor test sets aggregate C only. Postexperiment cluster tests may include sealed interzone leakage; not used as additive leakage or local allocation.",
+            "All measured leakage treated as equivalent exterior paths, allocated by gross facade area and equally between two heights. Cellar and attic leakage included in measured n50 but not separately identified; outdoor-equivalent approximation.",
+            "Patio door excluded from blower-door measurement; no unmeasured extra leakage added. Sealed rooms isolated; four open rooms share pressure, mechanical imbalance handled by pressure balance.",
+            "Pressure coefficients are assumed: Cp=-0.3+0.9*max(0,cos(theta))^2; wind direction assumed meteorological from north clockwise; 10m wind multiplied by scenario factor. No site wind pressure calibration.",
+            "Constant density sensible enthalpy, no humidity, pressure coupling to open door buoyancy approximated by superposition."
+          ]
+        },
+        "phase_airflow": {
+          "initialization": {
+            "hours": 2.0,
+            "bridge_signed_kWh": -0.2706538558974318,
+            "leakage_net_increment_kWh": -0.13167289562154272,
+            "diagnostic_inflow_m3": 21.25782728763776,
+            "diagnostic_outflow_m3": 21.249015287637754,
+            "diagnostic_mean_infiltration_ACH": 0.05214952570635476
+          }
+        },
+        "diagnostic_max_mass_residual_m3_h": 4.440892098500626e-16,
+        "solver_max_mass_residual_m3_h": 2.984279490192421e-13,
+        "solver_max_group_residual_m3_h": 3.005373727660299e-13,
+        "max_air_ledger_split_kWh": 0.0,
+        "convection_variant": "constant12",
+        "phase_facade_h_W_m2K": {
+          "initialization": {
+            "N": {
+              "min": 12.0,
+              "mean": 12.0,
+              "max": 12.0
+            },
+            "E": {
+              "min": 12.0,
+              "mean": 12.0,
+              "max": 12.0
+            },
+            "S": {
+              "min": 12.0,
+              "mean": 12.0,
+              "max": 12.0
+            },
+            "W": {
+              "min": 12.0,
+              "mean": 12.0,
+              "max": 12.0
+            }
+          }
+        }
+      },
+      "emmel_natural3": {
+        "intervals": 2,
+        "blind_switches": 0,
+        "heater_kWh": 16.38186946097253,
+        "phase_heater_kWh": {
+          "initialization": 16.38186946097253
+        },
+        "final_air_C": [
+          29.071598674240988,
+          29.26555038541119,
+          26.09587521744328,
+          28.946338256821832,
+          27.088732703262394,
+          28.84648919234786,
+          28.65774908350869
+        ],
+        "max_integrated_energy_J": 1.0497868061065674e-05,
+        "max_surface_W": 2.644950924945988e-09,
+        "max_instant_energy_W": 2.0163042790954933e-08,
+        "max_heater_ledger_W": 2.7284841053187847e-12,
+        "max_wall_residual_J_m2": 3.7175414036028087e-07,
+        "probe_jacobian_max_abs_delta": 2.9240909910424606e-10,
+        "steady_probe_max_abs_delta": 7.706280058528137e-11,
+        "retries": 0,
+        "wall_mapping": {
+          "assembly": "extwall_Ws",
+          "room": "living",
+          "boundary": "W",
+          "area_m2": 10.7316,
+          "outer_surface_id": 12,
+          "inner_surface_id": 13,
+          "first_cell": 487,
+          "last_cell": 566,
+          "BL1_left_cell": 518,
+          "BL1_right_cell": 519,
+          "BL1_depth_m": 0.09,
+          "flux_sign": "outside to room positive"
+        },
+        "file": "N2_replay_60min.csv",
+        "sha256": "b9f64b2a6476ce91bfefc6c4736ab89cea4a4f0f6eb78d792a3fb7e5c44c09af",
+        "leakage_register": {
+          "house": "N2",
+          "variant": "wind_stack",
+          "source_spec_sha256": "f9a9bd5dd6dc447562f909ec3bc53d5b489d1f5c71b5da90e541883ef9161e6e",
+          "whole_ground_floor_n50_1_h": 1.62,
+          "postexperiment_cluster_n50_1_h": 2.2,
+          "preliminary_O5_cluster_n50_1_h": 2.49,
+          "volume_candidate_m3": 203.81611337500001,
+          "volume_by_room_m3": {
+            "kitchen": 18.567478125,
+            "lobby": 14.572359375000001,
+            "living": 83.95756087500001,
+            "bedroom": 27.916055999999998,
+            "corridor": 13.626442500000003,
+            "bath": 17.260160499999998,
+            "child": 27.91605599999999
+          },
+          "Q50_m3_h": 330.18210366750003,
+          "exponent": 0.65,
+          "local_wind_multiplier": 0.6,
+          "reference_density_kg_m3": 1.2,
+          "groups": [
+            [
+              "kitchen"
+            ],
+            [
+              "lobby"
+            ],
+            [
+              "bedroom"
+            ],
+            [
+              "living",
+              "corridor",
+              "bath",
+              "child"
+            ]
+          ],
+          "links": [
+            {
+              "room": "kitchen",
+              "facade": "N",
+              "height_relative_to_midplane_m": -0.9980000000000001,
+              "flow_coefficient_m3_h_Pa_n": 1.0169451138224344
+            },
+            {
+              "room": "kitchen",
+              "facade": "N",
+              "height_relative_to_midplane_m": 0.9980000000000001,
+              "flow_coefficient_m3_h_Pa_n": 1.0169451138224344
+            },
+            {
+              "room": "kitchen",
+              "facade": "W",
+              "height_relative_to_midplane_m": -0.9980000000000001,
+              "flow_coefficient_m3_h_Pa_n": 0.9416158461318836
+            },
+            {
+              "room": "kitchen",
+              "facade": "W",
+              "height_relative_to_midplane_m": 0.9980000000000001,
+              "flow_coefficient_m3_h_Pa_n": 0.9416158461318836
+            },
+            {
+              "room": "lobby",
+              "facade": "N",
+              "height_relative_to_midplane_m": -0.9980000000000001,
+              "flow_coefficient_m3_h_Pa_n": 0.7981315267213108
+            },
+            {
+              "room": "lobby",
+              "facade": "N",
+              "height_relative_to_midplane_m": 0.9980000000000001,
+              "flow_coefficient_m3_h_Pa_n": 0.7981315267213108
+            },
+            {
+              "room": "living",
+              "facade": "S",
+              "height_relative_to_midplane_m": -0.9980000000000001,
+              "flow_coefficient_m3_h_Pa_n": 1.8670897063300778
+            },
+            {
+              "room": "living",
+              "facade": "S",
+              "height_relative_to_midplane_m": 0.9980000000000001,
+              "flow_coefficient_m3_h_Pa_n": 1.8670897063300778
+            },
+            {
+              "room": "living",
+              "facade": "W",
+              "height_relative_to_midplane_m": -0.9980000000000001,
+              "flow_coefficient_m3_h_Pa_n": 2.319065312473382
+            },
+            {
+              "room": "living",
+              "facade": "W",
+              "height_relative_to_midplane_m": 0.9980000000000001,
+              "flow_coefficient_m3_h_Pa_n": 2.319065312473382
+            },
+            {
+              "room": "bedroom",
+              "facade": "N",
+              "height_relative_to_midplane_m": -0.9980000000000001,
+              "flow_coefficient_m3_h_Pa_n": 1.3935914522751878
+            },
+            {
+              "room": "bedroom",
+              "facade": "N",
+              "height_relative_to_midplane_m": 0.9980000000000001,
+              "flow_coefficient_m3_h_Pa_n": 1.3935914522751878
+            },
+            {
+              "room": "bedroom",
+              "facade": "E",
+              "height_relative_to_midplane_m": -0.9980000000000001,
+              "flow_coefficient_m3_h_Pa_n": 1.0330870997561237
+            },
+            {
+              "room": "bedroom",
+              "facade": "E",
+              "height_relative_to_midplane_m": 0.9980000000000001,
+              "flow_coefficient_m3_h_Pa_n": 1.0330870997561237
+            },
+            {
+              "room": "bath",
+              "facade": "E",
+              "height_relative_to_midplane_m": -0.9980000000000001,
+              "flow_coefficient_m3_h_Pa_n": 1.1873327431224894
+            },
+            {
+              "room": "bath",
+              "facade": "E",
+              "height_relative_to_midplane_m": 0.9980000000000001,
+              "flow_coefficient_m3_h_Pa_n": 1.1873327431224894
+            },
+            {
+              "room": "child",
+              "facade": "S",
+              "height_relative_to_midplane_m": -0.9980000000000001,
+              "flow_coefficient_m3_h_Pa_n": 1.3935914522751878
+            },
+            {
+              "room": "child",
+              "facade": "S",
+              "height_relative_to_midplane_m": 0.9980000000000001,
+              "flow_coefficient_m3_h_Pa_n": 1.3935914522751878
+            },
+            {
+              "room": "child",
+              "facade": "E",
+              "height_relative_to_midplane_m": -0.9980000000000001,
+              "flow_coefficient_m3_h_Pa_n": 1.0330870997561235
+            },
+            {
+              "room": "child",
+              "facade": "E",
+              "height_relative_to_midplane_m": 0.9980000000000001,
+              "flow_coefficient_m3_h_Pa_n": 1.0330870997561235
+            }
+          ],
+          "notes": [
+            "Whole floor test sets aggregate C only. Postexperiment cluster tests may include sealed interzone leakage; not used as additive leakage or local allocation.",
+            "All measured leakage treated as equivalent exterior paths, allocated by gross facade area and equally between two heights. Cellar and attic leakage included in measured n50 but not separately identified; outdoor-equivalent approximation.",
+            "Patio door excluded from blower-door measurement; no unmeasured extra leakage added. Sealed rooms isolated; four open rooms share pressure, mechanical imbalance handled by pressure balance.",
+            "Pressure coefficients are assumed: Cp=-0.3+0.9*max(0,cos(theta))^2; wind direction assumed meteorological from north clockwise; 10m wind multiplied by scenario factor. No site wind pressure calibration.",
+            "Constant density sensible enthalpy, no humidity, pressure coupling to open door buoyancy approximated by superposition."
+          ]
+        },
+        "phase_airflow": {
+          "initialization": {
+            "hours": 2.0,
+            "bridge_signed_kWh": -0.27065582143282696,
+            "leakage_net_increment_kWh": -0.13167335068193164,
+            "diagnostic_inflow_m3": 21.257825374127297,
+            "diagnostic_outflow_m3": 21.249013374127287,
+            "diagnostic_mean_infiltration_ACH": 0.05214952101214675
+          }
+        },
+        "diagnostic_max_mass_residual_m3_h": 1.4210854715202004e-14,
+        "solver_max_mass_residual_m3_h": 3.410605131648481e-13,
+        "solver_max_group_residual_m3_h": 3.171907181354072e-13,
+        "max_air_ledger_split_kWh": 0.0,
+        "convection_variant": "emmel_natural3",
+        "phase_facade_h_W_m2K": {
+          "initialization": {
+            "N": {
+              "min": 5.63637574457958,
+              "mean": 6.231058421371809,
+              "max": 6.825741098164039
+            },
+            "E": {
+              "min": 5.63637574457958,
+              "mean": 6.315488597101718,
+              "max": 6.994601449623855
+            },
+            "S": {
+              "min": 6.260449368027111,
+              "mean": 6.543095233095576,
+              "max": 6.825741098164039
+            },
+            "W": {
+              "min": 5.789203586903502,
+              "mean": 6.024826477465307,
+              "max": 6.260449368027111
+            }
+          }
+        }
+      },
+      "comparison": {
+        "all": {
+          "hours": 2,
+          "air_mean_max_K": 0.0015534383778401661,
+          "air_mean_rms_K": 0.00059558591098096,
+          "air_endpoint_max_K": 0.0017816915196817718,
+          "surface_endpoint_max_K": 0.6954741327772354,
+          "base_heating_kWh": 16.38546673022326,
+          "other_heating_kWh": 16.38186946097253,
+          "heating_delta_kWh": -0.0035972692507293402,
+          "heating_relative_delta": 0.00021958844558609878
+        },
+        "initialization": {
+          "hours": 2,
+          "air_mean_max_K": 0.0015534383778401661,
+          "air_mean_rms_K": 0.00059558591098096,
+          "air_endpoint_max_K": 0.0017816915196817718,
+          "surface_endpoint_max_K": 0.6954741327772354,
+          "base_heating_kWh": 16.38546673022326,
+          "other_heating_kWh": 16.38186946097253,
+          "heating_delta_kWh": -0.0035972692507293402,
+          "heating_relative_delta": 0.00021958844558609878
+        }
+      },
+      "constant_control_comparison": {
+        "all": {
+          "hours": 2,
+          "air_mean_max_K": 0.0,
+          "air_mean_rms_K": 0.0,
+          "air_endpoint_max_K": 0.0,
+          "surface_endpoint_max_K": 0.0,
+          "base_heating_kWh": 16.38546673022326,
+          "other_heating_kWh": 16.38546673022326,
+          "heating_delta_kWh": 0.0,
+          "heating_relative_delta": 0.0
+        },
+        "initialization": {
+          "hours": 2,
+          "air_mean_max_K": 0.0,
+          "air_mean_rms_K": 0.0,
+          "air_endpoint_max_K": 0.0,
+          "surface_endpoint_max_K": 0.0,
+          "base_heating_kWh": 16.38546673022326,
+          "other_heating_kWh": 16.38546673022326,
+          "heating_delta_kWh": 0.0,
+          "heating_relative_delta": 0.0
+        }
+      },
+      "rolbs_smoke": {
+        "timestamp": "2013-09-09T13:00:00+01:00",
+        "blind": "down",
+        "wind": 8.026277,
+        "h": {
+          "N": 23.971666306501184,
+          "E": 20.235901811868214,
+          "S": 23.971666306501184,
+          "W": 30.826826844142523
+        },
+        "energy_residual_J": 1.060590147972107e-05,
+        "wall_residual_J_m2": -2.7826172299683094e-07,
+        "heater_delta_W": 6.938893903907228e-18
+      }
+    },
+    "O5": {
+      "constant12": {
+        "intervals": 2,
+        "blind_switches": 0,
+        "heater_kWh": 16.331092235579128,
+        "phase_heater_kWh": {
+          "initialization": 16.331092235579128
+        },
+        "final_air_C": [
+          29.077451314469158,
+          29.266249739994464,
+          26.171767279548476,
+          28.948398003978582,
+          27.118597580907192,
+          28.854572646582483,
+          28.666065325059378
+        ],
+        "max_integrated_energy_J": 9.074807167053223e-06,
+        "max_surface_W": 2.7199611452033423e-09,
+        "max_instant_energy_W": 1.6320882423315197e-08,
+        "max_heater_ledger_W": 5.4569682106375694e-12,
+        "max_wall_residual_J_m2": 2.7245550882071257e-07,
+        "probe_jacobian_max_abs_delta": 1.2237210810644994e-10,
+        "steady_probe_max_abs_delta": 7.706280058528137e-11,
+        "retries": 0,
+        "wall_mapping": {
+          "assembly": "extwall_Ws",
+          "room": "living",
+          "boundary": "W",
+          "area_m2": 10.7316,
+          "outer_surface_id": 12,
+          "inner_surface_id": 13,
+          "first_cell": 487,
+          "last_cell": 566,
+          "BL1_left_cell": 518,
+          "BL1_right_cell": 519,
+          "BL1_depth_m": 0.09,
+          "flux_sign": "outside to room positive"
+        },
+        "file": "O5_replay_60min.csv",
+        "sha256": "009154b527a2e1922e7a1ffa911e652b07987377f594002dcb8c08214a7d289e",
+        "leakage_register": {
+          "house": "O5",
+          "variant": "wind_stack",
+          "source_spec_sha256": "f9a9bd5dd6dc447562f909ec3bc53d5b489d1f5c71b5da90e541883ef9161e6e",
+          "whole_ground_floor_n50_1_h": 1.54,
+          "postexperiment_cluster_n50_1_h": 2.3,
+          "preliminary_O5_cluster_n50_1_h": 2.49,
+          "volume_candidate_m3": 203.81611337500001,
+          "volume_by_room_m3": {
+            "kitchen": 18.567478125,
+            "lobby": 14.572359375000001,
+            "living": 83.95756087500001,
+            "bedroom": 27.916055999999998,
+            "corridor": 13.626442500000003,
+            "bath": 17.260160499999998,
+            "child": 27.91605599999999
+          },
+          "Q50_m3_h": 313.8768145975,
+          "exponent": 0.65,
+          "local_wind_multiplier": 0.6,
+          "reference_density_kg_m3": 1.2,
+          "groups": [
+            [
+              "kitchen"
+            ],
+            [
+              "lobby"
+            ],
+            [
+              "bedroom"
+            ],
+            [
+              "living",
+              "corridor",
+              "bath",
+              "child"
+            ]
+          ],
+          "links": [
+            {
+              "room": "kitchen",
+              "facade": "N",
+              "height_relative_to_midplane_m": -0.9980000000000001,
+              "flow_coefficient_m3_h_Pa_n": 0.9667256020287338
+            },
+            {
+              "room": "kitchen",
+              "facade": "N",
+              "height_relative_to_midplane_m": 0.9980000000000001,
+              "flow_coefficient_m3_h_Pa_n": 0.9667256020287338
+            },
+            {
+              "room": "kitchen",
+              "facade": "W",
+              "height_relative_to_midplane_m": -0.9980000000000001,
+              "flow_coefficient_m3_h_Pa_n": 0.8951162981747536
+            },
+            {
+              "room": "kitchen",
+              "facade": "W",
+              "height_relative_to_midplane_m": 0.9980000000000001,
+              "flow_coefficient_m3_h_Pa_n": 0.8951162981747536
+            },
+            {
+              "room": "lobby",
+              "facade": "N",
+              "height_relative_to_midplane_m": -0.9980000000000001,
+              "flow_coefficient_m3_h_Pa_n": 0.758717624167172
+            },
+            {
+              "room": "lobby",
+              "facade": "N",
+              "height_relative_to_midplane_m": 0.9980000000000001,
+              "flow_coefficient_m3_h_Pa_n": 0.758717624167172
+            },
+            {
+              "room": "living",
+              "facade": "S",
+              "height_relative_to_midplane_m": -0.9980000000000001,
+              "flow_coefficient_m3_h_Pa_n": 1.774887745523654
+            },
+            {
+              "room": "living",
+              "facade": "S",
+              "height_relative_to_midplane_m": 0.9980000000000001,
+              "flow_coefficient_m3_h_Pa_n": 1.774887745523654
+            },
+            {
+              "room": "living",
+              "facade": "W",
+              "height_relative_to_midplane_m": -0.9980000000000001,
+              "flow_coefficient_m3_h_Pa_n": 2.204543568647536
+            },
+            {
+              "room": "living",
+              "facade": "W",
+              "height_relative_to_midplane_m": 0.9980000000000001,
+              "flow_coefficient_m3_h_Pa_n": 2.204543568647536
+            },
+            {
+              "room": "bedroom",
+              "facade": "N",
+              "height_relative_to_midplane_m": -0.9980000000000001,
+              "flow_coefficient_m3_h_Pa_n": 1.3247721212986352
+            },
+            {
+              "room": "bedroom",
+              "facade": "N",
+              "height_relative_to_midplane_m": 0.9980000000000001,
+              "flow_coefficient_m3_h_Pa_n": 1.3247721212986352
+            },
+            {
+              "room": "bedroom",
+              "facade": "E",
+              "height_relative_to_midplane_m": -0.9980000000000001,
+              "flow_coefficient_m3_h_Pa_n": 0.9820704528545867
+            },
+            {
+              "room": "bedroom",
+              "facade": "E",
+              "height_relative_to_midplane_m": 0.9980000000000001,
+              "flow_coefficient_m3_h_Pa_n": 0.9820704528545867
+            },
+            {
+              "room": "bath",
+              "facade": "E",
+              "height_relative_to_midplane_m": -0.9980000000000001,
+              "flow_coefficient_m3_h_Pa_n": 1.1286990274127369
+            },
+            {
+              "room": "bath",
+              "facade": "E",
+              "height_relative_to_midplane_m": 0.9980000000000001,
+              "flow_coefficient_m3_h_Pa_n": 1.1286990274127369
+            },
+            {
+              "room": "child",
+              "facade": "S",
+              "height_relative_to_midplane_m": -0.9980000000000001,
+              "flow_coefficient_m3_h_Pa_n": 1.3247721212986352
+            },
+            {
+              "room": "child",
+              "facade": "S",
+              "height_relative_to_midplane_m": 0.9980000000000001,
+              "flow_coefficient_m3_h_Pa_n": 1.3247721212986352
+            },
+            {
+              "room": "child",
+              "facade": "E",
+              "height_relative_to_midplane_m": -0.9980000000000001,
+              "flow_coefficient_m3_h_Pa_n": 0.9820704528545864
+            },
+            {
+              "room": "child",
+              "facade": "E",
+              "height_relative_to_midplane_m": 0.9980000000000001,
+              "flow_coefficient_m3_h_Pa_n": 0.9820704528545864
+            }
+          ],
+          "notes": [
+            "Whole floor test sets aggregate C only. Postexperiment cluster tests may include sealed interzone leakage; not used as additive leakage or local allocation.",
+            "All measured leakage treated as equivalent exterior paths, allocated by gross facade area and equally between two heights. Cellar and attic leakage included in measured n50 but not separately identified; outdoor-equivalent approximation.",
+            "Patio door excluded from blower-door measurement; no unmeasured extra leakage added. Sealed rooms isolated; four open rooms share pressure, mechanical imbalance handled by pressure balance.",
+            "Pressure coefficients are assumed: Cp=-0.3+0.9*max(0,cos(theta))^2; wind direction assumed meteorological from north clockwise; 10m wind multiplied by scenario factor. No site wind pressure calibration.",
+            "Constant density sensible enthalpy, no humidity, pressure coupling to open door buoyancy approximated by superposition."
+          ]
+        },
+        "phase_airflow": {
+          "initialization": {
+            "hours": 2.0,
+            "bridge_signed_kWh": -0.2477665968689881,
+            "leakage_net_increment_kWh": -0.12543591217646577,
+            "diagnostic_inflow_m3": 20.23000668944121,
+            "diagnostic_outflow_m3": 20.220074689441198,
+            "diagnostic_mean_infiltration_ACH": 0.04962808473395856
+          }
+        },
+        "diagnostic_max_mass_residual_m3_h": 1.4210854715202004e-14,
+        "solver_max_mass_residual_m3_h": 2.984279490192421e-13,
+        "solver_max_group_residual_m3_h": 3.0120350658080497e-13,
+        "max_air_ledger_split_kWh": 0.0,
+        "convection_variant": "constant12",
+        "phase_facade_h_W_m2K": {
+          "initialization": {
+            "N": {
+              "min": 12.0,
+              "mean": 12.0,
+              "max": 12.0
+            },
+            "E": {
+              "min": 12.0,
+              "mean": 12.0,
+              "max": 12.0
+            },
+            "S": {
+              "min": 12.0,
+              "mean": 12.0,
+              "max": 12.0
+            },
+            "W": {
+              "min": 12.0,
+              "mean": 12.0,
+              "max": 12.0
+            }
+          }
+        }
+      },
+      "emmel_natural3": {
+        "intervals": 2,
+        "blind_switches": 0,
+        "heater_kWh": 16.32749238695315,
+        "phase_heater_kWh": {
+          "initialization": 16.32749238695315
+        },
+        "final_air_C": [
+          29.07786040116207,
+          29.268031271581663,
+          26.17240109444623,
+          28.948765024901604,
+          27.118954076671344,
+          28.854957177864208,
+          28.66619270039041
+        ],
+        "max_integrated_energy_J": 1.6570091247558594e-05,
+        "max_surface_W": 2.5594677488527395e-09,
+        "max_instant_energy_W": 1.9091203284915537e-08,
+        "max_heater_ledger_W": 9.094947017729282e-13,
+        "max_wall_residual_J_m2": 4.547146090772003e-07,
+        "probe_jacobian_max_abs_delta": 2.9240909910424606e-10,
+        "steady_probe_max_abs_delta": 7.706280058528137e-11,
+        "retries": 0,
+        "wall_mapping": {
+          "assembly": "extwall_Ws",
+          "room": "living",
+          "boundary": "W",
+          "area_m2": 10.7316,
+          "outer_surface_id": 12,
+          "inner_surface_id": 13,
+          "first_cell": 487,
+          "last_cell": 566,
+          "BL1_left_cell": 518,
+          "BL1_right_cell": 519,
+          "BL1_depth_m": 0.09,
+          "flux_sign": "outside to room positive"
+        },
+        "file": "O5_replay_60min.csv",
+        "sha256": "e993bf2f55da2c7f3150ecd3f885297f42dc12e802d29def6c9b74c9c4616e6f",
+        "leakage_register": {
+          "house": "O5",
+          "variant": "wind_stack",
+          "source_spec_sha256": "f9a9bd5dd6dc447562f909ec3bc53d5b489d1f5c71b5da90e541883ef9161e6e",
+          "whole_ground_floor_n50_1_h": 1.54,
+          "postexperiment_cluster_n50_1_h": 2.3,
+          "preliminary_O5_cluster_n50_1_h": 2.49,
+          "volume_candidate_m3": 203.81611337500001,
+          "volume_by_room_m3": {
+            "kitchen": 18.567478125,
+            "lobby": 14.572359375000001,
+            "living": 83.95756087500001,
+            "bedroom": 27.916055999999998,
+            "corridor": 13.626442500000003,
+            "bath": 17.260160499999998,
+            "child": 27.91605599999999
+          },
+          "Q50_m3_h": 313.8768145975,
+          "exponent": 0.65,
+          "local_wind_multiplier": 0.6,
+          "reference_density_kg_m3": 1.2,
+          "groups": [
+            [
+              "kitchen"
+            ],
+            [
+              "lobby"
+            ],
+            [
+              "bedroom"
+            ],
+            [
+              "living",
+              "corridor",
+              "bath",
+              "child"
+            ]
+          ],
+          "links": [
+            {
+              "room": "kitchen",
+              "facade": "N",
+              "height_relative_to_midplane_m": -0.9980000000000001,
+              "flow_coefficient_m3_h_Pa_n": 0.9667256020287338
+            },
+            {
+              "room": "kitchen",
+              "facade": "N",
+              "height_relative_to_midplane_m": 0.9980000000000001,
+              "flow_coefficient_m3_h_Pa_n": 0.9667256020287338
+            },
+            {
+              "room": "kitchen",
+              "facade": "W",
+              "height_relative_to_midplane_m": -0.9980000000000001,
+              "flow_coefficient_m3_h_Pa_n": 0.8951162981747536
+            },
+            {
+              "room": "kitchen",
+              "facade": "W",
+              "height_relative_to_midplane_m": 0.9980000000000001,
+              "flow_coefficient_m3_h_Pa_n": 0.8951162981747536
+            },
+            {
+              "room": "lobby",
+              "facade": "N",
+              "height_relative_to_midplane_m": -0.9980000000000001,
+              "flow_coefficient_m3_h_Pa_n": 0.758717624167172
+            },
+            {
+              "room": "lobby",
+              "facade": "N",
+              "height_relative_to_midplane_m": 0.9980000000000001,
+              "flow_coefficient_m3_h_Pa_n": 0.758717624167172
+            },
+            {
+              "room": "living",
+              "facade": "S",
+              "height_relative_to_midplane_m": -0.9980000000000001,
+              "flow_coefficient_m3_h_Pa_n": 1.774887745523654
+            },
+            {
+              "room": "living",
+              "facade": "S",
+              "height_relative_to_midplane_m": 0.9980000000000001,
+              "flow_coefficient_m3_h_Pa_n": 1.774887745523654
+            },
+            {
+              "room": "living",
+              "facade": "W",
+              "height_relative_to_midplane_m": -0.9980000000000001,
+              "flow_coefficient_m3_h_Pa_n": 2.204543568647536
+            },
+            {
+              "room": "living",
+              "facade": "W",
+              "height_relative_to_midplane_m": 0.9980000000000001,
+              "flow_coefficient_m3_h_Pa_n": 2.204543568647536
+            },
+            {
+              "room": "bedroom",
+              "facade": "N",
+              "height_relative_to_midplane_m": -0.9980000000000001,
+              "flow_coefficient_m3_h_Pa_n": 1.3247721212986352
+            },
+            {
+              "room": "bedroom",
+              "facade": "N",
+              "height_relative_to_midplane_m": 0.9980000000000001,
+              "flow_coefficient_m3_h_Pa_n": 1.3247721212986352
+            },
+            {
+              "room": "bedroom",
+              "facade": "E",
+              "height_relative_to_midplane_m": -0.9980000000000001,
+              "flow_coefficient_m3_h_Pa_n": 0.9820704528545867
+            },
+            {
+              "room": "bedroom",
+              "facade": "E",
+              "height_relative_to_midplane_m": 0.9980000000000001,
+              "flow_coefficient_m3_h_Pa_n": 0.9820704528545867
+            },
+            {
+              "room": "bath",
+              "facade": "E",
+              "height_relative_to_midplane_m": -0.9980000000000001,
+              "flow_coefficient_m3_h_Pa_n": 1.1286990274127369
+            },
+            {
+              "room": "bath",
+              "facade": "E",
+              "height_relative_to_midplane_m": 0.9980000000000001,
+              "flow_coefficient_m3_h_Pa_n": 1.1286990274127369
+            },
+            {
+              "room": "child",
+              "facade": "S",
+              "height_relative_to_midplane_m": -0.9980000000000001,
+              "flow_coefficient_m3_h_Pa_n": 1.3247721212986352
+            },
+            {
+              "room": "child",
+              "facade": "S",
+              "height_relative_to_midplane_m": 0.9980000000000001,
+              "flow_coefficient_m3_h_Pa_n": 1.3247721212986352
+            },
+            {
+              "room": "child",
+              "facade": "E",
+              "height_relative_to_midplane_m": -0.9980000000000001,
+              "flow_coefficient_m3_h_Pa_n": 0.9820704528545864
+            },
+            {
+              "room": "child",
+              "facade": "E",
+              "height_relative_to_midplane_m": 0.9980000000000001,
+              "flow_coefficient_m3_h_Pa_n": 0.9820704528545864
+            }
+          ],
+          "notes": [
+            "Whole floor test sets aggregate C only. Postexperiment cluster tests may include sealed interzone leakage; not used as additive leakage or local allocation.",
+            "All measured leakage treated as equivalent exterior paths, allocated by gross facade area and equally between two heights. Cellar and attic leakage included in measured n50 but not separately identified; outdoor-equivalent approximation.",
+            "Patio door excluded from blower-door measurement; no unmeasured extra leakage added. Sealed rooms isolated; four open rooms share pressure, mechanical imbalance handled by pressure balance.",
+            "Pressure coefficients are assumed: Cp=-0.3+0.9*max(0,cos(theta))^2; wind direction assumed meteorological from north clockwise; 10m wind multiplied by scenario factor. No site wind pressure calibration.",
+            "Constant density sensible enthalpy, no humidity, pressure coupling to open door buoyancy approximated by superposition."
+          ]
+        },
+        "phase_airflow": {
+          "initialization": {
+            "hours": 2.0,
+            "bridge_signed_kWh": -0.24776873278949976,
+            "leakage_net_increment_kWh": -0.1254364025468886,
+            "diagnostic_inflow_m3": 20.230009041170646,
+            "diagnostic_outflow_m3": 20.220077041170637,
+            "diagnostic_mean_infiltration_ACH": 0.049628090503201716
+          }
+        },
+        "diagnostic_max_mass_residual_m3_h": 1.4210854715202004e-14,
+        "solver_max_mass_residual_m3_h": 2.7000623958883807e-13,
+        "solver_max_group_residual_m3_h": 2.6689761511988763e-13,
+        "max_air_ledger_split_kWh": 0.0,
+        "convection_variant": "emmel_natural3",
+        "phase_facade_h_W_m2K": {
+          "initialization": {
+            "N": {
+              "min": 5.63637574457958,
+              "mean": 6.231058421371809,
+              "max": 6.825741098164039
+            },
+            "E": {
+              "min": 5.63637574457958,
+              "mean": 6.315488597101718,
+              "max": 6.994601449623855
+            },
+            "S": {
+              "min": 6.260449368027111,
+              "mean": 6.543095233095576,
+              "max": 6.825741098164039
+            },
+            "W": {
+              "min": 5.789203586903502,
+              "mean": 6.024826477465307,
+              "max": 6.260449368027111
+            }
+          }
+        }
+      },
+      "comparison": {
+        "all": {
+          "hours": 2,
+          "air_mean_max_K": 0.0015533662076343546,
+          "air_mean_rms_K": 0.0005950176994177688,
+          "air_endpoint_max_K": 0.001781531587198515,
+          "surface_endpoint_max_K": 0.6953477781590323,
+          "base_heating_kWh": 16.331092235579128,
+          "other_heating_kWh": 16.32749238695315,
+          "heating_delta_kWh": -0.0035998486259778417,
+          "heating_relative_delta": 0.00022047774028388962
+        },
+        "initialization": {
+          "hours": 2,
+          "air_mean_max_K": 0.0015533662076343546,
+          "air_mean_rms_K": 0.0005950176994177688,
+          "air_endpoint_max_K": 0.001781531587198515,
+          "surface_endpoint_max_K": 0.6953477781590323,
+          "base_heating_kWh": 16.331092235579128,
+          "other_heating_kWh": 16.32749238695315,
+          "heating_delta_kWh": -0.0035998486259778417,
+          "heating_relative_delta": 0.00022047774028388962
+        }
+      },
+      "constant_control_comparison": {
+        "all": {
+          "hours": 2,
+          "air_mean_max_K": 0.0,
+          "air_mean_rms_K": 0.0,
+          "air_endpoint_max_K": 0.0,
+          "surface_endpoint_max_K": 0.0,
+          "base_heating_kWh": 16.331092235579128,
+          "other_heating_kWh": 16.331092235579128,
+          "heating_delta_kWh": 0.0,
+          "heating_relative_delta": 0.0
+        },
+        "initialization": {
+          "hours": 2,
+          "air_mean_max_K": 0.0,
+          "air_mean_rms_K": 0.0,
+          "air_endpoint_max_K": 0.0,
+          "surface_endpoint_max_K": 0.0,
+          "base_heating_kWh": 16.331092235579128,
+          "other_heating_kWh": 16.331092235579128,
+          "heating_delta_kWh": 0.0,
+          "heating_relative_delta": 0.0
+        }
+      },
+      "rolbs_smoke": {
+        "timestamp": "2013-09-09T13:00:00+01:00",
+        "blind": "up",
+        "wind": 8.026277,
+        "h": {
+          "N": 23.971666306501184,
+          "E": 20.235901811868214,
+          "S": 23.971666306501184,
+          "W": 30.826826844142523
+        },
+        "energy_residual_J": 1.3996846973896027e-05,
+        "wall_residual_J_m2": -2.366650733165443e-07,
+        "heater_delta_W": 8.881784197001252e-16
+      }
+    }
+  },
+  "script_sha256": "84a047fa11625af77418b7b4082e97db730cd8684a61a1ef52e153274cf4f4d9",
+  "weather_coefficient_diagnostic": {
+    "hours": 888,
+    "min_W_m2K": 4.323102979917769,
+    "max_W_m2K": 36.635149557805605,
+    "mean_by_facade_W_m2K": {
+      "N": 11.71390288,
+      "E": 11.22856745,
+      "S": 11.5049673,
+      "W": 12.08771751
+    },
+    "fraction_below_12": 0.5850225225225225
+  }
+}

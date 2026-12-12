@@ -1,0 +1,492 @@
+{
+  "status": "PARTIAL_two_hour_mesh_screen_only_not_full_experiment_qualification",
+  "coarse_screen_8_16": {
+    "status": "PASS_replay_execution_only_not_qualified",
+    "stage": "smoke",
+    "hours": 2,
+    "identity": {
+      "inputs": {
+        "geometry": "d2be877fa2847532cb1e2d9f7ceeb4bf9fd50f12e4d53207adde2d4603593667",
+        "construction": "6bf0f5be550c75cfac60f242e1e202793dcab585a661dd04f30d3f0a8876317e",
+        "network": "e603cba1b4b8eef3f3bca46eb79e17af814aae366a911eca8ffc981b78817d50",
+        "prepared": "0076e30be5e1b7bb27c4bddabb90e952bd9438d0824228dfd1b13ae125623743",
+        "solar": "620a1b0249abe47e1537fd90c9b4d10408b24a69c76865692e9b0a78c2297689",
+        "glazing": "ccfee3df8882d7b5f750ba4937cc55c713c7cf367a71fe681f7b4b7fcd09318b",
+        "longwave": "4811c76d1efe12510f7871a9ea8417e409aa58cd8e3f2d5e65e71de676335e02",
+        "airflow": "ee3736f5c3c1e3d46035151faaaf098bbfd11b4643368fa2479bfda6bc9b8a90"
+      },
+      "scripts": {
+        "qualify_ep07e3c_full.py": "cafeb008aeb95bbdffb6cabb978971d177f60ce3919d1832dddf1a5447c5f5e4",
+        "replay_ep07e3b_experiment.py": "acb4466e634d01e5ffad1fe617d180a0c556a2f7269af6b5e18c82c991f730ef",
+        "benchmark_ep07e3a_network.py": "964d5896a6852079cddbebdd6c0fdcd98cca9b97bd2314bb8234f5eb66202e4b",
+        "benchmark_ep07e2_airflow.py": "7134f0cec2eac3b3da21f598720a7c9d225baeaeb2833d99e2edfdd62ada474e",
+        "benchmark_ep07d2_glazing.py": "304a003fb748a7624beeaa58ba88305091b408ea63bb9dd1e2530eaf92bd64f4"
+      },
+      "environment": {
+        "python": "3.13.5",
+        "numpy": "2.3.5",
+        "scipy": "1.17.0",
+        "platform": "Linux-6.18.64-x86_64-with-glibc2.41"
+      }
+    },
+    "cases": {
+      "hourly_n8": {
+        "cells": 8,
+        "minutes": 60,
+        "initial_C": 20.0,
+        "kp": 1000.0,
+        "cap": 2000.0,
+        "rtol": 2e-07,
+        "duct": "physical"
+      },
+      "hourly_n16": {
+        "cells": 16,
+        "minutes": 60,
+        "initial_C": 20.0,
+        "kp": 1000.0,
+        "cap": 2000.0,
+        "rtol": 2e-07,
+        "duct": "physical"
+      }
+    },
+    "reports": {
+      "N2": {
+        "hourly_n8": {
+          "intervals": 2,
+          "blind_switches": 0,
+          "heater_kWh": 15.95547773010263,
+          "phase_heater_kWh": {
+            "initialization": 15.95547773010263
+          },
+          "final_air_C": [
+            29.10788539052072,
+            29.286668975865325,
+            26.310674042154403,
+            28.987136940326536,
+            27.198027164871917,
+            28.895532677937865,
+            28.712924374845954
+          ],
+          "max_integrated_energy_J": 1.1146068572998047e-05,
+          "controller_directional_jacobian_max_abs_delta": 1.6359993252473837e-08,
+          "max_heater_ledger_W": 4.547473508864641e-12,
+          "max_surface_W": 1.3511893826034793e-09,
+          "max_instant_energy_W": 9.82436176855117e-09,
+          "file": "N2_replay_60min.csv",
+          "sha256": "3396984510071738223736c87003b308a371cc3ebb61cf7c1d640174840f11d6"
+        },
+        "hourly_n16": {
+          "intervals": 2,
+          "blind_switches": 0,
+          "heater_kWh": 16.032209255314775,
+          "phase_heater_kWh": {
+            "initialization": 16.032209255314775
+          },
+          "final_air_C": [
+            29.10523794741073,
+            29.284831131441194,
+            26.294414199499613,
+            28.983911470102896,
+            27.189371794302076,
+            28.892344464783093,
+            28.7085797323154
+          ],
+          "max_integrated_energy_J": 5.466863512992859e-06,
+          "controller_directional_jacobian_max_abs_delta": 3.753058132490144e-08,
+          "max_heater_ledger_W": 1.3642420526593924e-11,
+          "max_surface_W": 2.6624854543300103e-09,
+          "max_instant_energy_W": 1.743410393828526e-08,
+          "file": "N2_replay_60min.csv",
+          "sha256": "9ebfc0846b3a534b525668c1d4a6038f5cd6b9844a94abee1467dd169cbc940b"
+        }
+      },
+      "O5": {
+        "hourly_n8": {
+          "intervals": 2,
+          "blind_switches": 0,
+          "heater_kWh": 15.927562482520273,
+          "phase_heater_kWh": {
+            "initialization": 15.927562482520273
+          },
+          "final_air_C": [
+            29.112149952858374,
+            29.28675172567239,
+            26.376855223107725,
+            28.9871654384105,
+            27.220382460580026,
+            28.90062269695153,
+            28.71770427917164
+          ],
+          "max_integrated_energy_J": 7.896218448877335e-06,
+          "controller_directional_jacobian_max_abs_delta": 1.6359993252473837e-08,
+          "max_heater_ledger_W": 9.094947017729282e-12,
+          "max_surface_W": 1.3686722866168566e-09,
+          "max_instant_energy_W": 9.295035852119327e-09,
+          "file": "O5_replay_60min.csv",
+          "sha256": "60c9a6d06b86dd8fededd27eee1f4cc8cda2ae09fb8c47dd2322f85abecc576c"
+        },
+        "hourly_n16": {
+          "intervals": 2,
+          "blind_switches": 0,
+          "heater_kWh": 16.004313805320827,
+          "phase_heater_kWh": {
+            "initialization": 16.004313805320827
+          },
+          "final_air_C": [
+            29.109503057195695,
+            29.284913238157117,
+            26.36040876429064,
+            28.98393979097807,
+            27.211698691264758,
+            28.89743449120283,
+            28.713359982489123
+          ],
+          "max_integrated_energy_J": 7.443130016326904e-06,
+          "controller_directional_jacobian_max_abs_delta": 3.753058132490144e-08,
+          "max_heater_ledger_W": 0.0,
+          "max_surface_W": 2.725998538011254e-09,
+          "max_instant_energy_W": 1.9909748516511172e-08,
+          "file": "O5_replay_60min.csv",
+          "sha256": "a8d82dd0db48e64164d923d1cb6284c75525bcf9984021e174638ed0488d853c"
+        }
+      }
+    },
+    "comparisons": {
+      "N2": {
+        "hourly_n16": {
+          "all": {
+            "hours": 2,
+            "air_mean_max_K": 0.02926127976327919,
+            "air_mean_rms_K": 0.013780857312227973,
+            "air_endpoint_max_K": 0.030718714670172176,
+            "surface_endpoint_max_K": 0.1063376039734294,
+            "base_heating_kWh": 15.95547773010263,
+            "other_heating_kWh": 16.032209255314775,
+            "heating_delta_kWh": 0.07673152521214632,
+            "heating_relative_delta": 0.004786085560024072
+          },
+          "initialization": {
+            "hours": 2,
+            "air_mean_max_K": 0.02926127976327919,
+            "air_mean_rms_K": 0.013780857312227973,
+            "air_endpoint_max_K": 0.030718714670172176,
+            "surface_endpoint_max_K": 0.1063376039734294,
+            "base_heating_kWh": 15.95547773010263,
+            "other_heating_kWh": 16.032209255314775,
+            "heating_delta_kWh": 0.07673152521214632,
+            "heating_relative_delta": 0.004786085560024072
+          }
+        }
+      },
+      "O5": {
+        "hourly_n16": {
+          "all": {
+            "hours": 2,
+            "air_mean_max_K": 0.029535563439111456,
+            "air_mean_rms_K": 0.013855285410022273,
+            "air_endpoint_max_K": 0.03106099778068483,
+            "surface_endpoint_max_K": 0.10627172785655148,
+            "base_heating_kWh": 15.927562482520273,
+            "other_heating_kWh": 16.004313805320827,
+            "heating_delta_kWh": 0.07675132280055408,
+            "heating_relative_delta": 0.004795664702290277
+          },
+          "initialization": {
+            "hours": 2,
+            "air_mean_max_K": 0.029535563439111456,
+            "air_mean_rms_K": 0.013855285410022273,
+            "air_endpoint_max_K": 0.03106099778068483,
+            "surface_endpoint_max_K": 0.10627172785655148,
+            "base_heating_kWh": 15.927562482520273,
+            "other_heating_kWh": 16.004313805320827,
+            "heating_delta_kWh": 0.07675132280055408,
+            "heating_relative_delta": 0.004795664702290277
+          }
+        }
+      }
+    },
+    "gates": {
+      "N2": {
+        "mesh": false
+      },
+      "O5": {
+        "mesh": false
+      }
+    },
+    "limits": {
+      "mesh": {
+        "air_mean_K": 0.05,
+        "air_endpoint_K": 0.05,
+        "surface_endpoint_K": 0.1,
+        "heating_relative": 0.005
+      },
+      "tight": {
+        "air_mean_K": 0.002,
+        "air_endpoint_K": 0.002,
+        "surface_endpoint_K": 0.005,
+        "heating_relative": 0.0005
+      }
+    },
+    "notes": [
+      "No observed room temperature or measured setpoint-phase heating consumed.",
+      "Mesh and tolerance gates applied to each phase and all hours; relative heating denominator floored at 1 kWh.",
+      "Native vs hourly compares different measured input series, not pure numerical timestep convergence.",
+      "Initialization and controller sensitivity are diagnostics, not calibrated alternatives.",
+      "All cases keep physical duct assumptions, no thermal bridges.",
+      "Hourly numerical screen does not qualify ten-minute spatial mesh."
+    ]
+  },
+  "candidate_screen_16_32": {
+    "status": "PASS_replay_execution_only_not_qualified",
+    "stage": "smoke",
+    "hours": 2,
+    "identity": {
+      "inputs": {
+        "geometry": "d2be877fa2847532cb1e2d9f7ceeb4bf9fd50f12e4d53207adde2d4603593667",
+        "construction": "6bf0f5be550c75cfac60f242e1e202793dcab585a661dd04f30d3f0a8876317e",
+        "network": "e603cba1b4b8eef3f3bca46eb79e17af814aae366a911eca8ffc981b78817d50",
+        "prepared": "0076e30be5e1b7bb27c4bddabb90e952bd9438d0824228dfd1b13ae125623743",
+        "solar": "620a1b0249abe47e1537fd90c9b4d10408b24a69c76865692e9b0a78c2297689",
+        "glazing": "ccfee3df8882d7b5f750ba4937cc55c713c7cf367a71fe681f7b4b7fcd09318b",
+        "longwave": "4811c76d1efe12510f7871a9ea8417e409aa58cd8e3f2d5e65e71de676335e02",
+        "airflow": "ee3736f5c3c1e3d46035151faaaf098bbfd11b4643368fa2479bfda6bc9b8a90"
+      },
+      "consumed_tables": {
+        "prepared/weather_10min.csv": "9f619a8a862b9e20a3d3f760661d6bddff951f19ed190de620f325e5117396b7",
+        "prepared/N2_inputs_10min.csv": "af3da3382b2992a2f3b0fc58b3b383c5a4e7ef20427c9f972c092a12a0e6e2eb",
+        "prepared/O5_inputs_10min.csv": "8bffc1f53ebe5fd63d2d952f218f0964c1f36b5f8c054a08b3521d95c74f9686",
+        "exterior_longwave_10min.csv": "b8766fef60fd7521df4f48f4f1146f142bc5ede5171f8a631c57ef6197ec80a4",
+        "glazing_10min.csv": "75f252ab9fdf2a7f15cb741cbd64df25ccd581e58ca15e279af9ea1b742a2b3a",
+        "prepared/weather_60min.csv": "7a1eb74ee7599d8500c8da4b85ddd32a899d21d3337b97fb34df63615337a01c",
+        "prepared/N2_inputs_60min.csv": "708cbbb801c1cbc572abfae104f6623b52aa3e35d715054711f4c8d8520e1555",
+        "prepared/O5_inputs_60min.csv": "9a852a0794c80d2ad51e30b3e9a9bddcb52cc383d88a38d98872d2de61cb4f9d",
+        "exterior_longwave_60min.csv": "32ecf7b4adcc24c073490c35decadbe2028ff4510761054e3d6623cfad58785c",
+        "glazing_60min.csv": "80c88488f1810c911e2ade66536f983bb6c4349576a1d29b84fc4e98df2fb436"
+      },
+      "scripts": {
+        "qualify_ep07e3c_full.py": "f3b37409b7dd64e76a7209dbc17ddc084622bf3133a95d1ec69a0959ad688cb6",
+        "replay_ep07e3b_experiment.py": "acb4466e634d01e5ffad1fe617d180a0c556a2f7269af6b5e18c82c991f730ef",
+        "benchmark_ep07e3a_network.py": "964d5896a6852079cddbebdd6c0fdcd98cca9b97bd2314bb8234f5eb66202e4b",
+        "benchmark_ep07e2_airflow.py": "7134f0cec2eac3b3da21f598720a7c9d225baeaeb2833d99e2edfdd62ada474e",
+        "benchmark_ep07d2_glazing.py": "304a003fb748a7624beeaa58ba88305091b408ea63bb9dd1e2530eaf92bd64f4"
+      },
+      "environment": {
+        "python": "3.13.5",
+        "numpy": "2.3.5",
+        "scipy": "1.17.0",
+        "platform": "Linux-6.18.64-x86_64-with-glibc2.41"
+      }
+    },
+    "cases": {
+      "hourly_n16": {
+        "cells": 16,
+        "minutes": 60,
+        "initial_C": 20.0,
+        "kp": 1000.0,
+        "cap": 2000.0,
+        "rtol": 2e-07,
+        "duct": "physical"
+      },
+      "hourly_n32": {
+        "cells": 32,
+        "minutes": 60,
+        "initial_C": 20.0,
+        "kp": 1000.0,
+        "cap": 2000.0,
+        "rtol": 2e-07,
+        "duct": "physical"
+      }
+    },
+    "reports": {
+      "N2": {
+        "hourly_n16": {
+          "intervals": 2,
+          "blind_switches": 0,
+          "heater_kWh": 16.032209255314775,
+          "phase_heater_kWh": {
+            "initialization": 16.032209255314775
+          },
+          "final_air_C": [
+            29.10523794741073,
+            29.284831131441194,
+            26.294414199499613,
+            28.983911470102896,
+            27.189371794302076,
+            28.892344464783093,
+            28.7085797323154
+          ],
+          "max_integrated_energy_J": 5.466863512992859e-06,
+          "controller_directional_jacobian_max_abs_delta": 3.753058132490144e-08,
+          "max_heater_ledger_W": 1.3642420526593924e-11,
+          "max_surface_W": 2.6624854543300103e-09,
+          "max_instant_energy_W": 1.743410393828526e-08,
+          "file": "N2_replay_60min.csv",
+          "sha256": "9ebfc0846b3a534b525668c1d4a6038f5cd6b9844a94abee1467dd169cbc940b"
+        },
+        "hourly_n32": {
+          "intervals": 2,
+          "blind_switches": 0,
+          "heater_kWh": 16.05191277274807,
+          "phase_heater_kWh": {
+            "initialization": 16.05191277274807
+          },
+          "final_air_C": [
+            29.10466473343064,
+            29.28440969246651,
+            26.29057402646373,
+            28.983210757442748,
+            27.18733084255308,
+            28.891609101036238,
+            28.707599595194665
+          ],
+          "max_integrated_energy_J": 7.434934377670288e-05,
+          "controller_directional_jacobian_max_abs_delta": 1.6253292445256307e-07,
+          "max_heater_ledger_W": 1.000444171950221e-11,
+          "max_surface_W": 5.411702475033309e-09,
+          "max_instant_energy_W": 4.0139639168046415e-08,
+          "file": "N2_replay_60min.csv",
+          "sha256": "1334aa3f40bb6817a98e31dc846bac444151d72c873c93c40c088426a8f1cb42"
+        }
+      },
+      "O5": {
+        "hourly_n16": {
+          "intervals": 2,
+          "blind_switches": 0,
+          "heater_kWh": 16.004313805320827,
+          "phase_heater_kWh": {
+            "initialization": 16.004313805320827
+          },
+          "final_air_C": [
+            29.109503057195695,
+            29.284913238157117,
+            26.36040876429064,
+            28.98393979097807,
+            27.211698691264758,
+            28.89743449120283,
+            28.713359982489123
+          ],
+          "max_integrated_energy_J": 7.443130016326904e-06,
+          "controller_directional_jacobian_max_abs_delta": 3.753058132490144e-08,
+          "max_heater_ledger_W": 0.0,
+          "max_surface_W": 2.725998538011254e-09,
+          "max_instant_energy_W": 1.9909748516511172e-08,
+          "file": "O5_replay_60min.csv",
+          "sha256": "a8d82dd0db48e64164d923d1cb6284c75525bcf9984021e174638ed0488d853c"
+        },
+        "hourly_n32": {
+          "intervals": 2,
+          "blind_switches": 0,
+          "heater_kWh": 16.024022475676226,
+          "phase_heater_kWh": {
+            "initialization": 16.024022475676226
+          },
+          "final_air_C": [
+            29.10892992367411,
+            29.284491613139096,
+            26.356524017022707,
+            28.983239262132486,
+            27.20965057101563,
+            28.89669908132157,
+            28.712379603361228
+          ],
+          "max_integrated_energy_J": 4.312396049499512e-05,
+          "controller_directional_jacobian_max_abs_delta": 1.6253292445256307e-07,
+          "max_heater_ledger_W": 3.637978807091713e-12,
+          "max_surface_W": 5.460378815769218e-09,
+          "max_instant_energy_W": 3.8340203900588676e-08,
+          "file": "O5_replay_60min.csv",
+          "sha256": "93b99c6107f9ee6fc01491b4bf0d0786a9b4a8440f446511ab443b5c09439eac"
+        }
+      }
+    },
+    "comparisons": {
+      "N2": {
+        "hourly_n32": {
+          "all": {
+            "hours": 2,
+            "air_mean_max_K": 0.008354077667529936,
+            "air_mean_rms_K": 0.003749394987265944,
+            "air_endpoint_max_K": 0.006954071936945638,
+            "surface_endpoint_max_K": 0.020476699036805712,
+            "base_heating_kWh": 16.032209255314775,
+            "other_heating_kWh": 16.05191277274807,
+            "heating_delta_kWh": 0.019703517433296014,
+            "heating_relative_delta": 0.0012274871980831722
+          },
+          "initialization": {
+            "hours": 2,
+            "air_mean_max_K": 0.008354077667529936,
+            "air_mean_rms_K": 0.003749394987265944,
+            "air_endpoint_max_K": 0.006954071936945638,
+            "surface_endpoint_max_K": 0.020476699036805712,
+            "base_heating_kWh": 16.032209255314775,
+            "other_heating_kWh": 16.05191277274807,
+            "heating_delta_kWh": 0.019703517433296014,
+            "heating_relative_delta": 0.0012274871980831722
+          }
+        }
+      },
+      "O5": {
+        "hourly_n32": {
+          "all": {
+            "hours": 2,
+            "air_mean_max_K": 0.008433560283187091,
+            "air_mean_rms_K": 0.0037689510946450457,
+            "air_endpoint_max_K": 0.007028486168735526,
+            "surface_endpoint_max_K": 0.020463865328110842,
+            "base_heating_kWh": 16.004313805320827,
+            "other_heating_kWh": 16.024022475676226,
+            "heating_delta_kWh": 0.01970867035539925,
+            "heating_relative_delta": 0.0012299452515943585
+          },
+          "initialization": {
+            "hours": 2,
+            "air_mean_max_K": 0.008433560283187091,
+            "air_mean_rms_K": 0.0037689510946450457,
+            "air_endpoint_max_K": 0.007028486168735526,
+            "surface_endpoint_max_K": 0.020463865328110842,
+            "base_heating_kWh": 16.004313805320827,
+            "other_heating_kWh": 16.024022475676226,
+            "heating_delta_kWh": 0.01970867035539925,
+            "heating_relative_delta": 0.0012299452515943585
+          }
+        }
+      }
+    },
+    "gates": {
+      "N2": {
+        "mesh": true
+      },
+      "O5": {
+        "mesh": true
+      }
+    },
+    "limits": {
+      "mesh": {
+        "air_mean_K": 0.05,
+        "air_endpoint_K": 0.05,
+        "surface_endpoint_K": 0.1,
+        "heating_relative": 0.005
+      },
+      "tight": {
+        "air_mean_K": 0.002,
+        "air_endpoint_K": 0.002,
+        "surface_endpoint_K": 0.005,
+        "heating_relative": 0.0005
+      }
+    },
+    "notes": [
+      "No observed room temperature or measured setpoint-phase heating consumed.",
+      "Mesh and tolerance gates applied to each phase and all hours; relative heating denominator floored at 1 kWh.",
+      "Native vs hourly compares different measured input series, not pure numerical timestep convergence.",
+      "Initialization and controller sensitivity are diagnostics, not calibrated alternatives.",
+      "All cases keep physical duct assumptions, no thermal bridges.",
+      "Hourly numerical screen does not qualify ten-minute spatial mesh."
+    ]
+  },
+  "limitations": [
+    "Full experiment not executed.",
+    "8-to-16 screen failed; 16-to-32 passed for the two-hour window only.",
+    "Coarse case used earlier driver revision."
+  ]
+}

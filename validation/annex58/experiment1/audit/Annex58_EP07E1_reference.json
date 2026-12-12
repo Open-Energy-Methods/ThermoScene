@@ -1,0 +1,563 @@
+{
+  "status": "PASS_controlled_coupled_surface_balance_not_building_validation",
+  "source_doi": "10.15129/8a86bbbb-7be8-4a87-be76-0372985ea228",
+  "source_license": "CC BY 4.0 as declared by publisher",
+  "source_sha256": {
+    "geometry": "d2be877fa2847532cb1e2d9f7ceeb4bf9fd50f12e4d53207adde2d4603593667",
+    "construction": "6bf0f5be550c75cfac60f242e1e202793dcab585a661dd04f30d3f0a8876317e",
+    "longwave": "4811c76d1efe12510f7871a9ea8417e409aa58cd8e3f2d5e65e71de676335e02"
+  },
+  "assumptions": [
+    "Controlled all-opaque six-face enclosure using living-room dimensions; not actual living-room boundaries.",
+    "Walls are W south, E, N/S, N/S assemblies respectively. Floor and ceiling use cellar/attic layers. No glazing, openings, bridges, interzone flow or experimental weather.",
+    "Pure convection h indoor vertical 3, horizontal 2; exterior walls 12, floor and ceiling boundary 3 W/m2K. No combined film resistance.",
+    "Exterior LW only on vertical walls; horizontal outer faces exchange convection with prescribed cellar and attic air only.",
+    "Heater 70% directly to air, 30% distributed as absorbed radiant input by gross face area. Not a physical heater view-factor model.",
+    "All states start at 20 C; discontinuous piecewise-constant boundary inputs; ventilation 10.05 W/K to outdoor air, not measured mechanical ventilation.",
+    "Schedule 6 h at outdoor 5 C, no heating, LW 310; 8 h at outdoor 10 C, 750 W heating, 300 W/m2 incident south shortwave, LW 350; 10 h first conditions. Cellar 12 C, attic 15 C.",
+    "Temporal independent solver applied to same spatial discretization; mesh comparison is self-convergence not continuum validation."
+  ],
+  "faces": [
+    "west",
+    "east",
+    "north",
+    "south",
+    "floor",
+    "ceiling"
+  ],
+  "assemblies": [
+    "extwall_Ws",
+    "extwall_E",
+    "extwall_S_N",
+    "extwall_S_N",
+    "Ground",
+    "ceiling"
+  ],
+  "checks": {
+    "isothermal_max_derivative": 3.789561257387201e-15,
+    "series_resistance_flux_error_W": 4.897202643405763e-10,
+    "series_resistance_cell_residual_W": 5.738414188272145e-10,
+    "radiosity_operator_error_W": 2.1884716261411086e-12
+  },
+  "cases": [
+    {
+      "cells_per_layer": 2,
+      "material_cells": 60,
+      "method": "BDF",
+      "rtol": 1e-09,
+      "endpoints": [
+        {
+          "hour": 6.0,
+          "air_C": 19.057925858358374,
+          "inner_C": [
+            19.487544749482197,
+            19.491469790529493,
+            19.49166230860544,
+            19.49166230860584,
+            19.631972421787623,
+            19.441758931675963
+          ],
+          "outer_C": [
+            3.8129018340981133,
+            3.639599810681375,
+            3.6596497371094756,
+            3.6596497371094188,
+            18.409831469788912,
+            17.483664539376036
+          ],
+          "signed_cumulative_kWh": {
+            "heater": 0.0,
+            "ventilation": -0.8576610402655287,
+            "boundary_convection": -3.466676580399668,
+            "exterior_longwave": -8.268301036269099,
+            "absorbed_solar": 0.0
+          },
+          "storage_change_kWh": -12.59263865693174,
+          "accepted_steps": 243
+        },
+        {
+          "hour": 14.0,
+          "air_C": 23.367219815301326,
+          "inner_C": [
+            22.131084256564577,
+            22.15435593592514,
+            22.154933344278675,
+            22.15679808865491,
+            21.69465821859552,
+            22.461291174178257
+          ],
+          "outer_C": [
+            9.458815291205497,
+            9.367344244365029,
+            9.375477247650508,
+            13.440757232519616,
+            17.547522717587754,
+            16.49113713239916
+          ],
+          "signed_cumulative_kWh": {
+            "heater": 6.000000000000001,
+            "ventilation": -1.8683211805483264,
+            "boundary_convection": -10.441049538224611,
+            "exterior_longwave": -14.624796088701459,
+            "absorbed_solar": 7.168534200000003
+          },
+          "storage_change_kWh": -13.765632607477528,
+          "accepted_steps": 203
+        },
+        {
+          "hour": 24.0,
+          "air_C": 19.516786186506067,
+          "inner_C": [
+            19.869042768701547,
+            19.92107673907583,
+            19.918423557508675,
+            19.928309111738145,
+            20.24698320854725,
+            19.90252718214026
+          ],
+          "outer_C": [
+            3.7619023687541926,
+            3.619992423763506,
+            3.6333580689183123,
+            3.636461071509757,
+            16.677239373923953,
+            16.184389568601034
+          ],
+          "signed_cumulative_kWh": {
+            "heater": 6.000000000000001,
+            "ventilation": -3.384715993530033,
+            "boundary_convection": -8.730140887406836,
+            "exterior_longwave": -27.073185263189067,
+            "absorbed_solar": 7.168534200000003
+          },
+          "storage_change_kWh": -26.019507944127326,
+          "accepted_steps": 203
+        }
+      ],
+      "max_surface_residual_W": 9.980773540974042e-09,
+      "max_interior_lw_residual_W": 2.8194335754960775e-11,
+      "max_integrated_energy_residual_J": 8.972023124442785e-06,
+      "max_newton_iterations": 4
+    },
+    {
+      "cells_per_layer": 4,
+      "material_cells": 120,
+      "method": "BDF",
+      "rtol": 1e-09,
+      "endpoints": [
+        {
+          "hour": 6.0,
+          "air_C": 19.106297375324516,
+          "inner_C": [
+            19.54753474677159,
+            19.54907984126953,
+            19.549145296702648,
+            19.549145296703045,
+            19.665418599157476,
+            19.487228809993837
+          ],
+          "outer_C": [
+            3.820551685735552,
+            3.641263167955799,
+            3.6594435596384756,
+            3.6594435596385324,
+            18.452045730944405,
+            17.48527779852435
+          ],
+          "signed_cumulative_kWh": {
+            "heater": 0.0,
+            "ventilation": -0.8600670099492679,
+            "boundary_convection": -3.5413666097487995,
+            "exterior_longwave": -8.27770368446222,
+            "absorbed_solar": 0.0
+          },
+          "storage_change_kWh": -12.67913730415512,
+          "accepted_steps": 257
+        },
+        {
+          "hour": 14.0,
+          "air_C": 23.208371203620402,
+          "inner_C": [
+            21.950762543317353,
+            21.970527184034324,
+            21.971111258303836,
+            21.972006182807434,
+            21.568630365637148,
+            22.310816602478155
+          ],
+          "outer_C": [
+            9.462151934879728,
+            9.36876929656762,
+            9.377314261867866,
+            13.442086217273925,
+            17.57645957644894,
+            16.491729594747426
+          ],
+          "signed_cumulative_kWh": {
+            "heater": 6.0,
+            "ventilation": -1.8583581476949877,
+            "boundary_convection": -10.55544864730021,
+            "exterior_longwave": -14.638212143884386,
+            "absorbed_solar": 7.168534200000002
+          },
+          "storage_change_kWh": -13.88348473887254,
+          "accepted_steps": 222
+        },
+        {
+          "hour": 24.0,
+          "air_C": 19.613753129923737,
+          "inner_C": [
+            19.9879255144146,
+            20.037845806245457,
+            20.03545991998169,
+            20.044980966394803,
+            20.311923547705703,
+            19.99327071883488
+          ],
+          "outer_C": [
+            3.766134409372569,
+            3.6214603635148137,
+            3.6348537772468603,
+            3.638057436071051,
+            16.69290415381215,
+            16.18551522591332
+          ],
+          "signed_cumulative_kWh": {
+            "heater": 6.0,
+            "ventilation": -3.382105847132359,
+            "boundary_convection": -8.88753784284033,
+            "exterior_longwave": -27.094197590909843,
+            "absorbed_solar": 7.168534200000002
+          },
+          "storage_change_kWh": -26.195307080868588,
+          "accepted_steps": 226
+        }
+      ],
+      "max_surface_residual_W": 9.837776815402322e-09,
+      "max_interior_lw_residual_W": 2.864908310584724e-11,
+      "max_integrated_energy_residual_J": 6.158273890832788e-05,
+      "max_newton_iterations": 4
+    },
+    {
+      "cells_per_layer": 8,
+      "material_cells": 240,
+      "method": "BDF",
+      "rtol": 1e-09,
+      "endpoints": [
+        {
+          "hour": 6.0,
+          "air_C": 19.118403503688057,
+          "inner_C": [
+            19.561800804389918,
+            19.56261875651984,
+            19.5626170407852,
+            19.562617040786677,
+            19.675682344523295,
+            19.498900116032473
+          ],
+          "outer_C": [
+            3.8230702455851997,
+            3.642032520371515,
+            3.659943292937328,
+            3.659943292937669,
+            18.462481360990466,
+            17.48569135597802
+          ],
+          "signed_cumulative_kWh": {
+            "heater": 0.0,
+            "ventilation": -0.8609272948289891,
+            "boundary_convection": -3.5616017419865718,
+            "exterior_longwave": -8.280687899631886,
+            "absorbed_solar": 0.0
+          },
+          "storage_change_kWh": -12.703216936437457,
+          "accepted_steps": 270
+        },
+        {
+          "hour": 14.0,
+          "air_C": 23.170802209294038,
+          "inner_C": [
+            21.91149689475145,
+            21.9302336085492,
+            21.93090913255861,
+            21.931482989573,
+            21.531608084351717,
+            22.274159054176835
+          ],
+          "outer_C": [
+            9.462726205259457,
+            9.369009025512696,
+            9.37761025168794,
+            13.442196338012593,
+            17.58365257268821,
+            16.49186902997434
+          ],
+          "signed_cumulative_kWh": {
+            "heater": 6.000000000000002,
+            "ventilation": -1.8548027295632517,
+            "boundary_convection": -10.585179514466285,
+            "exterior_longwave": -14.642058125081443,
+            "absorbed_solar": 7.168534200000006
+          },
+          "storage_change_kWh": -13.913506169092216,
+          "accepted_steps": 241
+        },
+        {
+          "hour": 24.0,
+          "air_C": 19.638939398633454,
+          "inner_C": [
+            20.016692744583565,
+            20.06610039120949,
+            20.06375429061211,
+            20.073259371994936,
+            20.333452222724418,
+            20.017523453502008
+          ],
+          "outer_C": [
+            3.7670731490234743,
+            3.621793825604243,
+            3.635209616826728,
+            3.638469745400755,
+            16.696780637390077,
+            16.185789289136267
+          ],
+          "signed_cumulative_kWh": {
+            "heater": 6.000000000000002,
+            "ventilation": -3.381978083348357,
+            "boundary_convection": -8.927942845150046,
+            "exterior_longwave": -27.099985793602524,
+            "absorbed_solar": 7.168534200000006
+          },
+          "storage_change_kWh": -26.241372522070378,
+          "accepted_steps": 247
+        }
+      ],
+      "max_surface_residual_W": 9.795151356684073e-09,
+      "max_interior_lw_residual_W": 2.8194335754960775e-11,
+      "max_integrated_energy_residual_J": 0.0001072550048775156,
+      "max_newton_iterations": 4
+    },
+    {
+      "cells_per_layer": 16,
+      "material_cells": 480,
+      "method": "BDF",
+      "rtol": 1e-09,
+      "endpoints": [
+        {
+          "hour": 6.0,
+          "air_C": 19.121328117957376,
+          "inner_C": [
+            19.5652217476445,
+            19.565841965441052,
+            19.5658182460146,
+            19.565818246013635,
+            19.678283280396613,
+            19.50173710445091
+          ],
+          "outer_C": [
+            3.823660873731342,
+            3.6422238050948295,
+            3.660089419439487,
+            3.660089419444944,
+            18.4650897248859,
+            17.48579546289352
+          ],
+          "signed_cumulative_kWh": {
+            "heater": 0.0,
+            "ventilation": -0.8611593691326513,
+            "boundary_convection": -3.5668107430871316,
+            "exterior_longwave": -8.281506799276253,
+            "absorbed_solar": 0.0
+          },
+          "storage_change_kWh": -12.709476911512866,
+          "accepted_steps": 278
+        },
+        {
+          "hour": 14.0,
+          "air_C": 23.16175210300446,
+          "inner_C": [
+            21.90217724890755,
+            21.920659593585754,
+            21.921366868610164,
+            21.92185074085137,
+            21.52235931574978,
+            22.265281429729782
+          ],
+          "outer_C": [
+            9.462867309163585,
+            9.36906737346851,
+            9.377680134891534,
+            13.442221339703053,
+            17.585444190218823,
+            16.491902411358467
+          ],
+          "signed_cumulative_kWh": {
+            "heater": 6.000000000000001,
+            "ventilation": -1.8538488114808847,
+            "boundary_convection": -10.592647995220114,
+            "exterior_longwave": -14.643052816279187,
+            "absorbed_solar": 7.168534200000003
+          },
+          "storage_change_kWh": -13.921015422968594,
+          "accepted_steps": 251
+        },
+        {
+          "hour": 24.0,
+          "air_C": 19.645217981347002,
+          "inner_C": [
+            20.023803101132444,
+            20.07308056879458,
+            20.07074244523733,
+            20.0802579076626,
+            20.338964274828243,
+            20.023590147360323
+          ],
+          "outer_C": [
+            3.767299028799073,
+            3.6218738003821613,
+            3.635294315615454,
+            3.6385670001295694,
+            16.69775096958739,
+            16.18585817762886
+          ],
+          "signed_cumulative_kWh": {
+            "heater": 6.000000000000001,
+            "ventilation": -3.381981788266808,
+            "boundary_convection": -8.93808721766866,
+            "exterior_longwave": -27.101475942526697,
+            "absorbed_solar": 7.168534200000003
+          },
+          "storage_change_kWh": -26.2530107484763,
+          "accepted_steps": 259
+        }
+      ],
+      "max_surface_residual_W": 9.742624082487161e-09,
+      "max_interior_lw_residual_W": 2.9103830456733704e-11,
+      "max_integrated_energy_residual_J": 6.254836648622586e-05,
+      "max_newton_iterations": 3
+    },
+    {
+      "cells_per_layer": 4,
+      "material_cells": 120,
+      "method": "Radau",
+      "rtol": 1e-10,
+      "endpoints": [
+        {
+          "hour": 6.0,
+          "air_C": 19.106297374293945,
+          "inner_C": [
+            19.5475347460403,
+            19.549079840420177,
+            19.54914529586432,
+            19.54914529586432,
+            19.665418598947383,
+            19.487228808153873
+          ],
+          "outer_C": [
+            3.820551676998491,
+            3.641263134797896,
+            3.659443509105756,
+            3.659443509105756,
+            18.452045718290606,
+            17.48527779782313
+          ],
+          "signed_cumulative_kWh": {
+            "heater": 0.0,
+            "ventilation": -0.860067009959063,
+            "boundary_convection": -3.541366615920526,
+            "exterior_longwave": -8.277703706237123,
+            "absorbed_solar": 0.0
+          },
+          "storage_change_kWh": -12.679137332112987,
+          "accepted_steps": 394
+        },
+        {
+          "hour": 14.0,
+          "air_C": 23.20837120657876,
+          "inner_C": [
+            21.950762547445777,
+            21.970527188187532,
+            21.971111262396278,
+            21.97200618679841,
+            21.56863036450352,
+            22.310816605988293
+          ],
+          "outer_C": [
+            9.462151935786437,
+            9.368769299104827,
+            9.377314269929286,
+            13.442086230860411,
+            17.57645957629569,
+            16.49172959393502
+          ],
+          "signed_cumulative_kWh": {
+            "heater": 6.000000000000001,
+            "ventilation": -1.8583581476365054,
+            "boundary_convection": -10.555448622851994,
+            "exterior_longwave": -14.638212164263503,
+            "absorbed_solar": 7.168534200000004
+          },
+          "storage_change_kWh": -13.883484734744343,
+          "accepted_steps": 279
+        },
+        {
+          "hour": 24.0,
+          "air_C": 19.61375312857001,
+          "inner_C": [
+            19.987925512078107,
+            20.037845803985363,
+            20.035459917745925,
+            20.044980964146703,
+            20.311923548571485,
+            19.993270717716427
+          ],
+          "outer_C": [
+            3.7661344091134765,
+            3.621460363195297,
+            3.6348537757721147,
+            3.638057433541917,
+            16.692904153683628,
+            16.185515225543895
+          ],
+          "signed_cumulative_kWh": {
+            "heater": 6.000000000000001,
+            "ventilation": -3.382105847155422,
+            "boundary_convection": -8.887537813580503,
+            "exterior_longwave": -27.09419762219168,
+            "absorbed_solar": 7.168534200000004
+          },
+          "storage_change_kWh": -26.19530708291404,
+          "accepted_steps": 267
+        }
+      ],
+      "max_surface_residual_W": 9.838039716214553e-09,
+      "max_interior_lw_residual_W": 2.9103830456733704e-11,
+      "max_integrated_energy_residual_J": 5.796323421236593e-05,
+      "max_newton_iterations": 4
+    }
+  ],
+  "mesh_2_to_4": {
+    "air_C": 0.15884861168092357,
+    "inner_C": 0.18479190584747585,
+    "outer_C": 0.042214261155493205,
+    "storage_change_kWh": 0.17579913674126146
+  },
+  "mesh_4_to_8": {
+    "air_C": 0.037568994326363736,
+    "inner_C": 0.040523193234434984,
+    "outer_C": 0.010435630046060851,
+    "storage_change_kWh": 0.046065441201790236
+  },
+  "mesh_8_to_16": {
+    "air_C": 0.009050106289578252,
+    "inner_C": 0.009632248721629821,
+    "outer_C": 0.0026083638954332855,
+    "storage_change_kWh": 0.01163822640592116
+  },
+  "temporal_BDF_vs_Radau_n4": {
+    "air_C": 2.9583588911918923e-09,
+    "inner_C": 4.153207555646077e-09,
+    "outer_C": 5.053277618571883e-08,
+    "storage_change_kWh": 2.7957867132499814e-08
+  }
+}

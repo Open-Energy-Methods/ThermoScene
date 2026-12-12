@@ -1,0 +1,333 @@
+{
+  "status": "PASS_conservative_airflow_and_duct_diagnostics_not_building_validation",
+  "source": {
+    "archive_sha256": "0e5759ef7cfe59f7b93b89321c10864886187bf62de95c9c1a76f432e5049f50",
+    "doi": "10.15129/8a86bbbb-7be8-4a87-be76-0372985ea228",
+    "attribution": "Paul Strachan and Ingo Heusler, Twin_House_1 modelling specification v6, sections 3.8 and 3.10; University of Strathclyde, CC BY 4.0 dataset; derived airflow diagnostics.",
+    "geometry_sha256": "d2be877fa2847532cb1e2d9f7ceeb4bf9fd50f12e4d53207adde2d4603593667",
+    "prepared_manifest_sha256": "0076e30be5e1b7bb27c4bddabb90e952bd9438d0824228dfd1b13ae125623743"
+  },
+  "assumptions": {
+    "rho_kg_m3": 1.2,
+    "cp_J_kgK": 1005.0,
+    "mechanical": "Supply living; equal exhaust bath and child; inferred transfer through corridor. Makeup/exfil allocated to living as explicit assumption. Alternative scales exhaust to supply. Neither estimates pressure or leakage.",
+    "door": "Plan opening dimensions; Boussinesq neutral-plane bidirectional exchange superposed on directed net flow, Cd sensitivity; not pressure-coupled. Sealed doors zero airflow.",
+    "duct": "Corrected replay or raw physical model, never both. UA cellar=1 and kitchen=6 W/K are hypothetical, not fitted. Duct zero flow ignores stagnant heat transfer. Implied cellar gain is algebraic diagnostic using assumed constant air properties.",
+    "transient": "Air-only artificial three-hour forcing, excludes fabric, solar, leakage, moisture. No empirical temperature scoring."
+  },
+  "rooms": [
+    "kitchen",
+    "lobby",
+    "living",
+    "bedroom",
+    "corridor",
+    "bath",
+    "child"
+  ],
+  "volumes_m3": [
+    18.567478125,
+    14.572359375000001,
+    83.95756087500001,
+    27.916055999999998,
+    13.626442500000003,
+    17.260160499999998,
+    27.91605599999999
+  ],
+  "opening_dimensions_m": {
+    "living:corridor": [
+      0.935,
+      1.95
+    ],
+    "corridor:bath": [
+      0.935,
+      1.95
+    ],
+    "corridor:child": [
+      0.935,
+      1.95
+    ]
+  },
+  "checks": {
+    "mechanical_mass_enthalpy_isothermal": true,
+    "doorway_quadrature_symmetry_dissipation": true,
+    "duct_zero_flow_zero_ua_energy": true,
+    "invalid_flow_rejection": true,
+    "matrix_exponential_max_K": 1.673328142715036e-12
+  },
+  "doorway_flow_each_direction_m3_h": {
+    "0": 0.0,
+    "0.1": 114.8710659964475,
+    "1": 362.97576707162784,
+    "5": 808.8885628027294,
+    "10": 1139.1350830533972
+  },
+  "controlled": {
+    "0.0": {
+      "DOP853": {
+        "endpoints_C": [
+          [
+            17.072634170202985,
+            20.0,
+            25.940744386748904,
+            20.0,
+            25.597149557570972,
+            24.33908077216724,
+            23.575630570819982
+          ],
+          [
+            14.125529527801312,
+            20.0,
+            15.642775999269809,
+            20.0,
+            16.282143461822937,
+            18.459937564921386,
+            19.545652604668767
+          ],
+          [
+            16.418569933412314,
+            20.0,
+            22.868128632487277,
+            20.0,
+            22.41309834770312,
+            20.93699479571969,
+            20.39207739652113
+          ]
+        ],
+        "max_energy_residual_J": 6.984919309616089e-10,
+        "external_energy_J": 282569.2260566861
+      },
+      "Radau": {
+        "endpoints_C": [
+          [
+            17.072634170202985,
+            20.0,
+            25.940744386748705,
+            20.0,
+            25.597149557571917,
+            24.339080772171766,
+            23.57563057082171
+          ],
+          [
+            14.12552952780132,
+            20.0,
+            15.642775999269846,
+            20.0,
+            16.282143461822354,
+            18.459937564919127,
+            19.5456526046681
+          ],
+          [
+            16.418569933412332,
+            20.0,
+            22.868128632487263,
+            20.0,
+            22.41309834770338,
+            20.936994795720615,
+            20.39207739652137
+          ]
+        ],
+        "max_energy_residual_J": 1.6298145055770874e-09,
+        "external_energy_J": 282569.2260567152
+      },
+      "max_endpoint_delta_K": 4.526157226791838e-12
+    },
+    "0.325": {
+      "DOP853": {
+        "endpoints_C": [
+          [
+            17.072634170202978,
+            20.0,
+            25.253214698362935,
+            20.0,
+            24.690910927156853,
+            24.345720568944756,
+            24.183152182314178
+          ],
+          [
+            14.125529527801318,
+            20.0,
+            16.648852407336385,
+            20.0,
+            17.503791276544685,
+            18.002908682219797,
+            18.229605616230838
+          ],
+          [
+            16.418569933412325,
+            20.0,
+            22.480491192060796,
+            20.0,
+            21.87568728144003,
+            21.508239263615653,
+            21.338444332923167
+          ]
+        ],
+        "max_energy_residual_J": 1.5133991837501526e-09,
+        "external_energy_J": 278240.29942639964
+      },
+      "Radau": {
+        "endpoints_C": [
+          [
+            17.072634170203038,
+            20.0,
+            25.253214698362278,
+            20.0,
+            24.690910927162445,
+            24.3457205689515,
+            24.183152182323195
+          ],
+          [
+            14.125529527801373,
+            20.0,
+            16.648852404635846,
+            20.0,
+            17.503791273465964,
+            18.002908678942607,
+            18.229605612880917
+          ],
+          [
+            16.41856993341234,
+            20.0,
+            22.480491192417734,
+            20.0,
+            21.87568728177895,
+            21.508239263950422,
+            21.338444333223453
+          ]
+        ],
+        "max_energy_residual_J": 1.6298145055770874e-09,
+        "external_energy_J": 278240.29948518786
+      },
+      "max_endpoint_delta_K": 3.3499212293008895e-09
+    },
+    "0.65": {
+      "DOP853": {
+        "endpoints_C": [
+          [
+            17.072634170202974,
+            20.0,
+            25.030835176072365,
+            20.0,
+            24.60982015810709,
+            24.379314693085938,
+            24.27812854606652
+          ],
+          [
+            14.125529527801314,
+            20.0,
+            16.924578383090388,
+            20.0,
+            17.5444623467471,
+            17.872752573062016,
+            18.01317254409138
+          ],
+          [
+            16.418569933412318,
+            20.0,
+            22.320835877622965,
+            20.0,
+            21.875782646041664,
+            21.633579110375994,
+            21.52838608515332
+          ]
+        ],
+        "max_energy_residual_J": 1.9208528101444244e-09,
+        "external_energy_J": 271080.0834575224
+      },
+      "Radau": {
+        "endpoints_C": [
+          [
+            17.072634170203028,
+            20.0,
+            25.03083517607285,
+            20.0,
+            24.609820158109,
+            24.379314693088435,
+            24.278128546069457
+          ],
+          [
+            14.125529527801357,
+            20.0,
+            16.92457838300478,
+            20.0,
+            17.54446234665267,
+            17.87275257296314,
+            18.013172543990795
+          ],
+          [
+            16.41856993341233,
+            20.0,
+            22.320835878743768,
+            20.0,
+            21.875782647285483,
+            21.633579111680984,
+            21.528386086482694
+          ]
+        ],
+        "max_energy_residual_J": 1.862645149230957e-09,
+        "external_energy_J": 271080.0836633697
+      },
+      "max_endpoint_delta_K": 1.3293757206156442e-09
+    }
+  },
+  "measured_diagnostics": {
+    "N2_10min": {
+      "intervals": 5904,
+      "makeup_m3": 68.67551766666656,
+      "exfil_m3": 60.82743400000005,
+      "max_makeup_m3_h": 3.194999999999993,
+      "max_exfil_m3_h": 1.3413850000000025,
+      "max_flow_residual_m3_h": 0.0,
+      "kitchen_replay_kWh": -68.93717775227366,
+      "implied_cellar_to_duct_kWh": 0.8916419411192512
+    },
+    "O5_10min": {
+      "intervals": 5904,
+      "makeup_m3": 59.194180749999916,
+      "exfil_m3": 55.91728283333334,
+      "max_makeup_m3_h": 4.839500000000001,
+      "max_exfil_m3_h": 0.9873050000000063,
+      "max_flow_residual_m3_h": 0.0,
+      "kitchen_replay_kWh": -69.47600166967072,
+      "implied_cellar_to_duct_kWh": 1.912779633178837
+    },
+    "N2_60min": {
+      "intervals": 984,
+      "makeup_m3": 24.73624700000005,
+      "exfil_m3": 16.948695000000072,
+      "max_makeup_m3_h": 1.4168780000000112,
+      "max_exfil_m3_h": 0.2988890000000026,
+      "max_flow_residual_m3_h": 0.0,
+      "kitchen_replay_kWh": -68.9309869763763,
+      "implied_cellar_to_duct_kWh": 0.8983511909740952
+    },
+    "O5_60min": {
+      "intervals": 984,
+      "makeup_m3": 12.89771499999982,
+      "exfil_m3": 11.799451000000161,
+      "max_makeup_m3_h": 0.975395000000006,
+      "max_exfil_m3_h": 0.19738800000000367,
+      "max_flow_residual_m3_h": 0.0,
+      "kitchen_replay_kWh": -69.46318635815092,
+      "implied_cellar_to_duct_kWh": 1.9198555706846072
+    }
+  },
+  "files": {
+    "N2_airflow_10min.csv": {
+      "sha256": "7663e1a7b3c546686cfa14904e5ce4b51853b73feb34bc58166026d22ea83855",
+      "rows": 5904
+    },
+    "O5_airflow_10min.csv": {
+      "sha256": "d975bc73501d9be2213c635dd28f354d9baeafd3c1a4949251ef636055b0c11b",
+      "rows": 5904
+    },
+    "N2_airflow_60min.csv": {
+      "sha256": "b6f717e735ad0a776654e8f7b2ea130d725613cb251526ec8684523f6ad81929",
+      "rows": 984
+    },
+    "O5_airflow_60min.csv": {
+      "sha256": "92ebbb757f863823dd469f0aa6a90fa79a041dbe18f137183a383aa5d7a42479",
+      "rows": 984
+    }
+  }
+}

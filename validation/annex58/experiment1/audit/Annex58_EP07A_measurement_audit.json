@@ -1,0 +1,1963 @@
+{
+  "archive_sha256": "0e5759ef7cfe59f7b93b89321c10864886187bf62de95c9c1a76f432e5049f50",
+  "archive_files": 68,
+  "workbooks": {
+    "Annex58_N2_10min": {
+      "file": "Specification_files/Measured_data_supplied/Experiment_1/Twin_house_exp1_house_N2_10min_ductwork_correction.xls",
+      "rows": 5905,
+      "columns": 36,
+      "first": "2013-08-21T00:00:00",
+      "last": "2013-10-01T00:00:00",
+      "bad_steps": 0,
+      "channels": [
+        {
+          "name": "N2_attic_east_AT",
+          "unit": "\u00b0C",
+          "nonfinite": 0,
+          "min": 15.00654,
+          "max": 24.230629
+        },
+        {
+          "name": "N2_attic_west_AT",
+          "unit": "\u00b0C",
+          "nonfinite": 0,
+          "min": 14.869951,
+          "max": 24.17787
+        },
+        {
+          "name": "N2_cellar_AT",
+          "unit": "\u00b0C",
+          "nonfinite": 0,
+          "min": 15.854889,
+          "max": 20.314678
+        },
+        {
+          "name": "N2_living_AT_h67cm",
+          "unit": "\u00b0C",
+          "nonfinite": 0,
+          "min": 15.023169,
+          "max": 29.945862
+        },
+        {
+          "name": "N2_living_AT_h125cm",
+          "unit": "\u00b0C",
+          "nonfinite": 0,
+          "min": 15.050229,
+          "max": 30.125799
+        },
+        {
+          "name": "N2_living_AT_h187cm",
+          "unit": "\u00b0C",
+          "nonfinite": 0,
+          "min": 15.10068,
+          "max": 31.521521
+        },
+        {
+          "name": "N2_corridor_AT",
+          "unit": "\u00b0C",
+          "nonfinite": 0,
+          "min": 15.676419,
+          "max": 30.43639
+        },
+        {
+          "name": "N2_bath_AT",
+          "unit": "\u00b0C",
+          "nonfinite": 0,
+          "min": 15.524359,
+          "max": 32.333626
+        },
+        {
+          "name": "N2_child_AT",
+          "unit": "\u00b0C",
+          "nonfinite": 0,
+          "min": 15.5603,
+          "max": 30.060902
+        },
+        {
+          "name": "N2_kitchen_AT",
+          "unit": "\u00b0C",
+          "nonfinite": 0,
+          "min": 15.24169,
+          "max": 31.105942
+        },
+        {
+          "name": "N2_doorway_AT",
+          "unit": "\u00b0C",
+          "nonfinite": 0,
+          "min": 15.591321,
+          "max": 30.115118
+        },
+        {
+          "name": "N2_bedroom_AT",
+          "unit": "\u00b0C",
+          "nonfinite": 0,
+          "min": 16.104549,
+          "max": 30.114792
+        },
+        {
+          "name": "N2_living_rH_h125cm",
+          "unit": "%",
+          "nonfinite": 0,
+          "min": 27.349451,
+          "max": 69.494469
+        },
+        {
+          "name": "N2_westfacade_S_IS_T",
+          "unit": "\u00b0C",
+          "nonfinite": 0,
+          "min": 14.84269,
+          "max": 29.694128
+        },
+        {
+          "name": "N2_westfacade_S_IS_HF",
+          "unit": "W/m\u00b2",
+          "nonfinite": 0,
+          "min": -18.455074,
+          "max": 5.606294
+        },
+        {
+          "name": "N2_westfacade_S_BL1_T",
+          "unit": "\u00b0C",
+          "nonfinite": 0,
+          "min": 13.522591,
+          "max": 25.08392
+        },
+        {
+          "name": "N2_westfacade_S_BL1_HF",
+          "unit": "W/m\u00b2",
+          "nonfinite": 0,
+          "min": -8.954592,
+          "max": 8.146397
+        },
+        {
+          "name": "N2_westfacade_S_ES_T",
+          "unit": "\u00b0C",
+          "nonfinite": 0,
+          "min": 2.454316,
+          "max": 38.176121
+        },
+        {
+          "name": "N2_heat_elP_living_room",
+          "unit": "W",
+          "nonfinite": 0,
+          "min": 0.0,
+          "max": 1838.221069
+        },
+        {
+          "name": "N2_heat_elP_bath_room",
+          "unit": "W",
+          "nonfinite": 0,
+          "min": 0.0,
+          "max": 777.348083
+        },
+        {
+          "name": "N2_heat_elP_children_room",
+          "unit": "W",
+          "nonfinite": 0,
+          "min": 0.02145,
+          "max": 778.521362
+        },
+        {
+          "name": "N2_heat_elP_kitchen",
+          "unit": "W",
+          "nonfinite": 0,
+          "min": 0.023617,
+          "max": 770.576538
+        },
+        {
+          "name": "N2-Heat-Input-Kitchen",
+          "unit": "W",
+          "nonfinite": 0,
+          "min": -181.7359448291217,
+          "max": 17.67469761124875
+        },
+        {
+          "name": "N2_heat_elP_doorway",
+          "unit": "W",
+          "nonfinite": 0,
+          "min": 0.0141,
+          "max": 764.675171
+        },
+        {
+          "name": "N2_heat_elP_bedroom",
+          "unit": "W",
+          "nonfinite": 0,
+          "min": 0.03845,
+          "max": 786.629395
+        },
+        {
+          "name": "N2_vent_ODA_AT",
+          "unit": "\u00b0C",
+          "nonfinite": 0,
+          "min": 6.225732,
+          "max": 24.434971
+        },
+        {
+          "name": "N2_vent_SUA_AT",
+          "unit": "\u00b0C",
+          "nonfinite": 0,
+          "min": 8.344131,
+          "max": 25.05092
+        },
+        {
+          "name": "N2_vent_SUA_corr_AT",
+          "unit": "\u00b0C",
+          "nonfinite": 0,
+          "min": 10.600037420693438,
+          "max": 25.579484932775465
+        },
+        {
+          "name": "N2_vent_EHA_AT",
+          "unit": "\u00b0C",
+          "nonfinite": 0,
+          "min": 15.766521,
+          "max": 30.539021
+        },
+        {
+          "name": "N2_vent_SUA_VFR",
+          "unit": "m\u00b3/h",
+          "nonfinite": 0,
+          "min": 116.812607,
+          "max": 121.336807
+        },
+        {
+          "name": "N2_vent_EHA_VFR",
+          "unit": "m\u00b3/h",
+          "nonfinite": 0,
+          "min": 119.1353,
+          "max": 120.8797
+        },
+        {
+          "name": "N2_vent_SUA_fan_elP",
+          "unit": "W",
+          "nonfinite": 0,
+          "min": 43.932121,
+          "max": 55.296459
+        },
+        {
+          "name": "N2_vent_EHA_fan_elP",
+          "unit": "W",
+          "nonfinite": 0,
+          "min": 31.774622,
+          "max": 65.653503
+        },
+        {
+          "name": "N2_vent_thP",
+          "unit": "W",
+          "nonfinite": 0,
+          "min": -784.253296,
+          "max": 106.597694
+        }
+      ]
+    },
+    "Annex58_N2_60min": {
+      "file": "Specification_files/Measured_data_supplied/Experiment_1/Twin_house_exp1_house_N2_60min_ductwork_correction.xls",
+      "rows": 985,
+      "columns": 36,
+      "first": "2013-08-21T00:00:00",
+      "last": "2013-10-01T00:00:00",
+      "bad_steps": 0,
+      "channels": [
+        {
+          "name": "N2_attic_east_AT",
+          "unit": "\u00b0C",
+          "nonfinite": 0,
+          "min": 15.014901,
+          "max": 24.219793
+        },
+        {
+          "name": "N2_attic_west_AT",
+          "unit": "\u00b0C",
+          "nonfinite": 0,
+          "min": 14.880756,
+          "max": 24.1665
+        },
+        {
+          "name": "N2_cellar_AT",
+          "unit": "\u00b0C",
+          "nonfinite": 0,
+          "min": 15.859577,
+          "max": 20.278355
+        },
+        {
+          "name": "N2_living_AT_h67cm",
+          "unit": "\u00b0C",
+          "nonfinite": 0,
+          "min": 15.040746,
+          "max": 29.897327
+        },
+        {
+          "name": "N2_living_AT_h125cm",
+          "unit": "\u00b0C",
+          "nonfinite": 0,
+          "min": 15.061979,
+          "max": 30.033632
+        },
+        {
+          "name": "N2_living_AT_h187cm",
+          "unit": "\u00b0C",
+          "nonfinite": 0,
+          "min": 15.1149,
+          "max": 31.456266
+        },
+        {
+          "name": "N2_corridor_AT",
+          "unit": "\u00b0C",
+          "nonfinite": 0,
+          "min": 15.691545,
+          "max": 30.416292
+        },
+        {
+          "name": "N2_bath_AT",
+          "unit": "\u00b0C",
+          "nonfinite": 0,
+          "min": 15.536791,
+          "max": 31.985565
+        },
+        {
+          "name": "N2_child_AT",
+          "unit": "\u00b0C",
+          "nonfinite": 0,
+          "min": 15.572086,
+          "max": 30.023588
+        },
+        {
+          "name": "N2_kitchen_AT",
+          "unit": "\u00b0C",
+          "nonfinite": 0,
+          "min": 15.258602,
+          "max": 31.003414
+        },
+        {
+          "name": "N2_doorway_AT",
+          "unit": "\u00b0C",
+          "nonfinite": 0,
+          "min": 15.600116,
+          "max": 30.008001
+        },
+        {
+          "name": "N2_bedroom_AT",
+          "unit": "\u00b0C",
+          "nonfinite": 0,
+          "min": 16.115213,
+          "max": 30.021971
+        },
+        {
+          "name": "N2_living_rH_h125cm",
+          "unit": "%",
+          "nonfinite": 0,
+          "min": 27.633303,
+          "max": 69.397537
+        },
+        {
+          "name": "N2_westfacade_S_IS_T",
+          "unit": "\u00b0C",
+          "nonfinite": 0,
+          "min": 14.854868,
+          "max": 29.683311
+        },
+        {
+          "name": "N2_westfacade_S_IS_HF",
+          "unit": "W/m\u00b2",
+          "nonfinite": 0,
+          "min": -16.575602,
+          "max": 4.674575
+        },
+        {
+          "name": "N2_westfacade_S_BL1_T",
+          "unit": "\u00b0C",
+          "nonfinite": 0,
+          "min": 13.536695,
+          "max": 24.922255
+        },
+        {
+          "name": "N2_westfacade_S_BL1_HF",
+          "unit": "W/m\u00b2",
+          "nonfinite": 0,
+          "min": -8.872628,
+          "max": 7.828986
+        },
+        {
+          "name": "N2_westfacade_S_ES_T",
+          "unit": "\u00b0C",
+          "nonfinite": 0,
+          "min": 2.573378,
+          "max": 37.948387
+        },
+        {
+          "name": "N2_heat_elP_living_room",
+          "unit": "W",
+          "nonfinite": 0,
+          "min": 0.0,
+          "max": 1834.422485
+        },
+        {
+          "name": "N2_heat_elP_bath_room",
+          "unit": "W",
+          "nonfinite": 0,
+          "min": 0.0,
+          "max": 775.692078
+        },
+        {
+          "name": "N2_heat_elP_children_room",
+          "unit": "W",
+          "nonfinite": 0,
+          "min": 0.032883,
+          "max": 773.858643
+        },
+        {
+          "name": "N2_heat_elP_kitchen",
+          "unit": "W",
+          "nonfinite": 0,
+          "min": 0.032433,
+          "max": 768.921021
+        },
+        {
+          "name": "N2-Heat-Input-Kitchen",
+          "unit": "W",
+          "nonfinite": 0,
+          "min": -180.0690971965812,
+          "max": 16.808689266547372
+        },
+        {
+          "name": "N2_heat_elP_doorway",
+          "unit": "W",
+          "nonfinite": 0,
+          "min": 0.022833,
+          "max": 763.083923
+        },
+        {
+          "name": "N2_heat_elP_bedroom",
+          "unit": "W",
+          "nonfinite": 0,
+          "min": 0.052786,
+          "max": 785.583069
+        },
+        {
+          "name": "N2_vent_ODA_AT",
+          "unit": "\u00b0C",
+          "nonfinite": 0,
+          "min": 6.394341,
+          "max": 23.939121
+        },
+        {
+          "name": "N2_vent_SUA_AT",
+          "unit": "\u00b0C",
+          "nonfinite": 0,
+          "min": 8.507324,
+          "max": 24.706982
+        },
+        {
+          "name": "N2_vent_SUA_corr_AT",
+          "unit": "\u00b0C",
+          "nonfinite": 0,
+          "min": 10.73518790059162,
+          "max": 25.28312716037588
+        },
+        {
+          "name": "N2_vent_EHA_AT",
+          "unit": "\u00b0C",
+          "nonfinite": 0,
+          "min": 15.777867,
+          "max": 30.518736
+        },
+        {
+          "name": "N2_vent_SUA_VFR",
+          "unit": "m\u00b3/h",
+          "nonfinite": 0,
+          "min": 118.585579,
+          "max": 120.273964
+        },
+        {
+          "name": "N2_vent_EHA_VFR",
+          "unit": "m\u00b3/h",
+          "nonfinite": 0,
+          "min": 119.868233,
+          "max": 120.146881
+        },
+        {
+          "name": "N2_vent_SUA_fan_elP",
+          "unit": "W",
+          "nonfinite": 0,
+          "min": 44.404182,
+          "max": 54.039188
+        },
+        {
+          "name": "N2_vent_EHA_fan_elP",
+          "unit": "W",
+          "nonfinite": 0,
+          "min": 32.201088,
+          "max": 65.177231
+        },
+        {
+          "name": "N2_vent_thP",
+          "unit": "W",
+          "nonfinite": 0,
+          "min": -779.431274,
+          "max": 101.752716
+        }
+      ]
+    },
+    "Annex58_O5_10min": {
+      "file": "Specification_files/Measured_data_supplied/Experiment_1/Twin_house_exp1_house_O5_10min_ductwork_correction.xls",
+      "rows": 5905,
+      "columns": 36,
+      "first": "2013-08-21T00:00:00",
+      "last": "2013-10-01T00:00:00",
+      "bad_steps": 0,
+      "channels": [
+        {
+          "name": "O5_attic_east_AT",
+          "unit": "\u00b0C",
+          "nonfinite": 0,
+          "min": 16.069799,
+          "max": 24.39654
+        },
+        {
+          "name": "O5_attic_west_AT",
+          "unit": "\u00b0C",
+          "nonfinite": 0,
+          "min": 16.175011,
+          "max": 24.716862
+        },
+        {
+          "name": "O5_cellar_AT",
+          "unit": "\u00b0C",
+          "nonfinite": 0,
+          "min": 17.235699,
+          "max": 21.5889
+        },
+        {
+          "name": "O5_living_AT_h67cm",
+          "unit": "\u00b0C",
+          "nonfinite": 0,
+          "min": 16.26795,
+          "max": 32.945148
+        },
+        {
+          "name": "O5_living_AT_h125cm",
+          "unit": "\u00b0C",
+          "nonfinite": 0,
+          "min": 16.199739,
+          "max": 33.119511
+        },
+        {
+          "name": "O5_living_AT_h187cm",
+          "unit": "\u00b0C",
+          "nonfinite": 0,
+          "min": 16.309841,
+          "max": 33.708
+        },
+        {
+          "name": "O5_corridor_AT",
+          "unit": "\u00b0C",
+          "nonfinite": 0,
+          "min": 16.80563,
+          "max": 31.223469
+        },
+        {
+          "name": "O5_bath_AT",
+          "unit": "\u00b0C",
+          "nonfinite": 0,
+          "min": 16.688349,
+          "max": 32.118286
+        },
+        {
+          "name": "O5_child_AT",
+          "unit": "\u00b0C",
+          "nonfinite": 0,
+          "min": 16.87476,
+          "max": 31.07313
+        },
+        {
+          "name": "O5_kitchen_AT",
+          "unit": "\u00b0C",
+          "nonfinite": 0,
+          "min": 16.436569,
+          "max": 31.473438
+        },
+        {
+          "name": "O5_doorway_AT",
+          "unit": "\u00b0C",
+          "nonfinite": 0,
+          "min": 16.67803,
+          "max": 30.156292
+        },
+        {
+          "name": "O5_bedroom_AT",
+          "unit": "\u00b0C",
+          "nonfinite": 0,
+          "min": 17.41119,
+          "max": 30.068729
+        },
+        {
+          "name": "O5_living_rH_h125cm",
+          "unit": "%",
+          "nonfinite": 0,
+          "min": 22.8906,
+          "max": 61.551098
+        },
+        {
+          "name": "O5_westfacade_S_IS_T",
+          "unit": "\u00b0C",
+          "nonfinite": 0,
+          "min": 16.061201,
+          "max": 31.394241
+        },
+        {
+          "name": "O5_westfacade_S_IS_HF",
+          "unit": "W/m\u00b2",
+          "nonfinite": 0,
+          "min": -21.226269,
+          "max": 5.324181
+        },
+        {
+          "name": "O5_westfacade_S_BL1_T",
+          "unit": "\u00b0C",
+          "nonfinite": 0,
+          "min": 14.62999,
+          "max": 25.305439
+        },
+        {
+          "name": "O5_westfacade_S_BL1_HF",
+          "unit": "W/m\u00b2",
+          "nonfinite": 0,
+          "min": -7.98574,
+          "max": 7.098725
+        },
+        {
+          "name": "O5_westfacade_S_ES_T",
+          "unit": "\u00b0C",
+          "nonfinite": 0,
+          "min": 2.321184,
+          "max": 39.013927
+        },
+        {
+          "name": "O5_heat_elP_living_room",
+          "unit": "W",
+          "nonfinite": 0,
+          "min": 0.0,
+          "max": 1811.583984
+        },
+        {
+          "name": "O5_heat_elP_bath_room",
+          "unit": "W",
+          "nonfinite": 0,
+          "min": 0.0,
+          "max": 743.962952
+        },
+        {
+          "name": "O5_heat_elP_children_room",
+          "unit": "W",
+          "nonfinite": 0,
+          "min": 0.0302,
+          "max": 765.034058
+        },
+        {
+          "name": "O5_heat_elP_kitchen",
+          "unit": "W",
+          "nonfinite": 0,
+          "min": 0.0299,
+          "max": 670.661926
+        },
+        {
+          "name": "O5-Heat-Input-Kitchen",
+          "unit": "W",
+          "nonfinite": 0,
+          "min": -174.55210890834803,
+          "max": 11.26100719488399
+        },
+        {
+          "name": "O5_heat_elP_doorway",
+          "unit": "W",
+          "nonfinite": 0,
+          "min": 0.022033,
+          "max": 750.036987
+        },
+        {
+          "name": "O5_heat_elP_bedroom",
+          "unit": "W",
+          "nonfinite": 0,
+          "min": 0.0357,
+          "max": 734.356934
+        },
+        {
+          "name": "O5_vent_ODA_AT",
+          "unit": "\u00b0C",
+          "nonfinite": 0,
+          "min": 6.827532,
+          "max": 24.599859
+        },
+        {
+          "name": "O5_vent_SUA_AT",
+          "unit": "\u00b0C",
+          "nonfinite": 0,
+          "min": 8.851534,
+          "max": 25.716553
+        },
+        {
+          "name": "O5_vent_SUA_corr_AT",
+          "unit": "\u00b0C",
+          "nonfinite": 0,
+          "min": 11.256953795729215,
+          "max": 26.11090294728323
+        },
+        {
+          "name": "O5_vent_EHA_AT",
+          "unit": "\u00b0C",
+          "nonfinite": 0,
+          "min": 16.874552,
+          "max": 30.50733
+        },
+        {
+          "name": "O5_vent_SUA_VFR",
+          "unit": "m\u00b3/h",
+          "nonfinite": 0,
+          "min": 109.759804,
+          "max": 120.820999
+        },
+        {
+          "name": "O5_vent_EHA_VFR",
+          "unit": "m\u00b3/h",
+          "nonfinite": 0,
+          "min": 114.599304,
+          "max": 120.324013
+        },
+        {
+          "name": "O5_vent_SUA_fan_elP",
+          "unit": "W",
+          "nonfinite": 0,
+          "min": 38.103001,
+          "max": 49.545158
+        },
+        {
+          "name": "O5_vent_EHA_fan_elP",
+          "unit": "W",
+          "nonfinite": 0,
+          "min": 31.979059,
+          "max": 45.4809
+        },
+        {
+          "name": "O5_vent_thP",
+          "unit": "W",
+          "nonfinite": 23,
+          "min": -755.033264,
+          "max": -64.97628
+        }
+      ]
+    },
+    "Annex58_O5_60min": {
+      "file": "Specification_files/Measured_data_supplied/Experiment_1/Twin_house_exp1_house_O5_60min_ductwork_correction.xls",
+      "rows": 985,
+      "columns": 36,
+      "first": "2013-08-21T00:00:00",
+      "last": "2013-10-01T00:00:00",
+      "bad_steps": 0,
+      "channels": [
+        {
+          "name": "O5_attic_east_AT",
+          "unit": "\u00b0C",
+          "nonfinite": 0,
+          "min": 16.078072,
+          "max": 24.39624
+        },
+        {
+          "name": "O5_attic_west_AT",
+          "unit": "\u00b0C",
+          "nonfinite": 0,
+          "min": 16.182873,
+          "max": 24.745014
+        },
+        {
+          "name": "O5_cellar_AT",
+          "unit": "\u00b0C",
+          "nonfinite": 0,
+          "min": 17.239403,
+          "max": 21.578623
+        },
+        {
+          "name": "O5_living_AT_h67cm",
+          "unit": "\u00b0C",
+          "nonfinite": 0,
+          "min": 16.284815,
+          "max": 32.858231
+        },
+        {
+          "name": "O5_living_AT_h125cm",
+          "unit": "\u00b0C",
+          "nonfinite": 0,
+          "min": 16.216057,
+          "max": 33.075764
+        },
+        {
+          "name": "O5_living_AT_h187cm",
+          "unit": "\u00b0C",
+          "nonfinite": 0,
+          "min": 16.319492,
+          "max": 33.649128
+        },
+        {
+          "name": "O5_corridor_AT",
+          "unit": "\u00b0C",
+          "nonfinite": 0,
+          "min": 16.817743,
+          "max": 31.171324
+        },
+        {
+          "name": "O5_bath_AT",
+          "unit": "\u00b0C",
+          "nonfinite": 0,
+          "min": 16.706659,
+          "max": 31.80472
+        },
+        {
+          "name": "O5_child_AT",
+          "unit": "\u00b0C",
+          "nonfinite": 0,
+          "min": 16.888756,
+          "max": 30.994341
+        },
+        {
+          "name": "O5_kitchen_AT",
+          "unit": "\u00b0C",
+          "nonfinite": 0,
+          "min": 16.450716,
+          "max": 31.351343
+        },
+        {
+          "name": "O5_doorway_AT",
+          "unit": "\u00b0C",
+          "nonfinite": 0,
+          "min": 16.692762,
+          "max": 30.007872
+        },
+        {
+          "name": "O5_bedroom_AT",
+          "unit": "\u00b0C",
+          "nonfinite": 0,
+          "min": 17.425301,
+          "max": 30.033813
+        },
+        {
+          "name": "O5_living_rH_h125cm",
+          "unit": "%",
+          "nonfinite": 0,
+          "min": 23.113657,
+          "max": 61.494099
+        },
+        {
+          "name": "O5_westfacade_S_IS_T",
+          "unit": "\u00b0C",
+          "nonfinite": 0,
+          "min": 16.080208,
+          "max": 31.371229
+        },
+        {
+          "name": "O5_westfacade_S_IS_HF",
+          "unit": "W/m\u00b2",
+          "nonfinite": 0,
+          "min": -20.790222,
+          "max": 4.813064
+        },
+        {
+          "name": "O5_westfacade_S_BL1_T",
+          "unit": "\u00b0C",
+          "nonfinite": 0,
+          "min": 14.643646,
+          "max": 25.284996
+        },
+        {
+          "name": "O5_westfacade_S_BL1_HF",
+          "unit": "W/m\u00b2",
+          "nonfinite": 0,
+          "min": -7.902217,
+          "max": 6.904062
+        },
+        {
+          "name": "O5_westfacade_S_ES_T",
+          "unit": "\u00b0C",
+          "nonfinite": 0,
+          "min": 2.437144,
+          "max": 38.586727
+        },
+        {
+          "name": "O5_heat_elP_living_room",
+          "unit": "W",
+          "nonfinite": 0,
+          "min": 0.0,
+          "max": 1809.267822
+        },
+        {
+          "name": "O5_heat_elP_bath_room",
+          "unit": "W",
+          "nonfinite": 0,
+          "min": 0.0,
+          "max": 741.599426
+        },
+        {
+          "name": "O5_heat_elP_children_room",
+          "unit": "W",
+          "nonfinite": 0,
+          "min": 0.035369,
+          "max": 764.048828
+        },
+        {
+          "name": "O5_heat_elP_kitchen",
+          "unit": "W",
+          "nonfinite": 0,
+          "min": 0.039283,
+          "max": 669.113098
+        },
+        {
+          "name": "O5-Heat-Input-Kitchen",
+          "unit": "W",
+          "nonfinite": 0,
+          "min": -172.7649875257199,
+          "max": 9.817612860188571
+        },
+        {
+          "name": "O5_heat_elP_doorway",
+          "unit": "W",
+          "nonfinite": 0,
+          "min": 0.027011,
+          "max": 654.610657
+        },
+        {
+          "name": "O5_heat_elP_bedroom",
+          "unit": "W",
+          "nonfinite": 0,
+          "min": 0.052058,
+          "max": 723.035461
+        },
+        {
+          "name": "O5_vent_ODA_AT",
+          "unit": "\u00b0C",
+          "nonfinite": 0,
+          "min": 7.056454,
+          "max": 24.213556
+        },
+        {
+          "name": "O5_vent_SUA_AT",
+          "unit": "\u00b0C",
+          "nonfinite": 0,
+          "min": 9.055018,
+          "max": 25.386507
+        },
+        {
+          "name": "O5_vent_SUA_corr_AT",
+          "unit": "\u00b0C",
+          "nonfinite": 0,
+          "min": 11.42712409111054,
+          "max": 25.831605841056014
+        },
+        {
+          "name": "O5_vent_EHA_AT",
+          "unit": "\u00b0C",
+          "nonfinite": 0,
+          "min": 16.887192,
+          "max": 30.439869
+        },
+        {
+          "name": "O5_vent_SUA_VFR",
+          "unit": "m\u00b3/h",
+          "nonfinite": 0,
+          "min": 118.010323,
+          "max": 120.190033
+        },
+        {
+          "name": "O5_vent_EHA_VFR",
+          "unit": "m\u00b3/h",
+          "nonfinite": 0,
+          "min": 118.985718,
+          "max": 120.040596
+        },
+        {
+          "name": "O5_vent_SUA_fan_elP",
+          "unit": "W",
+          "nonfinite": 0,
+          "min": 42.011887,
+          "max": 48.21077
+        },
+        {
+          "name": "O5_vent_EHA_fan_elP",
+          "unit": "W",
+          "nonfinite": 0,
+          "min": 32.456013,
+          "max": 43.537033
+        },
+        {
+          "name": "O5_vent_thP",
+          "unit": "W",
+          "nonfinite": 3,
+          "min": -748.868408,
+          "max": -70.001099
+        }
+      ]
+    },
+    "Annex58_weather_10min": {
+      "file": "Specification_files/Measured_data_supplied/Experiment_1/Twin_house_exp1_weather_data_all_measurements_10min.xls",
+      "rows": 5905,
+      "columns": 18,
+      "first": "2013-08-21T00:00:00",
+      "last": "2013-10-01T00:00:00",
+      "bad_steps": 0,
+      "channels": [
+        {
+          "name": "Ambient temperature",
+          "unit": "\u00b0C",
+          "nonfinite": 0,
+          "min": 3.1005,
+          "max": 26.210001
+        },
+        {
+          "name": "Solar radiation: global horizontal",
+          "unit": "W/sqrm",
+          "nonfinite": 0,
+          "min": 0.0,
+          "max": 913.843445
+        },
+        {
+          "name": "Solar radiation: diffuse horizontal",
+          "unit": "W/sqrm",
+          "nonfinite": 0,
+          "min": 0.0,
+          "max": 546.69043
+        },
+        {
+          "name": "Solar radiation: global vertical (north)",
+          "unit": "W/sqrm",
+          "nonfinite": 0,
+          "min": 0.0,
+          "max": 244.153229
+        },
+        {
+          "name": "Solar radiation: global vertical (east)",
+          "unit": "W/sqrm",
+          "nonfinite": 0,
+          "min": 0.0,
+          "max": 867.195618
+        },
+        {
+          "name": "Solar radiation: global vertical (south)",
+          "unit": "W/sqrm",
+          "nonfinite": 0,
+          "min": 0.0,
+          "max": 893.339478
+        },
+        {
+          "name": "Solar radiation: global vertical (west)",
+          "unit": "W/sqrm",
+          "nonfinite": 0,
+          "min": 0.0,
+          "max": 848.851868
+        },
+        {
+          "name": "Longwave radiation horizontal",
+          "unit": "W/sqrm",
+          "nonfinite": 0,
+          "min": 216.725296,
+          "max": 404.869293
+        },
+        {
+          "name": "Longwave radiation vertical west",
+          "unit": "W/sqrm",
+          "nonfinite": 0,
+          "min": 303.308685,
+          "max": 443.117096
+        },
+        {
+          "name": "Wind speed",
+          "unit": "m/s",
+          "nonfinite": 0,
+          "min": 0.072333,
+          "max": 12.57199
+        },
+        {
+          "name": "Wind direction",
+          "unit": "deg",
+          "nonfinite": 0,
+          "min": 15.633331,
+          "max": 344.518341
+        },
+        {
+          "name": "Relative humidity",
+          "unit": "%rel.H.",
+          "nonfinite": 0,
+          "min": 41.985451,
+          "max": 100.0
+        },
+        {
+          "name": "Ground temperature (0cm)",
+          "unit": "\u00b0C",
+          "nonfinite": 0,
+          "min": 10.300001,
+          "max": 25.0725
+        },
+        {
+          "name": "Ground temperature (50cm)",
+          "unit": "\u00b0C",
+          "nonfinite": 0,
+          "min": 14.199999,
+          "max": 18.899998
+        },
+        {
+          "name": "Ground temperature (100cm)",
+          "unit": "\u00b0C",
+          "nonfinite": 0,
+          "min": 14.699999,
+          "max": 17.800001
+        },
+        {
+          "name": "Ground temperature (200cm)",
+          "unit": "\u00b0C",
+          "nonfinite": 0,
+          "min": 14.300001,
+          "max": 15.0
+        }
+      ]
+    },
+    "Annex58_weather_60min": {
+      "file": "Specification_files/Measured_data_supplied/Experiment_1/Twin_house_exp1_weather_data_all_measurements_60min.xls",
+      "rows": 985,
+      "columns": 18,
+      "first": "2013-08-21T00:00:00",
+      "last": "2013-10-01T00:00:00",
+      "bad_steps": 0,
+      "channels": [
+        {
+          "name": "Ambient temperature",
+          "unit": "\u00b0C",
+          "nonfinite": 0,
+          "min": 4.057974,
+          "max": 25.770006
+        },
+        {
+          "name": "Solar radiation: global horizontal",
+          "unit": "W/sqrm",
+          "nonfinite": 0,
+          "min": 0.0,
+          "max": 823.82312
+        },
+        {
+          "name": "Solar radiation: diffuse horizontal",
+          "unit": "W/sqrm",
+          "nonfinite": 0,
+          "min": 0.0,
+          "max": 402.002441
+        },
+        {
+          "name": "Solar radiation: global vertical (north)",
+          "unit": "W/sqrm",
+          "nonfinite": 0,
+          "min": 0.0,
+          "max": 189.581787
+        },
+        {
+          "name": "Solar radiation: global vertical (east)",
+          "unit": "W/sqrm",
+          "nonfinite": 0,
+          "min": 0.0,
+          "max": 771.9820560000001
+        },
+        {
+          "name": "Solar radiation: global vertical (south)",
+          "unit": "W/sqrm",
+          "nonfinite": 0,
+          "min": 0.0,
+          "max": 865.44397
+        },
+        {
+          "name": "Solar radiation: global vertical (west)",
+          "unit": "W/sqrm",
+          "nonfinite": 0,
+          "min": 0.0,
+          "max": 830.55426
+        },
+        {
+          "name": "Longwave radiation horizontal",
+          "unit": "W/sqrm",
+          "nonfinite": 0,
+          "min": 226.165924,
+          "max": 402.637695
+        },
+        {
+          "name": "Longwave radiation vertical west",
+          "unit": "W/sqrm",
+          "nonfinite": 0,
+          "min": 309.344421,
+          "max": 435.707886
+        },
+        {
+          "name": "Wind speed",
+          "unit": "m/s",
+          "nonfinite": 0,
+          "min": 0.303083,
+          "max": 10.14275
+        },
+        {
+          "name": "Wind direction",
+          "unit": "deg",
+          "nonfinite": 0,
+          "min": 28.876118,
+          "max": 322.256989
+        },
+        {
+          "name": "Relative humidity",
+          "unit": "%rel.H.",
+          "nonfinite": 0,
+          "min": 44.658924,
+          "max": 100.0
+        },
+        {
+          "name": "Ground temperature (0cm)",
+          "unit": "\u00b0C",
+          "nonfinite": 0,
+          "min": 10.361551,
+          "max": 24.845924
+        },
+        {
+          "name": "Ground temperature (50cm)",
+          "unit": "\u00b0C",
+          "nonfinite": 0,
+          "min": 14.200007,
+          "max": 18.900011
+        },
+        {
+          "name": "Ground temperature (100cm)",
+          "unit": "\u00b0C",
+          "nonfinite": 0,
+          "min": 14.700008,
+          "max": 17.799994
+        },
+        {
+          "name": "Ground temperature (200cm)",
+          "unit": "\u00b0C",
+          "nonfinite": 0,
+          "min": 14.299992,
+          "max": 15.0
+        }
+      ]
+    }
+  },
+  "aggregation": {
+    "N2": [
+      {
+        "name": "N2_attic_east_AT",
+        "unit": "\u00b0C",
+        "rmse": 4.9257543993243036e-05,
+        "max_abs": 0.0015433333333341182
+      },
+      {
+        "name": "N2_attic_west_AT",
+        "unit": "\u00b0C",
+        "rmse": 6.90413513206726e-05,
+        "max_abs": 0.0021643333333329906
+      },
+      {
+        "name": "N2_cellar_AT",
+        "unit": "\u00b0C",
+        "rmse": 6.521973144226113e-06,
+        "max_abs": 0.00019216666666466153
+      },
+      {
+        "name": "N2_living_AT_h67cm",
+        "unit": "\u00b0C",
+        "rmse": 9.955684666635159e-05,
+        "max_abs": 0.003121666666665135
+      },
+      {
+        "name": "N2_living_AT_h125cm",
+        "unit": "\u00b0C",
+        "rmse": 1.2000611622621929e-05,
+        "max_abs": 0.00036566666667070535
+      },
+      {
+        "name": "N2_living_AT_h187cm",
+        "unit": "\u00b0C",
+        "rmse": 5.206532886626254e-05,
+        "max_abs": 0.0016308333333299174
+      },
+      {
+        "name": "N2_corridor_AT",
+        "unit": "\u00b0C",
+        "rmse": 8.7539109209185e-06,
+        "max_abs": 0.0002574999999964689
+      },
+      {
+        "name": "N2_bath_AT",
+        "unit": "\u00b0C",
+        "rmse": 6.892123763761515e-05,
+        "max_abs": 0.002159999999996387
+      },
+      {
+        "name": "N2_child_AT",
+        "unit": "\u00b0C",
+        "rmse": 1.0762236738330253e-05,
+        "max_abs": 0.0003253333333326225
+      },
+      {
+        "name": "N2_kitchen_AT",
+        "unit": "\u00b0C",
+        "rmse": 9.840853366750852e-06,
+        "max_abs": 0.0002953333333337582
+      },
+      {
+        "name": "N2_doorway_AT",
+        "unit": "\u00b0C",
+        "rmse": 5.13420483442911e-05,
+        "max_abs": 0.001608000000000942
+      },
+      {
+        "name": "N2_bedroom_AT",
+        "unit": "\u00b0C",
+        "rmse": 3.621230752291701e-05,
+        "max_abs": 0.0011325000000041996
+      },
+      {
+        "name": "N2_living_rH_h125cm",
+        "unit": "%",
+        "rmse": 0.00046600065272987964,
+        "max_abs": 0.014616833333334966
+      },
+      {
+        "name": "N2_westfacade_S_IS_T",
+        "unit": "\u00b0C",
+        "rmse": 7.887938175000898e-06,
+        "max_abs": 0.00023066666666338165
+      },
+      {
+        "name": "N2_westfacade_S_IS_HF",
+        "unit": "W/m\u00b2",
+        "rmse": 0.0006159152649245763,
+        "max_abs": 0.019320500000000962
+      },
+      {
+        "name": "N2_westfacade_S_BL1_T",
+        "unit": "\u00b0C",
+        "rmse": 0.0002478485887832334,
+        "max_abs": 0.007774333333333772
+      },
+      {
+        "name": "N2_westfacade_S_BL1_HF",
+        "unit": "W/m\u00b2",
+        "rmse": 0.001999004991211715,
+        "max_abs": 0.06270633333333342
+      },
+      {
+        "name": "N2_westfacade_S_ES_T",
+        "unit": "\u00b0C",
+        "rmse": 0.0021329710622894483,
+        "max_abs": 0.06690866666667361
+      },
+      {
+        "name": "N2_heat_elP_living_room",
+        "unit": "W",
+        "rmse": 0.03083792853395041,
+        "max_abs": 0.9673456666666311
+      },
+      {
+        "name": "N2_heat_elP_bath_room",
+        "unit": "W",
+        "rmse": 1.2751504374484e-05,
+        "max_abs": 0.00026233333333333664
+      },
+      {
+        "name": "N2_heat_elP_children_room",
+        "unit": "W",
+        "rmse": 0.0032074675703031995,
+        "max_abs": 0.10061133333334737
+      },
+      {
+        "name": "N2_heat_elP_kitchen",
+        "unit": "W",
+        "rmse": 0.041178554498765924,
+        "max_abs": 1.2917206666666772
+      },
+      {
+        "name": "N2-Heat-Input-Kitchen",
+        "unit": "W",
+        "rmse": 0.019133021196798383,
+        "max_abs": 0.4012890395724611
+      },
+      {
+        "name": "N2_heat_elP_doorway",
+        "unit": "W",
+        "rmse": 0.008241946159386903,
+        "max_abs": 0.2585394999999835
+      },
+      {
+        "name": "N2_heat_elP_bedroom",
+        "unit": "W",
+        "rmse": 0.001841384357025003,
+        "max_abs": 0.05775916666664216
+      },
+      {
+        "name": "N2_vent_ODA_AT",
+        "unit": "\u00b0C",
+        "rmse": 7.531671197363537e-05,
+        "max_abs": 0.002361999999997977
+      },
+      {
+        "name": "N2_vent_SUA_AT",
+        "unit": "\u00b0C",
+        "rmse": 0.0001278114581289381,
+        "max_abs": 0.004008833333333683
+      },
+      {
+        "name": "N2_vent_SUA_corr_AT",
+        "unit": "\u00b0C",
+        "rmse": 0.00010022081029949155,
+        "max_abs": 0.0031433988517513
+      },
+      {
+        "name": "N2_vent_EHA_AT",
+        "unit": "\u00b0C",
+        "rmse": 3.0887303530436943e-06,
+        "max_abs": 3.716666666520041e-05
+      },
+      {
+        "name": "N2_vent_SUA_VFR",
+        "unit": "m\u00b3/h",
+        "rmse": 0.0018753880467014396,
+        "max_abs": 0.058826999999993745
+      },
+      {
+        "name": "N2_vent_EHA_VFR",
+        "unit": "m\u00b3/h",
+        "rmse": 0.00012056779322015852,
+        "max_abs": 0.003759166666668534
+      },
+      {
+        "name": "N2_vent_SUA_fan_elP",
+        "unit": "W",
+        "rmse": 0.002237541254855301,
+        "max_abs": 0.07018866666665957
+      },
+      {
+        "name": "N2_vent_EHA_fan_elP",
+        "unit": "W",
+        "rmse": 0.00048487088610999824,
+        "max_abs": 0.015209166666672047
+      },
+      {
+        "name": "N2_vent_thP",
+        "unit": "W",
+        "rmse": 0.0052806033954589425,
+        "max_abs": 0.165639166666665
+      }
+    ],
+    "O5": [
+      {
+        "name": "O5_attic_east_AT",
+        "unit": "\u00b0C",
+        "rmse": 0.00030018444294760047,
+        "max_abs": 0.007039333333334952
+      },
+      {
+        "name": "O5_attic_west_AT",
+        "unit": "\u00b0C",
+        "rmse": 0.00036920955390725476,
+        "max_abs": 0.008433000000000135
+      },
+      {
+        "name": "O5_cellar_AT",
+        "unit": "\u00b0C",
+        "rmse": 7.131686823277121e-05,
+        "max_abs": 0.0016751666666685594
+      },
+      {
+        "name": "O5_living_AT_h67cm",
+        "unit": "\u00b0C",
+        "rmse": 0.004376019976233104,
+        "max_abs": 0.12012066666666854
+      },
+      {
+        "name": "O5_living_AT_h125cm",
+        "unit": "\u00b0C",
+        "rmse": 0.005102206879357977,
+        "max_abs": 0.1441529999999993
+      },
+      {
+        "name": "O5_living_AT_h187cm",
+        "unit": "\u00b0C",
+        "rmse": 0.005610576000941329,
+        "max_abs": 0.17192599999999914
+      },
+      {
+        "name": "O5_corridor_AT",
+        "unit": "\u00b0C",
+        "rmse": 0.002271325366531451,
+        "max_abs": 0.0644711666666673
+      },
+      {
+        "name": "O5_bath_AT",
+        "unit": "\u00b0C",
+        "rmse": 0.004790217401700758,
+        "max_abs": 0.08219163043477806
+      },
+      {
+        "name": "O5_child_AT",
+        "unit": "\u00b0C",
+        "rmse": 0.002249980129993593,
+        "max_abs": 0.06744166666666729
+      },
+      {
+        "name": "O5_kitchen_AT",
+        "unit": "\u00b0C",
+        "rmse": 0.0011458186998825632,
+        "max_abs": 0.028992500000001087
+      },
+      {
+        "name": "O5_doorway_AT",
+        "unit": "\u00b0C",
+        "rmse": 0.0006015410245927461,
+        "max_abs": 0.01167566666666886
+      },
+      {
+        "name": "O5_bedroom_AT",
+        "unit": "\u00b0C",
+        "rmse": 0.0008215349623820731,
+        "max_abs": 0.02284433333333169
+      },
+      {
+        "name": "O5_living_rH_h125cm",
+        "unit": "%",
+        "rmse": 0.015278048725605965,
+        "max_abs": 0.38149799999999345
+      },
+      {
+        "name": "O5_westfacade_S_IS_T",
+        "unit": "\u00b0C",
+        "rmse": 0.0022902845902148207,
+        "max_abs": 0.06734666666666556
+      },
+      {
+        "name": "O5_westfacade_S_IS_HF",
+        "unit": "W/m\u00b2",
+        "rmse": 0.024267514307045625,
+        "max_abs": 0.7259636666666678
+      },
+      {
+        "name": "O5_westfacade_S_BL1_T",
+        "unit": "\u00b0C",
+        "rmse": 0.000847413775124791,
+        "max_abs": 0.016379413043477342
+      },
+      {
+        "name": "O5_westfacade_S_BL1_HF",
+        "unit": "W/m\u00b2",
+        "rmse": 0.012517295209914906,
+        "max_abs": 0.3799566666666663
+      },
+      {
+        "name": "O5_westfacade_S_ES_T",
+        "unit": "\u00b0C",
+        "rmse": 0.03248835464567175,
+        "max_abs": 1.010781166666666
+      },
+      {
+        "name": "O5_heat_elP_living_room",
+        "unit": "W",
+        "rmse": 0.057933656605411624,
+        "max_abs": 1.6232698333333335
+      },
+      {
+        "name": "O5_heat_elP_bath_room",
+        "unit": "W",
+        "rmse": 0.0002112769463472209,
+        "max_abs": 0.0062715000000004295
+      },
+      {
+        "name": "O5_heat_elP_children_room",
+        "unit": "W",
+        "rmse": 0.0002564149749859717,
+        "max_abs": 0.005822000000000001
+      },
+      {
+        "name": "O5_heat_elP_kitchen",
+        "unit": "W",
+        "rmse": 0.06614544707725684,
+        "max_abs": 2.0744786666666784
+      },
+      {
+        "name": "O5-Heat-Input-Kitchen",
+        "unit": "W",
+        "rmse": 0.14753945840979124,
+        "max_abs": 4.343573691900875
+      },
+      {
+        "name": "O5_heat_elP_doorway",
+        "unit": "W",
+        "rmse": 0.006164951644737774,
+        "max_abs": 0.19301116666666474
+      },
+      {
+        "name": "O5_heat_elP_bedroom",
+        "unit": "W",
+        "rmse": 0.03529497097490279,
+        "max_abs": 1.1071598333333412
+      },
+      {
+        "name": "O5_vent_ODA_AT",
+        "unit": "\u00b0C",
+        "rmse": 0.019485700726688412,
+        "max_abs": 0.5770165000000027
+      },
+      {
+        "name": "O5_vent_SUA_AT",
+        "unit": "\u00b0C",
+        "rmse": 0.01849402278736971,
+        "max_abs": 0.5477021666666673
+      },
+      {
+        "name": "O5_vent_SUA_corr_AT",
+        "unit": "\u00b0C",
+        "rmse": 0.014463394348674849,
+        "max_abs": 0.42764423781967764
+      },
+      {
+        "name": "O5_vent_EHA_AT",
+        "unit": "\u00b0C",
+        "rmse": 0.005112326191498106,
+        "max_abs": 0.1575336666666658
+      },
+      {
+        "name": "O5_vent_SUA_VFR",
+        "unit": "m\u00b3/h",
+        "rmse": 0.04966660624606049,
+        "max_abs": 1.4295315000000102
+      },
+      {
+        "name": "O5_vent_EHA_VFR",
+        "unit": "m\u00b3/h",
+        "rmse": 0.025492078834781183,
+        "max_abs": 0.780192333333332
+      },
+      {
+        "name": "O5_vent_SUA_fan_elP",
+        "unit": "W",
+        "rmse": 0.036463483122245274,
+        "max_abs": 1.0978654999999975
+      },
+      {
+        "name": "O5_vent_EHA_fan_elP",
+        "unit": "W",
+        "rmse": 0.010811323731358622,
+        "max_abs": 0.26498399999999833
+      },
+      {
+        "name": "O5_vent_thP",
+        "unit": "W",
+        "rmse": 0.005490299403938963,
+        "max_abs": 0.16268400000001293
+      }
+    ],
+    "weather": [
+      {
+        "name": "Ambient temperature",
+        "unit": "\u00b0C",
+        "rmse": 0.0006800735226556264,
+        "max_abs": 0.019424333333333266
+      },
+      {
+        "name": "Solar radiation: global horizontal",
+        "unit": "W/sqrm",
+        "rmse": 1.072913123350635,
+        "max_abs": 28.31325833333335
+      },
+      {
+        "name": "Solar radiation: diffuse horizontal",
+        "unit": "W/sqrm",
+        "rmse": 0.025067695604802747,
+        "max_abs": 0.7861996666666684
+      },
+      {
+        "name": "Solar radiation: global vertical (north)",
+        "unit": "W/sqrm",
+        "rmse": 0.0158965940717005,
+        "max_abs": 0.49746116666666396
+      },
+      {
+        "name": "Solar radiation: global vertical (east)",
+        "unit": "W/sqrm",
+        "rmse": 0.10347997190120158,
+        "max_abs": 3.21722433333332
+      },
+      {
+        "name": "Solar radiation: global vertical (south)",
+        "unit": "W/sqrm",
+        "rmse": 0.01931764556729304,
+        "max_abs": 0.507730499999866
+      },
+      {
+        "name": "Solar radiation: global vertical (west)",
+        "unit": "W/sqrm",
+        "rmse": 0.02248999082320015,
+        "max_abs": 0.5219130000000121
+      },
+      {
+        "name": "Longwave radiation horizontal",
+        "unit": "W/sqrm",
+        "rmse": 0.003373426513734144,
+        "max_abs": 0.09460966666665627
+      },
+      {
+        "name": "Longwave radiation vertical west",
+        "unit": "W/sqrm",
+        "rmse": 0.004897542704869802,
+        "max_abs": 0.11855066666669245
+      },
+      {
+        "name": "Wind speed",
+        "unit": "m/s",
+        "rmse": 0.0011577598645746495,
+        "max_abs": 0.022977500000000095
+      },
+      {
+        "name": "Wind direction",
+        "unit": "deg",
+        "rmse": 0.02519536896666994,
+        "max_abs": 0.7629501666666556
+      },
+      {
+        "name": "Relative humidity",
+        "unit": "%rel.H.",
+        "rmse": 0.002473505457904101,
+        "max_abs": 0.05067816666665692
+      },
+      {
+        "name": "Ground temperature (0cm)",
+        "unit": "\u00b0C",
+        "rmse": 0.0009497361180244154,
+        "max_abs": 0.028605833333337216
+      },
+      {
+        "name": "Ground temperature (50cm)",
+        "unit": "\u00b0C",
+        "rmse": 3.8923918360344395e-05,
+        "max_abs": 0.0011891666666681289
+      },
+      {
+        "name": "Ground temperature (100cm)",
+        "unit": "\u00b0C",
+        "rmse": 1.0748860258652517e-05,
+        "max_abs": 0.00016700000000113846
+      },
+      {
+        "name": "Ground temperature (200cm)",
+        "unit": "\u00b0C",
+        "rmse": 6.717413563561476e-06,
+        "max_abs": 7.166666666691413e-05
+      }
+    ]
+  },
+  "phases": {
+    "N2": {
+      "initialization": {
+        "hours": 48.0,
+        "heater_kWh_10min": 83.36314965833334,
+        "heater_kWh_60min": 83.36314915300001,
+        "living_min_C": 29.873739,
+        "living_max_C": 30.060602,
+        "living_mean_C": 30.00038863888889,
+        "supply_mean_m3h": 119.95633931597223,
+        "duct_correction_kWh": -5.912729345299716
+      },
+      "constant_30": {
+        "hours": 168.0,
+        "heater_kWh_10min": 300.81326495633334,
+        "heater_kWh_60min": 300.815106044,
+        "living_min_C": 29.611212,
+        "living_max_C": 30.125799,
+        "living_mean_C": 29.999395925595238,
+        "supply_mean_m3h": 119.99713774404762,
+        "duct_correction_kWh": -20.18321595435847
+      },
+      "ROLBS": {
+        "hours": 360.0,
+        "heater_kWh_10min": 85.56836059449999,
+        "heater_kWh_60min": 85.568360579,
+        "living_min_C": 17.446611,
+        "living_max_C": 29.59794,
+        "living_mean_C": 23.390488700462964,
+        "supply_mean_m3h": 119.99992328842592,
+        "duct_correction_kWh": -18.71724208893641
+      },
+      "reinitialization": {
+        "hours": 144.0,
+        "heater_kWh_10min": 299.54929573283334,
+        "heater_kWh_60min": 299.549294109,
+        "living_min_C": 18.370548,
+        "living_max_C": 25.131641,
+        "living_mean_C": 24.89602530671296,
+        "supply_mean_m3h": 119.99880349652778,
+        "duct_correction_kWh": -14.035609381121233
+      },
+      "free_float_to_logged_end": {
+        "hours": 168.0,
+        "heater_kWh_10min": 0.03899707633333333,
+        "heater_kWh_60min": 0.038997078000000004,
+        "living_min_C": 17.175571,
+        "living_max_C": 24.716591,
+        "living_mean_C": 19.118152874007937,
+        "supply_mean_m3h": 120.00003132142858,
+        "duct_correction_kWh": -7.135562348104
+      },
+      "post_logged_end": {
+        "hours": 96.0,
+        "heater_kWh_10min": 0.020723769333333336,
+        "heater_kWh_60min": 0.020723766999999997,
+        "living_min_C": 15.050229,
+        "living_max_C": 17.822689,
+        "living_mean_C": 16.509902138888886,
+        "supply_mean_m3h": 119.94547816493053,
+        "duct_correction_kWh": -2.952818634453816
+      }
+    },
+    "O5": {
+      "initialization": {
+        "hours": 48.0,
+        "heater_kWh_10min": 79.28998690733333,
+        "heater_kWh_60min": 79.289987384,
+        "living_min_C": 29.876072,
+        "living_max_C": 30.071491,
+        "living_mean_C": 30.000477902777774,
+        "supply_mean_m3h": 119.99987484027777,
+        "duct_correction_kWh": -5.65643167836752
+      },
+      "constant_30": {
+        "hours": 168.0,
+        "heater_kWh_10min": 239.81310141666668,
+        "heater_kWh_60min": 239.81647437700002,
+        "living_min_C": 29.752697,
+        "living_max_C": 32.989151,
+        "living_mean_C": 30.295092410714282,
+        "supply_mean_m3h": 119.99723680257935,
+        "duct_correction_kWh": -19.05539016626461
+      },
+      "ROLBS": {
+        "hours": 360.0,
+        "heater_kWh_10min": 86.7056610695,
+        "heater_kWh_60min": 86.708184985,
+        "living_min_C": 19.261011,
+        "living_max_C": 33.119511,
+        "living_mean_C": 26.460047643055557,
+        "supply_mean_m3h": 119.98816180324073,
+        "duct_correction_kWh": -20.5650276471881
+      },
+      "reinitialization": {
+        "hours": 144.0,
+        "heater_kWh_10min": 257.577120874,
+        "heater_kWh_60min": 257.577120979,
+        "living_min_C": 20.0987,
+        "living_max_C": 25.13596,
+        "living_mean_C": 24.965749640046297,
+        "supply_mean_m3h": 119.99985845601852,
+        "duct_correction_kWh": -12.976500515705952
+      },
+      "free_float_to_logged_end": {
+        "hours": 168.0,
+        "heater_kWh_10min": 0.27129714516666664,
+        "heater_kWh_60min": 0.271297141,
+        "living_min_C": 19.30904,
+        "living_max_C": 27.579052,
+        "living_mean_C": 22.024473302579366,
+        "supply_mean_m3h": 119.99997464980157,
+        "duct_correction_kWh": -7.733487602849632
+      },
+      "post_logged_end": {
+        "hours": 96.0,
+        "heater_kWh_10min": 0.025951420333333336,
+        "heater_kWh_60min": 0.025951429,
+        "living_min_C": 16.199739,
+        "living_max_C": 20.116402,
+        "living_mean_C": 18.192050848958335,
+        "supply_mean_m3h": 120.0000515642361,
+        "duct_correction_kWh": -3.4891640592949162
+      }
+    }
+  },
+  "limitations": [
+    "First endpoint precedes analysis interval; omitted from integrals.",
+    "No automatic repair, filtering, or model calibration.",
+    "Wind direction arithmetic differences are diagnostic, not validation.",
+    "Period boundaries are end-labelled in fixed UTC+1. Split Sept 27 at log end; official Table 8 extends Sept 30."
+  ],
+  "status": "PASS_archive_and_timestamp_integrity_WITH_DATA_QUALITY_QUALIFICATIONS",
+  "source": {
+    "creator": "Paul Strachan",
+    "publisher": "University of Strathclyde",
+    "year": 2015,
+    "doi": "10.15129/8a86bbbb-7be8-4a87-be76-0372985ea228",
+    "licence": "CC BY 4.0, as listed on publisher dataset page; separately identified third-party material subject to its own terms",
+    "specification_version": 6,
+    "specification_date": "2014-05-20",
+    "specification_sha256": "f9a9bd5dd6dc447562f909ec3bc53d5b489d1f5c71b5da90e541883ef9161e6e",
+    "separate_pdf_matches_archive": true
+  },
+  "quality_flags": {
+    "O5_outage": {
+      "specification_date": "2013-08-30",
+      "minute_book_date": "2013-09-03",
+      "evidence": "Missing ventilation thermal power and linear interpolation of living-room temperature on Sept 3 support minute book.",
+      "reported_start": "2013-09-03T04:00:00+01:00",
+      "reported_end": "2013-09-03T08:24:00+01:00",
+      "proposed_exclude_10min_endpoints": "2013-09-03 04:10 through 08:30 inclusive; conservatively also flag 04:00 for boundary review",
+      "proposed_exclude_hourly_endpoints": "2013-09-03 05:00 through 09:00 inclusive; conservatively also flag 04:00 for boundary review",
+      "missing_10min": 23,
+      "missing_hourly": 3
+    },
+    "ground_depth": {
+      "specification_m": [
+        0,
+        0.05,
+        0.1,
+        0.2
+      ],
+      "workbook_headers_cm": [
+        0,
+        50,
+        100,
+        200
+      ],
+      "sensor_register_cm": [
+        0,
+        50,
+        100,
+        200
+      ],
+      "status": "Headers and sensor register agree; use labelled depths provisionally only, verify discrepancy before soil modelling."
+    },
+    "end_of_test": {
+      "minute_book": "2013-09-27T00:00:00",
+      "specification_data_end": "2013-10-01T00:00:00",
+      "status": "Split final 96 hours provisionally; not removed from source."
+    },
+    "aggregation": {
+      "global_horizontal_max_W_m2": 28.31325833333335,
+      "global_horizontal_max_at": "2013-09-08T13:00:00+01:00",
+      "N2_living_air_max_K": 0.00036566666667070535,
+      "O5_living_air_max_K": 0.1441529999999993,
+      "O5_living_air_max_at": "2013-09-03T09:00:00+01:00",
+      "status": "Retain both resolutions; do not assume exact equivalence."
+    }
+  },
+  "sensor_register_selected": {
+    "living_room_sensor_calibration_error_at_20C_K": {
+      "N2": -0.077,
+      "O5": -0.031
+    },
+    "living_room_heater_electric_power_relative_error_pct": 1,
+    "child_heater_electric_power_relative_error_pct": 1.5,
+    "supply_flow_error_at_120_m3h": {
+      "N2": 4.2,
+      "O5": 3.5
+    },
+    "wall_heat_flux_sensor_relative_uncertainty_pct": 5,
+    "shortwave_expected_daily_uncertainty_pct_less_than": 2,
+    "ambient_temperature_tolerance": "\u00b1(0.1 + 0.0017 |T_C|) K",
+    "longwave_calibration": "No horizontal certificate available; west value not supplied in register",
+    "note": "Calibration offsets are not confidence intervals; no automatic correction or uncertainty propagation performed."
+  },
+  "method": "Read-only FreeXL 1.x legacy workbook reader; numerical reductions with NumPy; uncertainty register inspected using artifact_tool. No data replacement. All six primary measurement worksheets inspected."
+}

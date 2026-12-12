@@ -1,0 +1,18 @@
+# EP07-E3C native-resolution heater ledger repair
+
+## Incident
+Windows N2 native replay stopped after progress report at interval 3960 (660 h), in the reinitialization period, with `ValueError: Heater bound`. No resolution summary was generated. The exact violating interval, heater and numerical magnitude are unknown because the previous assertion did not print them. The instantaneous controller is clipped to [0,2000] W; cumulative integration and nonsmooth saturation are plausible sources of the interval-average bound violation, not a confirmed root cause.
+
+## Correction
+`qualify_ep07e3c_resolution_fix.py` imports the original E3C driver and E3B network without editing either. Each 600 s interval carries all physical temperature states forward and resets only the 19 auxiliary integral states (5 energy, 7 air-temperature integrals, 7 heater energies). Local energy integrals are used directly for interval outputs; cumulative ledgers remain available for global conservation checks. Temperature absolute tolerance remains 1e-8 K on the first attempt; energy ledger absolute tolerances are 1e-12 kWh, individual heater 1e-13 kWh, mean-temperature integrals 1e-9 K h. The initial relative tolerance stays 2e-7. On heater-bound/replay/ledger failure only, up to three retries reduce relative and absolute tolerance by factors of ten and halve maximum step at each retry. The original 1e-5 W heater bound and measured replay checks remain, as do the corridor zero-heater check, energy closure and surface residual gates. No output clipping. Each rejection reports timestamp, zone powers, violation and ledger error. Failed solves or repeated bound violations abort. These settings are numerical choices, not calibrated physical parameters.
+
+## Provenance and reuse
+Keep every original script and the `replay_full` directory unchanged. The new driver validates the original hourly baseline via the original identity, including environment, input and script hashes. Native outputs have a new identity including the new script hash and method. Use a distinct output directory. Successful house results are reused atomically, but there is no within-house checkpoint. The interrupted original native run must start over. `--smoke` uses only the first two hours; choose a different output directory if using it. The comparison against the hourly baseline includes a change in integration bookkeeping/tolerances as well as native input resolution; no claim of native mesh qualification is made.
+
+## Development tests
+- Synthetic clipped ramp: analytical average 1166.6666667 W per heated zone, error below 0.003 W; corridor zero.
+- Deliberately invalid 2100 W ledger: rejected after four attempts; no clipping.
+- Original E3C comparison self-tests passed.
+- Original XLS inputs regenerated with FreeXL, then solar, glazing, longwave and airflow tables regenerated using released scripts. Actual-input smoke at 16 cells/layer, first hour of N2 and O5, passed six 10-minute intervals each; max energy residual 8.570e-6 J, max heater ledger error 1.819e-12 W. N2 hour 660–661 tested separately from a uniform 20 C initial state: six intervals passed, max energy residual 5.161e-6 J. This is not a continuous restart or a reproduction of the original fault.
+- Smoke used a temporary E3A provenance fixture updated to the locally regenerated manifest hashes; no claim of a new E3A qualification. The new production driver does not modify or bypass provenance checks.
+- Development Python/SciPy environment differs from Windows; full-duration run and legacy-cache reuse on the actual Windows files remain untested here.

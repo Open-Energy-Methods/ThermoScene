@@ -1,0 +1,31 @@
+{
+  "purpose": "Frozen local regression fixtures; redistribution review required before publication",
+  "files": [
+    {
+      "path": "geometry/processed/FZK_BIM.json",
+      "sha256": "eae806f3cdd47c014f434bae4565694321acc9740ba998b6759c82b48b5b2f5a"
+    },
+    {
+      "path": "geometry/processed/FZK_coupled_fvm_benchmark.json",
+      "sha256": "b3fe57c69ee347734b1cf5d7877b3363807f232e450e88c51afb56bc179eb7dd"
+    },
+    {
+      "path": "geometry/processed/FZK_heating_benchmark.json",
+      "sha256": "3655598ac51b6584074a1a8b2c12235c22337790b2ad4dd41991a29c6ba80019"
+    },
+    {
+      "path": "geometry/processed/FZK_heating_capacity_benchmark.json",
+      "sha256": "c940f8e8566f10755ffe1dd3a0a62a8410cae9359a7dc9a4b71c9b15227f4c3a"
+    },
+    {
+      "path": "geometry/processed/FZK_internal_gains_synthetic_regression.json",
+      "sha256": "196e4cf05702f50fcaac0642a6b377f6e29dc2c6fcd3760127a3bf97969ae881"
+    },
+    {
+      "path": "validation/energyplus/EP06_network_contract.json",
+      "sha256": "dc1794251e38859e831b968b2d24eaad0f4c131a22967927a71eb09a76b4919a"
+    }
+  ],
+  "contract_normalized_sha256": "3bf95949fc3e55afdb3ef8d60dbc83c3a55be279304c6a5e94324c537c2b2058",
+  "note": "The raw contract digest is recorded by the local preflight; do not fabricate or normalize the original file."
+}

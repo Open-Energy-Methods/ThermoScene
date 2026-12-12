@@ -1,0 +1,1451 @@
+{
+  "status": "PASS_experimental_replay_pilot_not_empirical_validation",
+  "room_order": [
+    "kitchen",
+    "lobby",
+    "living",
+    "bedroom",
+    "corridor",
+    "bath",
+    "child"
+  ],
+  "minutes": 60,
+  "cells": 2,
+  "hours": 50,
+  "start_hour": 0,
+  "kp_W_K": 1000.0,
+  "cap_W": 2000.0,
+  "duct": "physical",
+  "initialization": "Uniform 20 C at selected window start; no observed room temperatures used.",
+  "assumptions": [
+    "E3A candidate geometry and physical assumptions retained.",
+    "Heating-only proportional control; 2000 W default nameplate upper bound Figure 7a, not established selected setting; gain hypothetical.",
+    "Measured powers in dynamic phases; no corridor heater.",
+    "Measured facade shortwave, D2 NFRC opaque blind optical partition; measured west LW and ambient-ground proxy elsewhere; attic mean; no fitting.",
+    "Physical duct baseline: raw supply, E3A hypothetical UA 1/6 W/K; corrected option conditional on derived kitchen measurements.",
+    "Hourly inputs original averages held constant, not 10min aggregates.",
+    "Pilot mesh not qualified for empirical scoring; no observation file opened; final 96h excluded.",
+    "Surface output IDs follow E3A inventory; closed/open model massless surfaces change resistance but state topology stays fixed."
+  ],
+  "input_sha256": {
+    "geometry": "d2be877fa2847532cb1e2d9f7ceeb4bf9fd50f12e4d53207adde2d4603593667",
+    "construction": "6bf0f5be550c75cfac60f242e1e202793dcab585a661dd04f30d3f0a8876317e",
+    "E3A_network": "e603cba1b4b8eef3f3bca46eb79e17af814aae366a911eca8ffc981b78817d50",
+    "prepared": "0076e30be5e1b7bb27c4bddabb90e952bd9438d0824228dfd1b13ae125623743",
+    "solar": "620a1b0249abe47e1537fd90c9b4d10408b24a69c76865692e9b0a78c2297689",
+    "glazing": "ccfee3df8882d7b5f750ba4937cc55c713c7cf367a71fe681f7b4b7fcd09318b",
+    "longwave": "4811c76d1efe12510f7871a9ea8417e409aa58cd8e3f2d5e65e71de676335e02",
+    "airflow": "ee3736f5c3c1e3d46035151faaaf098bbfd11b4643368fa2479bfda6bc9b8a90"
+  },
+  "houses": {
+    "N2": {
+      "intervals": 50,
+      "blind_switches": 0,
+      "heater_kWh": 135.6436524340718,
+      "phase_heater_kWh": {
+        "initialization": 132.00215570679788,
+        "constant_30": 3.641496727273932
+      },
+      "final_air_C": [
+        29.787965547664612,
+        29.870871931648878,
+        29.076176694609046,
+        29.81116339669751,
+        29.405468655189736,
+        29.84430993166154,
+        29.77648160070703
+      ],
+      "max_integrated_energy_J": 0.00015550851821899414,
+      "controller_directional_jacobian_max_abs_delta": 1.0038530792212674e-09,
+      "max_heater_ledger_W": 9.413270163349807e-11,
+      "max_surface_W": 3.4513192304075346e-10,
+      "max_instant_energy_W": 2.8107933758292347e-09,
+      "file": "N2_replay_60min.csv",
+      "sha256": "31dc74bc6f25bb8454b4fa0690ee648db2d8f2fba5a68cdc4662f09097c63a67"
+    },
+    "O5": {
+      "intervals": 50,
+      "blind_switches": 1,
+      "heater_kWh": 134.20118902072926,
+      "phase_heater_kWh": {
+        "initialization": 130.59552213396617,
+        "constant_30": 3.605666886763089
+      },
+      "final_air_C": [
+        29.79322867472257,
+        29.87215061533351,
+        29.080789419988776,
+        29.813510633657074,
+        29.40952345160605,
+        29.846178330675173,
+        29.77410478742638
+      ],
+      "max_integrated_energy_J": 0.00010001659393310547,
+      "controller_directional_jacobian_max_abs_delta": 1.0038530792212674e-09,
+      "max_heater_ledger_W": 7.821654435247183e-11,
+      "max_surface_W": 3.418172411784326e-10,
+      "max_instant_energy_W": 3.0820501706330106e-09,
+      "file": "O5_replay_60min.csv",
+      "sha256": "808186ec871b2f87ad782c7c47cd2c1cd80c461b938971c36c381d1f5ad99259"
+    }
+  },
+  "surface_mapping": [
+    {
+      "id": 0,
+      "A": 7.0733250000000005,
+      "room": null,
+      "face": null,
+      "eps": 0.9,
+      "alpha": 0.23,
+      "boundary": "N"
+    },
+    {
+      "id": 1,
+      "A": 7.0733250000000005,
+      "room": "kitchen",
+      "face": 2,
+      "eps": 0.9,
+      "alpha": 0.0,
+      "boundary": null
+    },
+    {
+      "id": 2,
+      "A": 4.659375000000001,
+      "room": null,
+      "face": null,
+      "eps": 0.9,
+      "alpha": 0.23,
+      "boundary": "W"
+    },
+    {
+      "id": 3,
+      "A": 4.659375000000001,
+      "room": "kitchen",
+      "face": 0,
+      "eps": 0.9,
+      "alpha": 0.0,
+      "boundary": null
+    },
+    {
+      "id": 4,
+      "A": 3.55675,
+      "room": null,
+      "face": null,
+      "eps": 0.9,
+      "alpha": 0.23,
+      "boundary": "N"
+    },
+    {
+      "id": 5,
+      "A": 3.55675,
+      "room": "lobby",
+      "face": 2,
+      "eps": 0.9,
+      "alpha": 0.0,
+      "boundary": null
+    },
+    {
+      "id": 6,
+      "A": 2.6082375000000004,
+      "room": null,
+      "face": null,
+      "eps": 0.9,
+      "alpha": 0.23,
+      "boundary": "S"
+    },
+    {
+      "id": 7,
+      "A": 2.6082375000000004,
+      "room": "living",
+      "face": 3,
+      "eps": 0.9,
+      "alpha": 0.0,
+      "boundary": null
+    },
+    {
+      "id": 8,
+      "A": 2.6082375000000004,
+      "room": null,
+      "face": null,
+      "eps": 0.9,
+      "alpha": 0.23,
+      "boundary": "S"
+    },
+    {
+      "id": 9,
+      "A": 2.6082375000000004,
+      "room": "living",
+      "face": 3,
+      "eps": 0.9,
+      "alpha": 0.0,
+      "boundary": null
+    },
+    {
+      "id": 10,
+      "A": 3.5085749999999996,
+      "room": null,
+      "face": null,
+      "eps": 0.9,
+      "alpha": 0.23,
+      "boundary": "W"
+    },
+    {
+      "id": 11,
+      "A": 3.5085749999999996,
+      "room": "living",
+      "face": 0,
+      "eps": 0.9,
+      "alpha": 0.0,
+      "boundary": null
+    },
+    {
+      "id": 12,
+      "A": 10.7316,
+      "room": null,
+      "face": null,
+      "eps": 0.9,
+      "alpha": 0.23,
+      "boundary": "W"
+    },
+    {
+      "id": 13,
+      "A": 10.7316,
+      "room": "living",
+      "face": 0,
+      "eps": 0.9,
+      "alpha": 0.0,
+      "boundary": null
+    },
+    {
+      "id": 14,
+      "A": 7.803075000000001,
+      "room": null,
+      "face": null,
+      "eps": 0.9,
+      "alpha": 0.23,
+      "boundary": "N"
+    },
+    {
+      "id": 15,
+      "A": 7.803075000000001,
+      "room": "bedroom",
+      "face": 2,
+      "eps": 0.9,
+      "alpha": 0.0,
+      "boundary": null
+    },
+    {
+      "id": 16,
+      "A": 7.1856,
+      "room": null,
+      "face": null,
+      "eps": 0.9,
+      "alpha": 0.23,
+      "boundary": "E"
+    },
+    {
+      "id": 17,
+      "A": 7.1856,
+      "room": "bedroom",
+      "face": 1,
+      "eps": 0.9,
+      "alpha": 0.0,
+      "boundary": null
+    },
+    {
+      "id": 18,
+      "A": 6.36845,
+      "room": null,
+      "face": null,
+      "eps": 0.9,
+      "alpha": 0.23,
+      "boundary": "E"
+    },
+    {
+      "id": 19,
+      "A": 6.36845,
+      "room": "bath",
+      "face": 1,
+      "eps": 0.9,
+      "alpha": 0.0,
+      "boundary": null
+    },
+    {
+      "id": 20,
+      "A": 7.803075000000001,
+      "room": null,
+      "face": null,
+      "eps": 0.9,
+      "alpha": 0.23,
+      "boundary": "S"
+    },
+    {
+      "id": 21,
+      "A": 7.803075000000001,
+      "room": "child",
+      "face": 3,
+      "eps": 0.9,
+      "alpha": 0.0,
+      "boundary": null
+    },
+    {
+      "id": 22,
+      "A": 7.185599999999998,
+      "room": null,
+      "face": null,
+      "eps": 0.9,
+      "alpha": 0.23,
+      "boundary": "E"
+    },
+    {
+      "id": 23,
+      "A": 7.185599999999998,
+      "room": "child",
+      "face": 1,
+      "eps": 0.9,
+      "alpha": 0.0,
+      "boundary": null
+    },
+    {
+      "id": 24,
+      "A": 1.29,
+      "room": null,
+      "face": null,
+      "eps": 0.837,
+      "alpha": 0.0,
+      "boundary": "W"
+    },
+    {
+      "id": 25,
+      "A": 1.29,
+      "room": "kitchen",
+      "face": 0,
+      "eps": 0.837,
+      "alpha": 0.0,
+      "boundary": null
+    },
+    {
+      "id": 26,
+      "A": 0.6,
+      "room": null,
+      "face": null,
+      "eps": 0.9,
+      "alpha": 0.6,
+      "boundary": "W"
+    },
+    {
+      "id": 27,
+      "A": 0.6,
+      "room": "kitchen",
+      "face": 0,
+      "eps": 0.9,
+      "alpha": 0.0,
+      "boundary": null
+    },
+    {
+      "id": 28,
+      "A": 1.29,
+      "room": null,
+      "face": null,
+      "eps": 0.837,
+      "alpha": 0.0,
+      "boundary": "W"
+    },
+    {
+      "id": 29,
+      "A": 1.29,
+      "room": "living",
+      "face": 0,
+      "eps": 0.837,
+      "alpha": 0.0,
+      "boundary": null
+    },
+    {
+      "id": 30,
+      "A": 0.6,
+      "room": null,
+      "face": null,
+      "eps": 0.9,
+      "alpha": 0.6,
+      "boundary": "W"
+    },
+    {
+      "id": 31,
+      "A": 0.6,
+      "room": "living",
+      "face": 0,
+      "eps": 0.9,
+      "alpha": 0.0,
+      "boundary": null
+    },
+    {
+      "id": 32,
+      "A": 1.29,
+      "room": null,
+      "face": null,
+      "eps": 0.837,
+      "alpha": 0.0,
+      "boundary": "N"
+    },
+    {
+      "id": 33,
+      "A": 1.29,
+      "room": "bedroom",
+      "face": 2,
+      "eps": 0.837,
+      "alpha": 0.0,
+      "boundary": null
+    },
+    {
+      "id": 34,
+      "A": 0.6,
+      "room": null,
+      "face": null,
+      "eps": 0.9,
+      "alpha": 0.6,
+      "boundary": "N"
+    },
+    {
+      "id": 35,
+      "A": 0.6,
+      "room": "bedroom",
+      "face": 2,
+      "eps": 0.9,
+      "alpha": 0.0,
+      "boundary": null
+    },
+    {
+      "id": 36,
+      "A": 1.29,
+      "room": null,
+      "face": null,
+      "eps": 0.837,
+      "alpha": 0.0,
+      "boundary": "E"
+    },
+    {
+      "id": 37,
+      "A": 1.29,
+      "room": "bath",
+      "face": 1,
+      "eps": 0.837,
+      "alpha": 0.0,
+      "boundary": null
+    },
+    {
+      "id": 38,
+      "A": 0.6,
+      "room": null,
+      "face": null,
+      "eps": 0.9,
+      "alpha": 0.6,
+      "boundary": "E"
+    },
+    {
+      "id": 39,
+      "A": 0.6,
+      "room": "bath",
+      "face": 1,
+      "eps": 0.9,
+      "alpha": 0.0,
+      "boundary": null
+    },
+    {
+      "id": 40,
+      "A": 1.29,
+      "room": null,
+      "face": null,
+      "eps": 0.837,
+      "alpha": 0.0,
+      "boundary": "S"
+    },
+    {
+      "id": 41,
+      "A": 1.29,
+      "room": "child",
+      "face": 3,
+      "eps": 0.837,
+      "alpha": 0.0,
+      "boundary": null
+    },
+    {
+      "id": 42,
+      "A": 0.6,
+      "room": null,
+      "face": null,
+      "eps": 0.9,
+      "alpha": 0.6,
+      "boundary": "S"
+    },
+    {
+      "id": 43,
+      "A": 0.6,
+      "room": "child",
+      "face": 3,
+      "eps": 0.9,
+      "alpha": 0.0,
+      "boundary": null
+    },
+    {
+      "id": 44,
+      "A": 1.84,
+      "room": null,
+      "face": null,
+      "eps": 0.837,
+      "alpha": 0.0,
+      "boundary": "S"
+    },
+    {
+      "id": 45,
+      "A": 1.84,
+      "room": "living",
+      "face": 3,
+      "eps": 0.837,
+      "alpha": 0.0,
+      "boundary": null
+    },
+    {
+      "id": 46,
+      "A": 0.79,
+      "room": null,
+      "face": null,
+      "eps": 0.9,
+      "alpha": 0.6,
+      "boundary": "S"
+    },
+    {
+      "id": 47,
+      "A": 0.79,
+      "room": "living",
+      "face": 3,
+      "eps": 0.9,
+      "alpha": 0.0,
+      "boundary": null
+    },
+    {
+      "id": 48,
+      "A": 4.11,
+      "room": null,
+      "face": null,
+      "eps": 0.837,
+      "alpha": 0.0,
+      "boundary": "S"
+    },
+    {
+      "id": 49,
+      "A": 4.11,
+      "room": "living",
+      "face": 3,
+      "eps": 0.837,
+      "alpha": 0.0,
+      "boundary": null
+    },
+    {
+      "id": 50,
+      "A": 1.03,
+      "room": null,
+      "face": null,
+      "eps": 0.9,
+      "alpha": 0.6,
+      "boundary": "S"
+    },
+    {
+      "id": 51,
+      "A": 1.03,
+      "room": "living",
+      "face": 3,
+      "eps": 0.9,
+      "alpha": 0.0,
+      "boundary": null
+    },
+    {
+      "id": 52,
+      "A": 1.6816499999999999,
+      "room": null,
+      "face": null,
+      "eps": 0.9,
+      "alpha": 0.6,
+      "boundary": "N"
+    },
+    {
+      "id": 53,
+      "A": 1.6816499999999999,
+      "room": "lobby",
+      "face": 2,
+      "eps": 0.9,
+      "alpha": 0.0,
+      "boundary": null
+    },
+    {
+      "id": 54,
+      "A": 0.312975,
+      "room": null,
+      "face": null,
+      "eps": 0.837,
+      "alpha": 0.0,
+      "boundary": "N"
+    },
+    {
+      "id": 55,
+      "A": 0.312975,
+      "room": "lobby",
+      "face": 2,
+      "eps": 0.837,
+      "alpha": 0.0,
+      "boundary": null
+    },
+    {
+      "id": 56,
+      "A": 6.549375,
+      "room": "kitchen",
+      "face": 1,
+      "eps": 0.9,
+      "alpha": 0.17,
+      "boundary": null
+    },
+    {
+      "id": 57,
+      "A": 6.549375,
+      "room": "lobby",
+      "face": 0,
+      "eps": 0.9,
+      "alpha": 0.0,
+      "boundary": null
+    },
+    {
+      "id": 58,
+      "A": 5.250075000000001,
+      "room": "kitchen",
+      "face": 3,
+      "eps": 0.9,
+      "alpha": 0.17,
+      "boundary": null
+    },
+    {
+      "id": 59,
+      "A": 5.250075000000001,
+      "room": "living",
+      "face": 2,
+      "eps": 0.9,
+      "alpha": 0.0,
+      "boundary": null
+    },
+    {
+      "id": 60,
+      "A": 1.5837348484848486,
+      "room": "kitchen",
+      "face": 3,
+      "eps": 0.9,
+      "alpha": 0.6,
+      "boundary": null
+    },
+    {
+      "id": 61,
+      "A": 1.5837348484848486,
+      "room": "living",
+      "face": 2,
+      "eps": 0.9,
+      "alpha": 0.0,
+      "boundary": null
+    },
+    {
+      "id": 62,
+      "A": 0.2395151515151515,
+      "room": "kitchen",
+      "face": 3,
+      "eps": 0.9,
+      "alpha": 0.0,
+      "boundary": null
+    },
+    {
+      "id": 63,
+      "A": 0.2395151515151515,
+      "room": "living",
+      "face": 2,
+      "eps": 0.9,
+      "alpha": 0.0,
+      "boundary": null
+    },
+    {
+      "id": 64,
+      "A": 3.7281250000000004,
+      "room": "lobby",
+      "face": 3,
+      "eps": 0.9,
+      "alpha": 0.17,
+      "boundary": null
+    },
+    {
+      "id": 65,
+      "A": 3.7281250000000004,
+      "room": "living",
+      "face": 2,
+      "eps": 0.9,
+      "alpha": 0.0,
+      "boundary": null
+    },
+    {
+      "id": 66,
+      "A": 1.5837348484848486,
+      "room": "lobby",
+      "face": 3,
+      "eps": 0.9,
+      "alpha": 0.6,
+      "boundary": null
+    },
+    {
+      "id": 67,
+      "A": 1.5837348484848486,
+      "room": "living",
+      "face": 2,
+      "eps": 0.9,
+      "alpha": 0.0,
+      "boundary": null
+    },
+    {
+      "id": 68,
+      "A": 0.2395151515151515,
+      "room": "lobby",
+      "face": 3,
+      "eps": 0.9,
+      "alpha": 0.0,
+      "boundary": null
+    },
+    {
+      "id": 69,
+      "A": 0.2395151515151515,
+      "room": "living",
+      "face": 2,
+      "eps": 0.9,
+      "alpha": 0.0,
+      "boundary": null
+    },
+    {
+      "id": 70,
+      "A": 6.549375,
+      "room": "lobby",
+      "face": 1,
+      "eps": 0.9,
+      "alpha": 0.17,
+      "boundary": null
+    },
+    {
+      "id": 71,
+      "A": 6.549375,
+      "room": "bedroom",
+      "face": 0,
+      "eps": 0.9,
+      "alpha": 0.0,
+      "boundary": null
+    },
+    {
+      "id": 72,
+      "A": 6.4352,
+      "room": "living",
+      "face": 1,
+      "eps": 0.9,
+      "alpha": 0.17,
+      "boundary": null
+    },
+    {
+      "id": 73,
+      "A": 6.4352,
+      "room": "corridor",
+      "face": 0,
+      "eps": 0.9,
+      "alpha": 0.0,
+      "boundary": null
+    },
+    {
+      "id": 74,
+      "A": 7.185599999999998,
+      "room": "living",
+      "face": 1,
+      "eps": 0.9,
+      "alpha": 0.17,
+      "boundary": null
+    },
+    {
+      "id": 75,
+      "A": 7.185599999999998,
+      "room": "child",
+      "face": 0,
+      "eps": 0.9,
+      "alpha": 0.0,
+      "boundary": null
+    },
+    {
+      "id": 76,
+      "A": 2.2935000000000016,
+      "room": "bedroom",
+      "face": 3,
+      "eps": 0.9,
+      "alpha": 0.17,
+      "boundary": null
+    },
+    {
+      "id": 77,
+      "A": 2.2935000000000016,
+      "room": "corridor",
+      "face": 2,
+      "eps": 0.9,
+      "alpha": 0.0,
+      "boundary": null
+    },
+    {
+      "id": 78,
+      "A": 1.5837348484848486,
+      "room": "bedroom",
+      "face": 3,
+      "eps": 0.9,
+      "alpha": 0.6,
+      "boundary": null
+    },
+    {
+      "id": 79,
+      "A": 1.5837348484848486,
+      "room": "corridor",
+      "face": 2,
+      "eps": 0.9,
+      "alpha": 0.0,
+      "boundary": null
+    },
+    {
+      "id": 80,
+      "A": 0.2395151515151515,
+      "room": "bedroom",
+      "face": 3,
+      "eps": 0.9,
+      "alpha": 0.0,
+      "boundary": null
+    },
+    {
+      "id": 81,
+      "A": 0.2395151515151515,
+      "room": "corridor",
+      "face": 2,
+      "eps": 0.9,
+      "alpha": 0.0,
+      "boundary": null
+    },
+    {
+      "id": 82,
+      "A": 5.21455,
+      "room": "bedroom",
+      "face": 3,
+      "eps": 0.9,
+      "alpha": 0.17,
+      "boundary": null
+    },
+    {
+      "id": 83,
+      "A": 5.21455,
+      "room": "bath",
+      "face": 2,
+      "eps": 0.9,
+      "alpha": 0.0,
+      "boundary": null
+    },
+    {
+      "id": 84,
+      "A": 6.4352,
+      "room": "corridor",
+      "face": 1,
+      "eps": 0.9,
+      "alpha": 0.17,
+      "boundary": null
+    },
+    {
+      "id": 85,
+      "A": 6.4352,
+      "room": "bath",
+      "face": 0,
+      "eps": 0.9,
+      "alpha": 0.0,
+      "boundary": null
+    },
+    {
+      "id": 86,
+      "A": 2.2935000000000016,
+      "room": "corridor",
+      "face": 3,
+      "eps": 0.9,
+      "alpha": 0.17,
+      "boundary": null
+    },
+    {
+      "id": 87,
+      "A": 2.2935000000000016,
+      "room": "child",
+      "face": 2,
+      "eps": 0.9,
+      "alpha": 0.0,
+      "boundary": null
+    },
+    {
+      "id": 88,
+      "A": 5.21455,
+      "room": "bath",
+      "face": 3,
+      "eps": 0.9,
+      "alpha": 0.17,
+      "boundary": null
+    },
+    {
+      "id": 89,
+      "A": 5.21455,
+      "room": "child",
+      "face": 2,
+      "eps": 0.9,
+      "alpha": 0.0,
+      "boundary": null
+    },
+    {
+      "id": 90,
+      "A": 7.441875,
+      "room": null,
+      "face": null,
+      "eps": 0.9,
+      "alpha": 0.6,
+      "boundary": "cellar"
+    },
+    {
+      "id": 91,
+      "A": 7.441875,
+      "room": "kitchen",
+      "face": 4,
+      "eps": 0.9,
+      "alpha": 0.0,
+      "boundary": null
+    },
+    {
+      "id": 92,
+      "A": 7.441875,
+      "room": null,
+      "face": null,
+      "eps": 0.9,
+      "alpha": 0.6,
+      "boundary": "attic"
+    },
+    {
+      "id": 93,
+      "A": 7.441875,
+      "room": "kitchen",
+      "face": 5,
+      "eps": 0.9,
+      "alpha": 0.0,
+      "boundary": null
+    },
+    {
+      "id": 94,
+      "A": 5.840625,
+      "room": null,
+      "face": null,
+      "eps": 0.9,
+      "alpha": 0.6,
+      "boundary": "cellar"
+    },
+    {
+      "id": 95,
+      "A": 5.840625,
+      "room": "lobby",
+      "face": 4,
+      "eps": 0.9,
+      "alpha": 0.0,
+      "boundary": null
+    },
+    {
+      "id": 96,
+      "A": 5.840625,
+      "room": null,
+      "face": null,
+      "eps": 0.9,
+      "alpha": 0.6,
+      "boundary": "attic"
+    },
+    {
+      "id": 97,
+      "A": 5.840625,
+      "room": "lobby",
+      "face": 5,
+      "eps": 0.9,
+      "alpha": 0.0,
+      "boundary": null
+    },
+    {
+      "id": 98,
+      "A": 33.650325,
+      "room": null,
+      "face": null,
+      "eps": 0.9,
+      "alpha": 0.6,
+      "boundary": "cellar"
+    },
+    {
+      "id": 99,
+      "A": 33.650325,
+      "room": "living",
+      "face": 4,
+      "eps": 0.9,
+      "alpha": 0.0,
+      "boundary": null
+    },
+    {
+      "id": 100,
+      "A": 33.650325,
+      "room": null,
+      "face": null,
+      "eps": 0.9,
+      "alpha": 0.6,
+      "boundary": "attic"
+    },
+    {
+      "id": 101,
+      "A": 33.650325,
+      "room": "living",
+      "face": 5,
+      "eps": 0.9,
+      "alpha": 0.0,
+      "boundary": null
+    },
+    {
+      "id": 102,
+      "A": 11.188799999999999,
+      "room": null,
+      "face": null,
+      "eps": 0.9,
+      "alpha": 0.6,
+      "boundary": "cellar"
+    },
+    {
+      "id": 103,
+      "A": 11.188799999999999,
+      "room": "bedroom",
+      "face": 4,
+      "eps": 0.9,
+      "alpha": 0.0,
+      "boundary": null
+    },
+    {
+      "id": 104,
+      "A": 11.188799999999999,
+      "room": null,
+      "face": null,
+      "eps": 0.9,
+      "alpha": 0.6,
+      "boundary": "attic"
+    },
+    {
+      "id": 105,
+      "A": 11.188799999999999,
+      "room": "bedroom",
+      "face": 5,
+      "eps": 0.9,
+      "alpha": 0.0,
+      "boundary": null
+    },
+    {
+      "id": 106,
+      "A": 5.461500000000001,
+      "room": null,
+      "face": null,
+      "eps": 0.9,
+      "alpha": 0.6,
+      "boundary": "cellar"
+    },
+    {
+      "id": 107,
+      "A": 5.461500000000001,
+      "room": "corridor",
+      "face": 4,
+      "eps": 0.9,
+      "alpha": 0.0,
+      "boundary": null
+    },
+    {
+      "id": 108,
+      "A": 5.461500000000001,
+      "room": null,
+      "face": null,
+      "eps": 0.9,
+      "alpha": 0.6,
+      "boundary": "attic"
+    },
+    {
+      "id": 109,
+      "A": 5.461500000000001,
+      "room": "corridor",
+      "face": 5,
+      "eps": 0.9,
+      "alpha": 0.0,
+      "boundary": null
+    },
+    {
+      "id": 110,
+      "A": 6.9178999999999995,
+      "room": null,
+      "face": null,
+      "eps": 0.9,
+      "alpha": 0.6,
+      "boundary": "cellar"
+    },
+    {
+      "id": 111,
+      "A": 6.9178999999999995,
+      "room": "bath",
+      "face": 4,
+      "eps": 0.9,
+      "alpha": 0.0,
+      "boundary": null
+    },
+    {
+      "id": 112,
+      "A": 6.9178999999999995,
+      "room": null,
+      "face": null,
+      "eps": 0.9,
+      "alpha": 0.6,
+      "boundary": "attic"
+    },
+    {
+      "id": 113,
+      "A": 6.9178999999999995,
+      "room": "bath",
+      "face": 5,
+      "eps": 0.9,
+      "alpha": 0.0,
+      "boundary": null
+    },
+    {
+      "id": 114,
+      "A": 11.188799999999995,
+      "room": null,
+      "face": null,
+      "eps": 0.9,
+      "alpha": 0.6,
+      "boundary": "cellar"
+    },
+    {
+      "id": 115,
+      "A": 11.188799999999995,
+      "room": "child",
+      "face": 4,
+      "eps": 0.9,
+      "alpha": 0.0,
+      "boundary": null
+    },
+    {
+      "id": 116,
+      "A": 11.188799999999995,
+      "room": null,
+      "face": null,
+      "eps": 0.9,
+      "alpha": 0.6,
+      "boundary": "attic"
+    },
+    {
+      "id": 117,
+      "A": 11.188799999999995,
+      "room": "child",
+      "face": 5,
+      "eps": 0.9,
+      "alpha": 0.0,
+      "boundary": null
+    },
+    {
+      "id": 118,
+      "A": 0.6861250000000023,
+      "room": "living",
+      "face": 1,
+      "eps": 0.9,
+      "alpha": 0.0,
+      "boundary": null
+    },
+    {
+      "id": 119,
+      "A": 0.36177499999999974,
+      "room": "living",
+      "face": 2,
+      "eps": 0.9,
+      "alpha": 0.0,
+      "boundary": null
+    },
+    {
+      "id": 120,
+      "A": 0.6362249999999996,
+      "room": "bedroom",
+      "face": 0,
+      "eps": 0.9,
+      "alpha": 0.0,
+      "boundary": null
+    },
+    {
+      "id": 121,
+      "A": 0.36177499999999796,
+      "room": "bedroom",
+      "face": 3,
+      "eps": 0.9,
+      "alpha": 0.0,
+      "boundary": null
+    },
+    {
+      "id": 122,
+      "A": 0.36177499999999796,
+      "room": "child",
+      "face": 2,
+      "eps": 0.9,
+      "alpha": 0.0,
+      "boundary": null
+    }
+  ],
+  "additional_smoke_tests": {
+    "smoke_final": {
+      "N2": {
+        "intervals": 2,
+        "blind_switches": 0,
+        "heater_kWh": 15.132940063491397,
+        "phase_heater_kWh": {
+          "initialization": 8.253143407238737,
+          "constant_30": 6.87979665625266
+        },
+        "final_air_C": [
+          29.183244647499464,
+          29.33806959048877,
+          26.716372105809967,
+          29.071523916818307,
+          27.402165582797068,
+          28.973272722377715,
+          28.82264713058686
+        ],
+        "max_integrated_energy_J": 1.4066987205296755e-05,
+        "controller_directional_jacobian_max_abs_delta": 1.6944584256767606e-09,
+        "max_heater_ledger_W": 1.8189894035458565e-12,
+        "max_surface_W": 3.4296476769668516e-10,
+        "max_instant_energy_W": 2.8999238566029817e-09,
+        "file": "N2_replay_60min.csv",
+        "sha256": "426d6da92530e60d35d2a21898802fa9369cfff7fbacccb1975d1aba6447f6b0"
+      },
+      "O5": {
+        "intervals": 2,
+        "blind_switches": 1,
+        "heater_kWh": 15.116475308834115,
+        "phase_heater_kWh": {
+          "initialization": 8.241700679470856,
+          "constant_30": 6.874774629363259
+        },
+        "final_air_C": [
+          29.187374315722764,
+          29.338081075657442,
+          26.742378313786446,
+          29.071534983350773,
+          27.409086198271666,
+          28.974781083731273,
+          28.820465531695163
+        ],
+        "max_integrated_energy_J": 1.0505318641662598e-05,
+        "controller_directional_jacobian_max_abs_delta": 1.6944584256767606e-09,
+        "max_heater_ledger_W": 9.094947017729282e-13,
+        "max_surface_W": 3.3311309266537137e-10,
+        "max_instant_energy_W": 2.7166606741957366e-09,
+        "file": "O5_replay_60min.csv",
+        "sha256": "d58dc1de869656603f4b4e0833ede51f30f05e9f5b95d1830ce8bd9aecb1838b"
+      }
+    },
+    "rolbs_final": {
+      "N2": {
+        "intervals": 2,
+        "blind_switches": 0,
+        "heater_kWh": 8.273608050052081,
+        "phase_heater_kWh": {
+          "constant_30": 8.273003431052093,
+          "ROLBS": 0.0006046189999882046
+        },
+        "final_air_C": [
+          20.80665741319598,
+          21.093237310240625,
+          19.849460106354627,
+          21.339011884223567,
+          20.48406317655929,
+          20.826254875996085,
+          20.87794819989398
+        ],
+        "max_integrated_energy_J": 9.783543646335602e-06,
+        "controller_directional_jacobian_max_abs_delta": 1.4171330693125983e-09,
+        "max_heater_ledger_W": 1.3433809620266857e-11,
+        "max_surface_W": 3.282583094232905e-10,
+        "max_instant_energy_W": 2.889464667532593e-09,
+        "file": "N2_replay_60min.csv",
+        "sha256": "b3f0fa6a13cba950f3809c8f6d9bc3f9459573ebca75c383f67c73cbef1901ca"
+      },
+      "O5": {
+        "intervals": 2,
+        "blind_switches": 0,
+        "heater_kWh": 8.30589336659195,
+        "phase_heater_kWh": {
+          "constant_30": 8.272273540591963,
+          "ROLBS": 0.03361982599998825
+        },
+        "final_air_C": [
+          20.9292213805586,
+          21.104267360642268,
+          19.878907724270505,
+          21.430001492052327,
+          20.507528397285967,
+          20.875338275463662,
+          20.879950879568298
+        ],
+        "max_integrated_energy_J": 1.561921089887619e-05,
+        "controller_directional_jacobian_max_abs_delta": 1.4171330693125983e-09,
+        "max_heater_ledger_W": 1.1212364370294381e-11,
+        "max_surface_W": 3.4224001410620986e-10,
+        "max_instant_energy_W": 2.9770887977065286e-09,
+        "file": "O5_replay_60min.csv",
+        "sha256": "ae5da359d56f0befdef90545d95b4623c89112d6783ecf33da9a93d8ceb2d3bd"
+      }
+    },
+    "smoke10_final": {
+      "N2": {
+        "intervals": 12,
+        "blind_switches": 0,
+        "heater_kWh": 15.240431815545875,
+        "phase_heater_kWh": {
+          "initialization": 8.307409927248761,
+          "constant_30": 6.933021888297114
+        },
+        "final_air_C": [
+          29.10872877833617,
+          29.33830401393726,
+          26.873273409790727,
+          29.07154403021633,
+          27.451932377927164,
+          28.984192465968363,
+          28.832961211876693
+        ],
+        "max_integrated_energy_J": 6.551737897098064e-06,
+        "controller_directional_jacobian_max_abs_delta": 5.120928623638873e-10,
+        "max_heater_ledger_W": 4.001776687800884e-11,
+        "max_surface_W": 3.4296832041036396e-10,
+        "max_instant_energy_W": 2.8007889341097325e-09,
+        "file": "N2_replay_10min.csv",
+        "sha256": "6534fa13a285763c20d8811ba38c7f629730a3f492ecc41766d356bf698a57ee"
+      },
+      "O5": {
+        "intervals": 12,
+        "blind_switches": 1,
+        "heater_kWh": 15.217851109359627,
+        "phase_heater_kWh": {
+          "initialization": 8.293061201707369,
+          "constant_30": 6.924789907652258
+        },
+        "final_air_C": [
+          29.11666175969276,
+          29.338305502169874,
+          26.889100173237637,
+          29.071552506752994,
+          27.455335999043143,
+          28.98486755314582,
+          28.829970611619046
+        ],
+        "max_integrated_energy_J": 1.4044344425201416e-05,
+        "controller_directional_jacobian_max_abs_delta": 5.120928623638873e-10,
+        "max_heater_ledger_W": 3.183231456205249e-11,
+        "max_surface_W": 3.347349064597438e-10,
+        "max_instant_energy_W": 2.6834641175810248e-09,
+        "file": "O5_replay_10min.csv",
+        "sha256": "817a98ae9a229399953ecc204092338c9694e1c38ab215c8f4aa0358510a5169"
+      }
+    },
+    "tight": {
+      "N2": {
+        "intervals": 2,
+        "blind_switches": 0,
+        "heater_kWh": 15.132940593280255,
+        "phase_heater_kWh": {
+          "initialization": 8.25314447563869,
+          "constant_30": 6.879796117641565
+        },
+        "final_air_C": [
+          29.183244592567064,
+          29.3380695590771,
+          26.716372696527287,
+          29.071523845703837,
+          27.402165758284184,
+          28.973272747241708,
+          28.822647141773587
+        ],
+        "max_integrated_energy_J": 5.5890996009111404e-06,
+        "controller_directional_jacobian_max_abs_delta": 1.6944584256767606e-09,
+        "max_heater_ledger_W": 9.094947017729282e-13,
+        "max_surface_W": 3.447375718224066e-10,
+        "max_instant_energy_W": 2.993147063534707e-09,
+        "file": "N2_replay_60min.csv",
+        "sha256": "492e88479ec7eadfd03b27f69c8fb8a2c5c1acef2992cbefd7ffe5bef85ca55c"
+      },
+      "O5": {
+        "intervals": 2,
+        "blind_switches": 1,
+        "heater_kWh": 15.11647449348153,
+        "phase_heater_kWh": {
+          "initialization": 8.24170069213313,
+          "constant_30": 6.8747738013484
+        },
+        "final_air_C": [
+          29.18737395329657,
+          29.338080831596187,
+          26.742376799738167,
+          29.07153453653285,
+          27.409085375421682,
+          28.974780728365715,
+          28.820464997687793
+        ],
+        "max_integrated_energy_J": 7.835231372155249e-06,
+        "controller_directional_jacobian_max_abs_delta": 1.6944584256767606e-09,
+        "max_heater_ledger_W": 2.7284841053187847e-12,
+        "max_surface_W": 3.427018668844539e-10,
+        "max_instant_energy_W": 2.8703652787953615e-09,
+        "file": "O5_replay_60min.csv",
+        "sha256": "26547410f402dad6506a26e0d06c4cd2fe2f8db2fb74a8e1615eb32cf9672c12"
+      }
+    }
+  },
+  "additional_smoke_test_settings": {
+    "smoke_final": {
+      "start_hour": 47,
+      "hours": 2,
+      "minutes": 60,
+      "duct": "physical"
+    },
+    "rolbs_final": {
+      "start_hour": 215,
+      "hours": 2,
+      "minutes": 60,
+      "duct": "physical"
+    },
+    "smoke10_final": {
+      "start_hour": 47,
+      "hours": 2,
+      "minutes": 10,
+      "duct": "corrected"
+    },
+    "tight": {
+      "start_hour": 47,
+      "hours": 2,
+      "minutes": 60,
+      "duct": "physical",
+      "rtol": 2e-08
+    }
+  },
+  "two_hour_tolerance_refinement": {
+    "N2": {
+      "_mean_C": 3.4986728998376293e-06,
+      "_end_C": 1.0902704161708243e-05,
+      "heater_kWh": 1.0683999533966926e-06
+    },
+    "O5": {
+      "_mean_C": 5.994717326984755e-07,
+      "_end_C": 9.024952589697932e-06,
+      "heater_kWh": 8.28014858456072e-07
+    }
+  },
+  "script_sha256": "acb4466e634d01e5ffad1fe617d180a0c556a2f7269af6b5e18c82c991f730ef"
+}

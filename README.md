@@ -57,7 +57,16 @@ The public baseline includes a layered facet thermal solver, convection and radi
 
 The legacy Unreal demonstrator uses precomputed temperatures. Install Git LFS, Unreal Engine 5.8.4 and Visual Studio with Game development with C++ and Windows SDK; follow the [building playback guide](docs/BUILDING_UNREAL_PLAYBACK.md). Do not confuse playback with a coupled runtime solver.
 
+## Empirical benchmark results
+
+![Annex 58 benchmark comparison](docs/research/figures/annex58_comparison.png)
+
+Both houses were inspected during development. Remaining heating-energy bias is deliberately shown; this is not blind validation.
+
 ## Documentation
+
+[Research reproduction guide](docs/research/REPRODUCTION.md) | [Local thermography laboratory](P1Lab/README.md)
+
 
 | Document | Purpose |
 |---|---|

@@ -1,0 +1,27 @@
+# EP07-F2B — Coupled west-south wall assessment
+
+## Scope
+Annex 58 Twin Houses Experiment 1, DOI 10.15129/8a86bbbb-7be8-4a87-be76-0372985ea228, CC BY 4.0. This supplements EP07-F2A, which prescribes measured exterior/interior surface temperature. F2B uses only the existing E3B experimental forcing and predicts both exposed temperatures, the embedded interface temperature, and the conductive heat fluxes. No physical parameter changes or fitting. The original EP07-E3A/B/C scripts and baseline results remain unchanged.
+
+## Mapping and observations
+The unique extwall_Ws solid element in the E3A network is the west-facing EPS-insulated portion of the living-room wall. Candidate opaque area 10.7316 m² (midpoint of B2 correlated bounds); the exact sensor coordinates and local shading, junction proximity, and thermal bridging are unresolved. The patch-average model is compared to point sensors, not assumed spatially exact. BL1 is the interface at 0.09 m depth from the exterior plaster face, after the 0.01 m exterior plaster and 0.08 m EPS. See F2A sensor-register audit. Both measured heat-flux channels retain provisional location and sign; both signs are scored, not selected to optimize agreement. No external-surface measured flux channel is scored.
+
+## Numerical method
+Subclass the existing E3B Replay and append six passive accumulator states (units of quantity times hours). No feedback to the thermal ODE. At every RHS evaluation recover the algebraic surface solution already computed by the base RHS, and integrate the two surface temperatures, resistance-weighted BL1 interface temperature, and three conductive fluxes. For adjacent cells L and R, q=(T_L-T_R)/(R_L/2+R_R/2) in W/m² (R here is areal cell resistance); T_BL1=T_L-q R_L/2. All fluxes positive outside-to-room, so delta wall storage/area=integral(q_outer-q_inner)dt. Surface fluxes use half-cell conductances, not convection or net incident radiation. The probe Jacobian uses implicit differentiation of the same nonlinear surface equations including the heater derivative. Six new ledgers are interval local, as are the 19 existing auxiliary states; physical states remain continuous across phases. BDF rtol 2e-7, original mesh 16 cells/layer, physical duct, 20°C initial temperatures, 1000 W/K heater gain and 2000 W cap. Absolute tolerances on ledgers and retry controls follow the corrected native integration approach; probes have 1e-10 absolute tolerance in quantity-hours. No measured wall temperatures or fluxes are used in forcing or initialization.
+
+## Gates
+Verify archive and sensor-register SHA256, upstream input/script identities and original qualified hourly baseline manifests; verify all timestamps, phase/flags/blind alignment and per-case file checksums. Compare to the original hourly baseline at all intervals: 0.002 K maximum mean and endpoint air difference, 0.005 K maximum surface endpoint difference, 0.05% relative phase/overall heater-energy difference (legacy comparator denominator). Gate all phases before opening observations. Wall energy closure <0.02 J/m² per interval, building cumulative closure <0.2 J, surface balance <1e-6 W, instantaneous building balance <1e-5 W, heater bound/ledger <1e-5 W; independent analytical series-resistance probe and active-controller finite difference check. Cache only completed cases under separate output directory. No mid-house restart. If a baseline comparison fails, do not score; retain case for diagnosis.
+
+## Run
+From the repository root, with the previous EP07 packages intact:
+
+```powershell
+$env:OPENBLAS_NUM_THREADS = '1'
+$env:OMP_NUM_THREADS = '1'
+.\.venv-ep06\Scripts\python.exe geometry/scripts/assess_ep07f2b_coupled_wall.py --root validation/annex58/experiment1 --archive validation/annex58/experiment1/source/Supplementary_files.zip
+```
+
+Optional `--smoke` tests two hours for both houses against freshly generated short original replay, plus isolated ROLBS one-hour tests from uniform 25°C; stores separate `wall_coupled_smoke/`. Full run needs actual E3A network manifest and E3C mesh-qualified original baseline. Full run writes `wall_coupled/` cases and `audit/Annex58_EP07F2B_coupled_wall_assessment.json`. No original prediction directories modified. Add both generated directories to local git excludes if used. The bundled smoke reference is a development result using regenerated experimental inputs and a local E3A provenance fixture (source hashes refreshed from regenerated manifests); not an independent rerun of E3A qualification. Full Windows execution remains necessary.
+
+## Interpretation
+Score interval means, excluding flagged O5 observations and the final 96 hours. Initialization and reinitialization are diagnostics; constant 30°C, ROLBS, and free-floating are conditional empirical surface/embedded comparisons, not blind tests. No empirical pass threshold. F2A used measured surfaces; F2B predicts them. Comparing error magnitudes can guide physical investigations, but subtraction of RMSEs is not a formal error decomposition. The existing hourly mesh is qualified for air and surface temperature, not local heat flux; F2A showed near-surface gradient mesh sensitivity. Hourly forcing and lumped area averaging also limit infrared relevance; no camera validation. Original physics assumptions (constant convection, no thermal bridges, simplified optics and frame/blind masslessness) remain. A full native-resolution assessment and local flux mesh screen may be pursued later if justified by errors. PASS denotes completed scoring, not empirical qualification.

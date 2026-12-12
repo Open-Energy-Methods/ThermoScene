@@ -1,0 +1,25 @@
+# EP10A: standalone IFC-derived surface playback
+
+## Scope
+This is an additive plugin, not a change to the original ThermoScenePlayback plugin or Datasmith level. The exporter checks EP08C, EP09A and EP09B provenance, checks every EP09B output checksum, verifies surface order and radiance inversion, partitions each original source triangle against coplanar mapped areas, then converts the render-only mesh to a centered Unreal local coordinate system in centimetres (X,-Y,Z), reversing winding. Ground proxies are not rendered. Gray geometry is unmodelled, not an assigned temperature. No simulation or camera rerun is needed. The standalone transform does NOT establish alignment with the existing imported Unreal assets.
+
+## Windows setup (repository root)
+Close Unreal Editor before extracting this package. Use your actual completed EP09B run directory, not the development reference:
+
+```powershell
+$env:OPENBLAS_NUM_THREADS = '1'
+$env:OMP_NUM_THREADS = '1'
+.\.venv-ep06\Scripts\python.exe geometry/scripts/export_ep10a_unreal.py --camera-report geometry/processed/ep09b/4ee30d152044d71e/report.json
+```
+
+Expected: `PASS_EP10A_offline_unreal_payload_not_live_engine_validation`. Generated data: `unreal/Content/ThermoScene/Generated/EP10A_SurfacePlayback.json`; report: `geometry/processed/EP10A_unreal_export_report.json`. The JSON is a loose data file read at runtime, not a UAsset. Keep it present. Exclude only the generated JSON from version control if desired; commit the small report and source. No packaged-build staging is configured at this stage.
+
+Open `unreal/MyProject.uproject` and accept the module rebuild if prompted. If required, generate Visual Studio project files from the .uproject context menu and build the MyProjectEditor target (Development Editor, Win64) with the matching installed engine and C++ toolchain. The new project plugin declares ProceduralMeshComponent as a dependency and is enabled by default; confirm both plugins in Edit > Plugins if necessary. Do not remove the original plugin. Do not use Live Coding as the initial build of a new reflected actor class.
+
+Create a separate empty level (save as `L_FZK_ThermalPlayback`). In the Content Browser create a Material `M_ThermalSurfacePlayback`: Surface domain, Opaque, Unlit, Two Sided enabled. Add a Vector Parameter named exactly `ThermalColor`, connect its RGB output to Emissive Color, Apply and Save. No textures are necessary. If UE Substrate changes the material UI, use an unlit emissive material with the same vector parameter. In Place Actors or C++ Classes > ThermoSceneSurfacePlayback locate ThermoSurfacePlaybackActor and place one instance at zero location/rotation, unit scale. Assign the material to Thermal Material. Select the actor and click Rebuild Preview in Details > ThermoScene. Focus it with F. Check Output Log for `PASS_EP10A_loaded_29_surfaces_144_samples`. If actor is not visible, check plugin build/enablement, material, payload path and log before retrying. Do not add the original imported building in the same location.
+
+## Playback
+Set Playback Time Seconds to 600, 43200 or 86400 and click Rebuild Preview to inspect each endpoint. Set Display Mode to Physical Temperature, Apparent Blackbody Temperature, or Leaving Band Radiance, then Rebuild Preview. For moving time, check Playing, select Simulate or Play in Editor; default speed is 600 simulated seconds per real second. The first interval endpoint is 600 s; no extrapolation to midnight zero. Blueprint calls SetPlaybackTime, SetDisplayMode, GetSurfaceSample allow later UI; the latter returns physical C, apparent blackbody C and band radiance W/m2/sr for the exact ID. Between recorded endpoints the three values are independently interpolated for visual playback, not a new physics solution; intermediate apparent temperature is not recomputed from interpolated radiance. At loop wrap the discontinuity is deliberate. Fixed temperature range -10 to 40 C, radiance 20 to 80 W/m2/sr, unmodelled gray. UE tone mapping/exposure can change displayed colors; not a calibrated camera or exact PNG pixel-color reproduction. No sensor optics or atmospheric distance attenuation in the actor. Source material IDs and room interior visualization remain outside this stage.
+
+## Verification
+The development reference used actual uploaded IFC tessellation, locally reproduced EP08B/C predictions and EP09B camera caches. All 8 reference camera views are audited against the transformed float32 render geometry using the original ray intersection code. Acceptance: >99.9% full-image and building-union pixel label agreement, no more than 2 wrong mapped-to-mapped labels per view. This is not a GPU rasterization test. Render-only discarded area and area errors are reported. The plugin API signatures were checked against Epic's 5.8 docs; no Unreal installation/toolchain is available in the development container. C++ compilation, live mesh creation, material appearance, playback, alignment and engine-side validation remain pending.

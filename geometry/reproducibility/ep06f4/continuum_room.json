@@ -1,0 +1,344 @@
+{
+  "status": "PASS_continuum_room_reference_not_building_validation",
+  "scope": "Independent mesh-free continuum solution of the F3B hypothetical civilian room heat balance; fixed films and outdoor temperature",
+  "acceptance_limits": {
+    "air_K": 0.01,
+    "surface_K": 0.01,
+    "interval_energy_J": 2000.0,
+    "inversion_temperature_K": 1e-06,
+    "inversion_energy_J": 0.1
+  },
+  "cases": {
+    "homogeneous_low": {
+      "continuum_intervals": [
+        {
+          "air_endpoint_C": 9.28200286571788,
+          "indoor_interface_endpoint_C": 9.82075981067313,
+          "heating_J": 0.0,
+          "ventilation_loss_J": 2649071.432046542,
+          "envelope_loss_J": 3468204.9172674147,
+          "air_to_fabric_J": -2002776.2048493214,
+          "air_storage_change_J": -646295.2271972118,
+          "fabric_storage_change_J": -5470981.122116736,
+          "air_balance_residual_J": 8.731149137020111e-09
+        },
+        {
+          "air_endpoint_C": 22.137526921707533,
+          "indoor_interface_endpoint_C": 20.374259701573287,
+          "heating_J": 14400000.0,
+          "ventilation_loss_J": 5591804.758612301,
+          "envelope_loss_J": 4078163.075847027,
+          "air_to_fabric_J": 8033007.140811463,
+          "air_storage_change_J": 775188.1005761761,
+          "fabric_storage_change_J": 3954844.064964436,
+          "air_balance_residual_J": -5.98374754190445e-08
+        },
+        {
+          "air_endpoint_C": 13.997723902692705,
+          "indoor_interface_endpoint_C": 13.59226825127386,
+          "heating_J": 7200000.0,
+          "ventilation_loss_J": 5689479.396999564,
+          "envelope_loss_J": 5094472.574045548,
+          "air_to_fabric_J": 2001350.7250468973,
+          "air_storage_change_J": -490830.1220465941,
+          "fabric_storage_change_J": -3093121.848998651,
+          "air_balance_residual_J": -1.3277167454361916e-07
+        }
+      ],
+      "inversion_refinement_temperature_K": 1.0338396805309458e-12,
+      "inversion_refinement_energy_J": 1.7508864402770996e-07,
+      "fvm_mesh_errors": [
+        {
+          "cells_per_layer": 16,
+          "air_error_K": 0.014149314327253748,
+          "surface_error_K": 0.014789489493882257,
+          "energy_error_J": 12247.323332070373,
+          "energy_errors_J": {
+            "ventilation_loss_J": 10809.339671144262,
+            "envelope_loss_J": 1569.0886755865067,
+            "air_to_fabric_J": 12243.566360088997,
+            "air_storage_change_J": 1434.2266890038736,
+            "fabric_storage_change_J": 12247.323332070373
+          }
+        },
+        {
+          "cells_per_layer": 32,
+          "air_error_K": 0.0035251418492219244,
+          "surface_error_K": 0.0036847356969946787,
+          "energy_error_J": 3069.9810810731724,
+          "energy_errors_J": {
+            "ventilation_loss_J": 2707.824754663743,
+            "envelope_loss_J": 394.075199498795,
+            "air_to_fabric_J": 3065.1750910980627,
+            "air_storage_change_J": 357.35033649520483,
+            "fabric_storage_change_J": 3069.9810810731724
+          }
+        },
+        {
+          "cells_per_layer": 64,
+          "air_error_K": 0.0008805305911518957,
+          "surface_error_K": 0.0009204010471339785,
+          "energy_error_J": 768.0105259418488,
+          "energy_errors_J": {
+            "ventilation_loss_J": 677.2976543502882,
+            "envelope_loss_J": 98.63445882126689,
+            "air_to_fabric_J": 766.5604599546641,
+            "air_storage_change_J": 89.26280565641355,
+            "fabric_storage_change_J": 768.0105259418488
+          }
+        }
+      ]
+    },
+    "homogeneous_cast": {
+      "continuum_intervals": [
+        {
+          "air_endpoint_C": 10.331448453801496,
+          "indoor_interface_endpoint_C": 10.954263440002762,
+          "heating_J": 0.0,
+          "ventilation_loss_J": 2703978.0008607525,
+          "envelope_loss_J": 8977382.004188724,
+          "air_to_fabric_J": -2120964.3426250517,
+          "air_storage_change_J": -583013.6582357698,
+          "fabric_storage_change_J": -11098346.346813776,
+          "air_balance_residual_J": -6.903428584337234e-08
+        },
+        {
+          "air_endpoint_C": 15.988459738464785,
+          "indoor_interface_endpoint_C": 13.787581019889075,
+          "heating_J": 14400000.0,
+          "ventilation_loss_J": 4455890.9773505265,
+          "envelope_loss_J": 10944718.74523789,
+          "air_to_fabric_J": 9602991.242184104,
+          "air_storage_change_J": 341117.78046519635,
+          "fabric_storage_change_J": -1341727.5030537862,
+          "air_balance_residual_J": -1.7369166016578674e-07
+        },
+        {
+          "air_endpoint_C": 10.662808398725513,
+          "indoor_interface_endpoint_C": 10.041305827218366,
+          "heating_J": 7200000.0,
+          "ventilation_loss_J": 4288950.755896556,
+          "envelope_loss_J": 12151166.523042265,
+          "air_to_fabric_J": 3232186.0198893826,
+          "air_storage_change_J": -321136.77578627807,
+          "fabric_storage_change_J": -8918980.503152883,
+          "air_balance_residual_J": -3.3923424780368805e-07
+        }
+      ],
+      "inversion_refinement_temperature_K": 1.142197447734361e-12,
+      "inversion_refinement_energy_J": 6.277114152908325e-07,
+      "fvm_mesh_errors": [
+        {
+          "cells_per_layer": 16,
+          "air_error_K": 0.015501445958614468,
+          "surface_error_K": 0.016314839508606127,
+          "energy_error_J": 11129.099172199145,
+          "energy_errors_J": {
+            "ventilation_loss_J": 7369.612937104888,
+            "envelope_loss_J": 6330.756996046752,
+            "air_to_fabric_J": 8304.350128452294,
+            "air_storage_change_J": 1067.776747689757,
+            "fabric_storage_change_J": 11129.099172199145
+          }
+        },
+        {
+          "cells_per_layer": 32,
+          "air_error_K": 0.003868286185129577,
+          "surface_error_K": 0.004071372573458021,
+          "energy_error_J": 2785.8555593825877,
+          "energy_errors_J": {
+            "ventilation_loss_J": 1845.1155580473132,
+            "envelope_loss_J": 1584.7922639511526,
+            "air_to_fabric_J": 2078.3732151258737,
+            "air_storage_change_J": 266.3806880558259,
+            "fabric_storage_change_J": 2785.8555593825877
+          }
+        },
+        {
+          "cells_per_layer": 64,
+          "air_error_K": 0.0009666333978373132,
+          "surface_error_K": 0.0010173886832500756,
+          "energy_error_J": 696.6913616247475,
+          "energy_errors_J": {
+            "ventilation_loss_J": 461.4478334640153,
+            "envelope_loss_J": 396.3212763853371,
+            "air_to_fabric_J": 519.735827378463,
+            "air_storage_change_J": 66.56024310085922,
+            "fabric_storage_change_J": 696.6913616247475
+          }
+        }
+      ]
+    },
+    "external_insulation": {
+      "continuum_intervals": [
+        {
+          "air_endpoint_C": 14.351186966103366,
+          "indoor_interface_endpoint_C": 15.25823852889126,
+          "heating_J": 0.0,
+          "ventilation_loss_J": 3384832.5668789884,
+          "envelope_loss_J": 3450519.070117207,
+          "air_to_fabric_J": -3044209.1409350783,
+          "air_storage_change_J": -340623.425943967,
+          "fabric_storage_change_J": -6494728.2110522855,
+          "air_balance_residual_J": -5.686888471245766e-08
+        },
+        {
+          "air_endpoint_C": 21.182004343412732,
+          "indoor_interface_endpoint_C": 19.332387780601536,
+          "heating_J": 14400000.0,
+          "ventilation_loss_J": 5805678.52312806,
+          "envelope_loss_J": 4465587.933205379,
+          "air_to_fabric_J": 8182423.189020159,
+          "air_storage_change_J": 411898.28785175475,
+          "fabric_storage_change_J": 3716835.2558147795,
+          "air_balance_residual_J": -2.7765054255723953e-08
+        },
+        {
+          "air_endpoint_C": 16.722870246608355,
+          "indoor_interface_endpoint_C": 16.504849883722823,
+          "heating_J": 7200000.0,
+          "ventilation_loss_J": 6336417.796732737,
+          "envelope_loss_J": 5516092.168106577,
+          "air_to_fabric_J": 1132467.9893044308,
+          "air_storage_change_J": -268885.7860373039,
+          "fabric_storage_change_J": -4383624.178802147,
+          "air_balance_residual_J": -1.3638054952025414e-07
+        }
+      ],
+      "inversion_refinement_temperature_K": 1.55964130499342e-12,
+      "inversion_refinement_energy_J": 2.514570951461792e-07,
+      "fvm_mesh_errors": [
+        {
+          "cells_per_layer": 16,
+          "air_error_K": 0.005833916903107195,
+          "surface_error_K": 0.006142048649726561,
+          "energy_error_J": 3634.8098223712295,
+          "energy_errors_J": {
+            "ventilation_loss_J": 3099.9974002409726,
+            "envelope_loss_J": 580.3715982520953,
+            "air_to_fabric_J": 3634.8098223712295,
+            "air_storage_change_J": 534.8124221626786,
+            "fabric_storage_change_J": 3442.8779724100605
+          }
+        },
+        {
+          "cells_per_layer": 32,
+          "air_error_K": 0.0014566452461988177,
+          "surface_error_K": 0.0015335978614139378,
+          "energy_error_J": 909.5275024054572,
+          "energy_errors_J": {
+            "ventilation_loss_J": 776.0254320548847,
+            "envelope_loss_J": 145.3704851521179,
+            "air_to_fabric_J": 909.5275024054572,
+            "air_storage_change_J": 133.50207041419344,
+            "fabric_storage_change_J": 861.2211481146514
+          }
+        },
+        {
+          "cells_per_layer": 64,
+          "air_error_K": 0.00036404727807948234,
+          "surface_error_K": 0.00038328041177493333,
+          "energy_error_J": 227.43334227334708,
+          "energy_errors_J": {
+            "ventilation_loss_J": 194.0703476043418,
+            "envelope_loss_J": 36.35983317159116,
+            "air_to_fabric_J": 227.43334227334708,
+            "air_storage_change_J": 33.36299480666639,
+            "fabric_storage_change_J": 215.33666835166514
+          }
+        }
+      ]
+    },
+    "internal_insulation": {
+      "continuum_intervals": [
+        {
+          "air_endpoint_C": 1.9530594115354312,
+          "indoor_interface_endpoint_C": 2.0638132869277044,
+          "heating_J": 0.0,
+          "ventilation_loss_J": 1101010.1364631997,
+          "envelope_loss_J": 3429468.468863113,
+          "air_to_fabric_J": -12779.618978842162,
+          "air_storage_change_J": -1088230.5174844135,
+          "fabric_storage_change_J": -3442248.087841955,
+          "air_balance_residual_J": -5.587935447692871e-08
+        },
+        {
+          "air_endpoint_C": 26.584042013075344,
+          "indoor_interface_endpoint_C": 25.078933387827135,
+          "heating_J": 14400000.0,
+          "ventilation_loss_J": 6759807.07885501,
+          "envelope_loss_J": 3985177.654160497,
+          "air_to_fabric_J": 6154944.670271951,
+          "air_storage_change_J": 1485248.2508728567,
+          "fabric_storage_change_J": 2169767.016111454,
+          "air_balance_residual_J": -1.8277205526828766e-07
+        },
+        {
+          "air_endpoint_C": 11.697792490924794,
+          "indoor_interface_endpoint_C": 11.158163589569746,
+          "heating_J": 7200000.0,
+          "ventilation_loss_J": 4821255.986186207,
+          "envelope_loss_J": 5104549.554284488,
+          "air_to_fabric_J": 3276384.859999506,
+          "air_storage_change_J": -897640.8461856782,
+          "fabric_storage_change_J": -1828164.694284982,
+          "air_balance_residual_J": 3.4924596548080444e-08
+        }
+      ],
+      "inversion_refinement_temperature_K": 1.4139800441625994e-12,
+      "inversion_refinement_energy_J": 1.341104507446289e-07,
+      "fvm_mesh_errors": [
+        {
+          "cells_per_layer": 16,
+          "air_error_K": 0.0028129764628692655,
+          "surface_error_K": 0.0029476355221893513,
+          "energy_error_J": 2216.7693227520213,
+          "energy_errors_J": {
+            "ventilation_loss_J": 852.3945341771469,
+            "envelope_loss_J": 1227.3100982001051,
+            "air_to_fabric_J": 1126.705558477901,
+            "air_storage_change_J": 274.311024482362,
+            "fabric_storage_change_J": 2216.7693227520213
+          }
+        },
+        {
+          "cells_per_layer": 32,
+          "air_error_K": 0.0007021420008328505,
+          "surface_error_K": 0.0007357727188561647,
+          "energy_error_J": 555.4212464177981,
+          "energy_errors_J": {
+            "ventilation_loss_J": 213.51667580660433,
+            "envelope_loss_J": 307.84381850715727,
+            "air_to_fabric_J": 281.9872385840863,
+            "air_storage_change_J": 68.47056294744834,
+            "fabric_storage_change_J": 555.4212464177981
+          }
+        },
+        {
+          "cells_per_layer": 64,
+          "air_error_K": 0.0001754670979325912,
+          "surface_error_K": 0.00018387266800123925,
+          "energy_error_J": 138.93299843277782,
+          "energy_errors_J": {
+            "ventilation_loss_J": 53.40519865974784,
+            "envelope_loss_J": 77.02537565724924,
+            "air_to_fabric_J": 70.51618642639369,
+            "air_storage_change_J": 17.110987989930436,
+            "fabric_storage_change_J": 138.93299843277782
+          }
+        }
+      ]
+    }
+  },
+  "limitations": [
+    "Uses the same hypothetical geometry, constant properties, fixed films, and prescribed heater schedule as F3B.",
+    "Continuum equations are independent of spatial discretization; numerical Laplace inversion is checked by contour refinement and elementary transform self-tests, not an experimental validation.",
+    "Fabric storage is inferred from integrated flux difference.",
+    "No whole-building prediction or equipment-sizing qualification."
+  ],
+  "input_sha256": {
+    "walls": "8be97a875a66109f3514927e8ca642f9892e70b728b4b04c470c72b1515779e7",
+    "room": "560d2a335ec746bff00c2b6a2179d225e0500213be26e5dee76db9f3c77957d6"
+  },
+  "numpy_version": "2.2.6"
+}

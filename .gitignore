@@ -33,3 +33,14 @@ dist/
 *.o
 *.dll
 *.exe
+
+# Local-only research inputs and build products
+.venv-*/
+*.tsir
+*.bak
+EP06_evidence.zip
+EP06_psychrometric_evidence.zip
+geometry/source/
+geometry/weather/
+validation/annex58/experiment1/source/
+unreal/Content/ThermoScene/Generated/

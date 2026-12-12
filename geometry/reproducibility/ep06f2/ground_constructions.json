@@ -1,0 +1,1674 @@
+{
+  "status": "PASS_hypothetical_floor_soil_benchmark_not_building_validation",
+  "scope": "Civilian residential floor heat exchange; one-dimensional prescribed room-temperature harmonic forcing",
+  "baseline": {
+    "paths": 6,
+    "unique_elements": 1,
+    "area_m2": 101.3856,
+    "equivalent_U_W_m2K": 0.4,
+    "H_W_K": 40.55424,
+    "lumped_capacity_J_K": 42581951.99999999
+  },
+  "assumed_room_film_R_m2K_W": 0.17,
+  "insulation_reference_source": "https://help.iesve.com/ve2026/table_6_thermal_conductivity__specific_heat_capacity_and_density.htm",
+  "constructions": {
+    "bare_concrete": [
+      {
+        "material": "reinforced_reference",
+        "thickness_m": 0.2,
+        "k_W_mK": 1.7,
+        "rho_kg_m3": 2500.0,
+        "cp_J_kgK": 840.0
+      }
+    ],
+    "insulation_below": [
+      {
+        "material": "reinforced_reference",
+        "thickness_m": 0.2,
+        "k_W_mK": 1.7,
+        "rho_kg_m3": 2500.0,
+        "cp_J_kgK": 840.0
+      },
+      {
+        "material": "mineral_fibre_reference",
+        "thickness_m": 0.08,
+        "k_W_mK": 0.035,
+        "rho_kg_m3": 30.0,
+        "cp_J_kgK": 1000.0
+      }
+    ],
+    "insulation_above": [
+      {
+        "material": "mineral_fibre_reference",
+        "thickness_m": 0.08,
+        "k_W_mK": 0.035,
+        "rho_kg_m3": 30.0,
+        "cp_J_kgK": 1000.0
+      },
+      {
+        "material": "reinforced_reference",
+        "thickness_m": 0.2,
+        "k_W_mK": 1.7,
+        "rho_kg_m3": 2500.0,
+        "cp_J_kgK": 840.0
+      }
+    ]
+  },
+  "synthetic_soils": {
+    "S1": {
+      "k_W_mK": 0.8,
+      "rho_kg_m3": 1500.0,
+      "cp_J_kgK": 1000.0
+    },
+    "S2": {
+      "k_W_mK": 1.5,
+      "rho_kg_m3": 2000.0,
+      "cp_J_kgK": 1000.0
+    },
+    "S3": {
+      "k_W_mK": 2.5,
+      "rho_kg_m3": 2500.0,
+      "cp_J_kgK": 1000.0
+    }
+  },
+  "harmonic_cases": [
+    {
+      "construction": "bare_concrete",
+      "soil": "S1",
+      "period_h": 24,
+      "skin_depth_m": 0.12111036105696768,
+      "finite_depth_m": 0.9688828884557414,
+      "semi_infinite_Y_W_m2K": {
+        "real": 4.533570690175337,
+        "imag": 0.9238880235268087,
+        "magnitude": 4.626751806919533
+      },
+      "finite_depth_Y_W_m2K": {
+        "real": 4.533570708116282,
+        "imag": 0.9238880193163915,
+        "magnitude": 4.626751823658401
+      },
+      "depth_4delta_error_W_m2K": 5.4934041144949745e-05,
+      "depth_8delta_error_W_m2K": 1.8428377849792944e-08,
+      "finest_mesh": {
+        "Y": {
+          "real": 4.533511224063699,
+          "imag": 0.923758449534368,
+          "magnitude": 4.626667666020294
+        },
+        "soil_flux": {
+          "real": 0.35939970697489076,
+          "imag": -0.7972515814214212,
+          "magnitude": 0.874515999540657
+        },
+        "deep_flux": {
+          "real": -0.0005641705286393267,
+          "imag": -0.00016080254528670713,
+          "magnitude": 0.0005866394497098374
+        },
+        "slab_storage_rate": {
+          "real": 4.17411151708882,
+          "imag": 1.7210100309557834,
+          "magnitude": 4.514984217441292
+        },
+        "soil_storage_rate": {
+          "real": 0.35996387750355,
+          "imag": -0.7970907788761247,
+          "magnitude": 0.8746014537357789
+        }
+      },
+      "mesh": [
+        {
+          "cells_per_slab_layer_and_soil_skin_depth": 8,
+          "cells": 72,
+          "complex_error_W_m2K": 0.009115055557058585,
+          "harmonic_balance_residual_W_m2": 3.3306690738754696e-15,
+          "steady_error_W_m2K": 2.1094237467877974e-15
+        },
+        {
+          "cells_per_slab_layer_and_soil_skin_depth": 16,
+          "cells": 144,
+          "complex_error_W_m2K": 0.0022805888017061616,
+          "harmonic_balance_residual_W_m2": 1.3352249420226865e-14,
+          "steady_error_W_m2K": 2.142730437526552e-14,
+          "observed_order": 1.998845102606236
+        },
+        {
+          "cells_per_slab_layer_and_soil_skin_depth": 32,
+          "cells": 288,
+          "complex_error_W_m2K": 0.0005702589004511724,
+          "harmonic_balance_residual_W_m2": 9.892828516353741e-15,
+          "steady_error_W_m2K": 3.4416913763379853e-15,
+          "observed_order": 1.9997173830059394
+        },
+        {
+          "cells_per_slab_layer_and_soil_skin_depth": 64,
+          "cells": 576,
+          "complex_error_W_m2K": 0.000142571669434473,
+          "harmonic_balance_residual_W_m2": 3.218364016867627e-14,
+          "steady_error_W_m2K": 4.2932324362254803e-13,
+          "observed_order": 1.9999297280975457
+        }
+      ]
+    },
+    {
+      "construction": "bare_concrete",
+      "soil": "S1",
+      "period_h": 8760,
+      "skin_depth_m": 2.313810199152561,
+      "finite_depth_m": 18.510481593220486,
+      "semi_infinite_Y_W_m2K": {
+        "real": 0.351251729527439,
+        "imag": 0.3542508221529304,
+        "magnitude": 0.4988701459218063
+      },
+      "finite_depth_Y_W_m2K": {
+        "real": 0.35125164292760447,
+        "imag": 0.35425079746337,
+        "magnitude": 0.4988700674151286
+      },
+      "depth_4delta_error_W_m2K": 0.0002684122032157898,
+      "depth_8delta_error_W_m2K": 9.005057319319058e-08,
+      "finest_mesh": {
+        "Y": {
+          "real": 0.351264847583075,
+          "imag": 0.354230228619949,
+          "magnitude": 0.4988647592441285
+        },
+        "soil_flux": {
+          "real": 0.34460970736112945,
+          "imag": 0.2772664421329769,
+          "magnitude": 0.4423036630422619
+        },
+        "deep_flux": {
+          "real": 0.00015042190886430524,
+          "imag": -0.0002557474778080672,
+          "magnitude": 0.00029670443722932285
+        },
+        "slab_storage_rate": {
+          "real": 0.00665514022237681,
+          "imag": 0.07696378648694108,
+          "magnitude": 0.07725098913144705
+        },
+        "soil_storage_rate": {
+          "real": 0.34445928545225396,
+          "imag": 0.2775221896107951,
+          "magnitude": 0.44234688318179377
+        }
+      },
+      "mesh": [
+        {
+          "cells_per_slab_layer_and_soil_skin_depth": 8,
+          "cells": 72,
+          "complex_error_W_m2K": 0.0015638065927899801,
+          "harmonic_balance_residual_W_m2": 1.8834080039047388e-14,
+          "steady_error_W_m2K": 1.942890293094024e-15
+        },
+        {
+          "cells_per_slab_layer_and_soil_skin_depth": 16,
+          "cells": 144,
+          "complex_error_W_m2K": 0.00039105183374624675,
+          "harmonic_balance_residual_W_m2": 1.8572687497669436e-14,
+          "steady_error_W_m2K": 2.641636909217482e-14,
+          "observed_order": 1.9996303413003114
+        },
+        {
+          "cells_per_slab_layer_and_soil_skin_depth": 32,
+          "cells": 288,
+          "complex_error_W_m2K": 9.776889916232221e-05,
+          "harmonic_balance_residual_W_m2": 2.703265629243345e-14,
+          "steady_error_W_m2K": 5.5219717687293723e-14,
+          "observed_order": 1.9999123349442707
+        },
+        {
+          "cells_per_slab_layer_and_soil_skin_depth": 64,
+          "cells": 576,
+          "complex_error_W_m2K": 2.444259081549292e-05,
+          "harmonic_balance_residual_W_m2": 4.323481894588094e-13,
+          "steady_error_W_m2K": 6.356790094308451e-13,
+          "observed_order": 1.9999783956502903
+        }
+      ]
+    },
+    {
+      "construction": "bare_concrete",
+      "soil": "S2",
+      "period_h": 24,
+      "skin_depth_m": 0.14361922094451576,
+      "finite_depth_m": 1.148953767556126,
+      "semi_infinite_Y_W_m2K": {
+        "real": 4.494247348508814,
+        "imag": 0.9211582533871971,
+        "magnitude": 4.587678253470034
+      },
+      "finite_depth_Y_W_m2K": {
+        "real": 4.4942473680448884,
+        "imag": 0.9211582491220652,
+        "magnitude": 4.58767827175185
+      },
+      "depth_4delta_error_W_m2K": 5.960844785082235e-05,
+      "depth_8delta_error_W_m2K": 1.9996238175362825e-08,
+      "finest_mesh": {
+        "Y": {
+          "real": 4.494193536883979,
+          "imag": 0.921022529390672,
+          "magnitude": 4.587598287406486
+        },
+        "soil_flux": {
+          "real": 0.4788573691262203,
+          "imag": -1.0405727438555754,
+          "magnitude": 1.145467596757589
+        },
+        "deep_flux": {
+          "real": -0.0007373077841740456,
+          "imag": -0.0002163630192626326,
+          "magnitude": 0.0007683981550655124
+        },
+        "slab_storage_rate": {
+          "real": 4.015336167757772,
+          "imag": 1.9615952732462283,
+          "magnitude": 4.468867927800687
+        },
+        "soil_storage_rate": {
+          "real": 0.4795946769103775,
+          "imag": -1.0403563808363188,
+          "magnitude": 1.145579527255796
+        }
+      },
+      "mesh": [
+        {
+          "cells_per_slab_layer_and_soil_skin_depth": 8,
+          "cells": 72,
+          "complex_error_W_m2K": 0.009332167328672576,
+          "harmonic_balance_residual_W_m2": 4.311326371230795e-15,
+          "steady_error_W_m2K": 1.3433698597964394e-14
+        },
+        {
+          "cells_per_slab_layer_and_soil_skin_depth": 16,
+          "cells": 144,
+          "complex_error_W_m2K": 0.0023353735029296965,
+          "harmonic_balance_residual_W_m2": 1.0695084443661336e-14,
+          "steady_error_W_m2K": 8.881784197001252e-16,
+          "observed_order": 1.99855887281532
+        },
+        {
+          "cells_per_slab_layer_and_soil_skin_depth": 32,
+          "cells": 288,
+          "complex_error_W_m2K": 0.0005839867582928998,
+          "harmonic_balance_residual_W_m2": 1.9785657032707482e-14,
+          "steady_error_W_m2K": 3.197442310920451e-14,
+          "observed_order": 1.999645740756364
+        },
+        {
+          "cells_per_slab_layer_and_soil_skin_depth": 64,
+          "cells": 576,
+          "complex_error_W_m2K": 0.00014600561418760564,
+          "harmonic_balance_residual_W_m2": 2.501157779493142e-14,
+          "steady_error_W_m2K": 2.2148949341271873e-13,
+          "observed_order": 1.999911812360745
+        }
+      ]
+    },
+    {
+      "construction": "bare_concrete",
+      "soil": "S2",
+      "period_h": 8760,
+      "skin_depth_m": 2.743841363493709,
+      "finite_depth_m": 21.950730907949673,
+      "semi_infinite_Y_W_m2K": {
+        "real": 0.5412538522369545,
+        "imag": 0.46449856771373893,
+        "magnitude": 0.713242351497342
+      },
+      "finite_depth_Y_W_m2K": {
+        "real": 0.5412537274291204,
+        "imag": 0.4644985437457287,
+        "magnitude": 0.7132422411760391
+      },
+      "depth_4delta_error_W_m2K": 0.0003788039223822733,
+      "depth_8delta_error_W_m2K": 1.2708839831939373e-07,
+      "finest_mesh": {
+        "Y": {
+          "real": 0.5412697298525653,
+          "imag": 0.4644679926092203,
+          "magnitude": 0.7132344892201355
+        },
+        "soil_flux": {
+          "real": 0.5324985582754546,
+          "imag": 0.3911393980901707,
+          "magnitude": 0.6607153269781009
+        },
+        "deep_flux": {
+          "real": 0.0002076802660670137,
+          "imag": -0.00039155019116996793,
+          "magnitude": 0.0004432185071935783
+        },
+        "slab_storage_rate": {
+          "real": 0.008771171577558348,
+          "imag": 0.07332859451900292,
+          "magnitude": 0.07385131159956004
+        },
+        "soil_storage_rate": {
+          "real": 0.5322908780093863,
+          "imag": 0.39153094828133533,
+          "magnitude": 0.6607798894292146
+        }
+      },
+      "mesh": [
+        {
+          "cells_per_slab_layer_and_soil_skin_depth": 8,
+          "cells": 72,
+          "complex_error_W_m2K": 0.0022062515928011053,
+          "harmonic_balance_residual_W_m2": 1.1926115776267252e-14,
+          "steady_error_W_m2K": 1.0755285551056204e-14
+        },
+        {
+          "cells_per_slab_layer_and_soil_skin_depth": 16,
+          "cells": 144,
+          "complex_error_W_m2K": 0.0005517561713636144,
+          "harmonic_balance_residual_W_m2": 1.1091817021906583e-14,
+          "steady_error_W_m2K": 1.9262369477246466e-14,
+          "observed_order": 1.999494553760868
+        },
+        {
+          "cells_per_slab_layer_and_soil_skin_depth": 32,
+          "cells": 288,
+          "complex_error_W_m2K": 0.00013795069955388695,
+          "harmonic_balance_residual_W_m2": 4.744823566573264e-14,
+          "steady_error_W_m2K": 6.766809335090329e-14,
+          "observed_order": 1.9998780883850324
+        },
+        {
+          "cells_per_slab_layer_and_soil_skin_depth": 64,
+          "cells": 576,
+          "complex_error_W_m2K": 3.448839657138727e-05,
+          "harmonic_balance_residual_W_m2": 4.5006111171429847e-13,
+          "steady_error_W_m2K": 6.358247262028272e-13,
+          "observed_order": 1.9999698107375112
+        }
+      ]
+    },
+    {
+      "construction": "bare_concrete",
+      "soil": "S3",
+      "period_h": 24,
+      "skin_depth_m": 0.16583719174624104,
+      "finite_depth_m": 1.3266975339699283,
+      "semi_infinite_Y_W_m2K": {
+        "real": 4.461726576356667,
+        "imag": 0.9184354313198779,
+        "magnitude": 4.555274710011583
+      },
+      "finite_depth_Y_W_m2K": {
+        "real": 4.461726595763396,
+        "imag": 0.9184354273442249,
+        "magnitude": 4.555274728218199
+      },
+      "depth_4delta_error_W_m2K": 5.9053105352886265e-05,
+      "depth_8delta_error_W_m2K": 1.9809768666503732e-08,
+      "finest_mesh": {
+        "Y": {
+          "real": 4.46167755812877,
+          "imag": 0.9182950680787921,
+          "magnitude": 4.5551984001542385
+        },
+        "soil_flux": {
+          "real": 0.5806102514096081,
+          "imag": -1.240594614950039,
+          "magnitude": 1.3697383920606752
+        },
+        "deep_flux": {
+          "real": -0.0008799814465824432,
+          "imag": -0.0002643944459830673,
+          "magnitude": 0.000918842624934228
+        },
+        "slab_storage_rate": {
+          "real": 3.881067306719171,
+          "imag": 2.1588896830288102,
+          "magnitude": 4.441113385489346
+        },
+        "soil_storage_rate": {
+          "real": 0.5814902328561763,
+          "imag": -1.2403302205040656,
+          "magnitude": 1.369872237401282
+        }
+      },
+      "mesh": [
+        {
+          "cells_per_slab_layer_and_soil_skin_depth": 8,
+          "cells": 72,
+          "complex_error_W_m2K": 0.009501202389044394,
+          "harmonic_balance_residual_W_m2": 4.551914400963142e-15,
+          "steady_error_W_m2K": 3.1530333899354446e-14
+        },
+        {
+          "cells_per_slab_layer_and_soil_skin_depth": 16,
+          "cells": 144,
+          "complex_error_W_m2K": 0.002378023626339393,
+          "harmonic_balance_residual_W_m2": 9.41008164741723e-15,
+          "steady_error_W_m2K": 9.547918011776346e-15,
+          "observed_order": 1.9983470511194266
+        },
+        {
+          "cells_per_slab_layer_and_soil_skin_depth": 32,
+          "cells": 288,
+          "complex_error_W_m2K": 0.0005946737540962675,
+          "harmonic_balance_residual_W_m2": 2.3313626137889344e-14,
+          "steady_error_W_m2K": 1.2856382625159313e-13,
+          "observed_order": 1.9995927397987627
+        },
+        {
+          "cells_per_slab_layer_and_soil_skin_depth": 64,
+          "cells": 576,
+          "complex_error_W_m2K": 0.0001486788922561692,
+          "harmonic_balance_residual_W_m2": 3.073714149960855e-14,
+          "steady_error_W_m2K": 1.1590728377086634e-13,
+          "observed_order": 1.9998985593889178
+        }
+      ]
+    },
+    {
+      "construction": "bare_concrete",
+      "soil": "S3",
+      "period_h": 8760,
+      "skin_depth_m": 3.1683150996534457,
+      "finite_depth_m": 25.346520797227566,
+      "semi_infinite_Y_W_m2K": {
+        "real": 0.7536734747892143,
+        "imag": 0.5631682805266538,
+        "magnitude": 0.9408412293220341
+      },
+      "finite_depth_Y_W_m2K": {
+        "real": 0.7536733149789216,
+        "imag": 0.5631682651542838,
+        "magnitude": 0.9408410921022755
+      },
+      "depth_4delta_error_W_m2K": 0.0004785278998617233,
+      "depth_8delta_error_W_m2K": 1.6054793490639668e-07,
+      "finest_mesh": {
+        "Y": {
+          "real": 0.753689822090792,
+          "imag": 0.5631279478548175,
+          "magnitude": 0.9408301831778292
+        },
+        "soil_flux": {
+          "real": 0.7430236972290408,
+          "imag": 0.49386406818976214,
+          "magnitude": 0.8921804371834519
+        },
+        "deep_flux": {
+          "real": 0.00025533263776832653,
+          "imag": -0.0005412895478894627,
+          "magnitude": 0.00059848903963574
+        },
+        "slab_storage_rate": {
+          "real": 0.01066612486219126,
+          "imag": 0.06926387966499575,
+          "magnitude": 0.07008031996090533
+        },
+        "soil_storage_rate": {
+          "real": 0.7427683645912732,
+          "imag": 0.4944053577376453,
+          "magnitude": 0.8922676174765526
+        }
+      },
+      "mesh": [
+        {
+          "cells_per_slab_layer_and_soil_skin_depth": 8,
+          "cells": 72,
+          "complex_error_W_m2K": 0.002786620694301898,
+          "harmonic_balance_residual_W_m2": 9.247564679774633e-15,
+          "steady_error_W_m2K": 8.909539772616881e-15
+        },
+        {
+          "cells_per_slab_layer_and_soil_skin_depth": 16,
+          "cells": 144,
+          "complex_error_W_m2K": 0.0006969587666902451,
+          "harmonic_balance_residual_W_m2": 5.34062281989631e-15,
+          "steady_error_W_m2K": 1.2670420268534599e-14,
+          "observed_order": 1.9993714295252063
+        },
+        {
+          "cells_per_slab_layer_and_soil_skin_depth": 32,
+          "cells": 288,
+          "complex_error_W_m2K": 0.00017425817296627422,
+          "harmonic_balance_residual_W_m2": 5.792194294216225e-14,
+          "steady_error_W_m2K": 8.282263763703668e-14,
+          "observed_order": 1.9998469840218875
+        },
+        {
+          "cells_per_slab_layer_and_soil_skin_depth": 64,
+          "cells": 576,
+          "complex_error_W_m2K": 4.3565690383109974e-05,
+          "harmonic_balance_residual_W_m2": 4.455222080368629e-13,
+          "steady_error_W_m2K": 5.526551438705951e-13,
+          "observed_order": 1.9999620114547099
+        }
+      ]
+    },
+    {
+      "construction": "insulation_below",
+      "soil": "S1",
+      "period_h": 24,
+      "skin_depth_m": 0.12111036105696768,
+      "finite_depth_m": 0.9688828884557414,
+      "semi_infinite_Y_W_m2K": {
+        "real": 4.653189065554072,
+        "imag": 0.9334942191595311,
+        "magnitude": 4.745901382982609
+      },
+      "finite_depth_Y_W_m2K": {
+        "real": 4.653189065526248,
+        "imag": 0.9334942190772862,
+        "magnitude": 4.745901382939151
+      },
+      "depth_4delta_error_W_m2K": 2.588253910750617e-07,
+      "depth_8delta_error_W_m2K": 8.68239191429867e-11,
+      "finest_mesh": {
+        "Y": {
+          "real": 4.653112274878821,
+          "imag": 0.9333859315619076,
+          "magnitude": 4.7458047936957595
+        },
+        "soil_flux": {
+          "real": -0.02390893322834499,
+          "imag": -0.05505961086961498,
+          "magnitude": 0.060026642728299266
+        },
+        "deep_flux": {
+          "real": -3.42116782800486e-05,
+          "imag": 2.123627907653952e-05,
+          "magnitude": 4.026684094579831e-05
+        },
+        "slab_storage_rate": {
+          "real": 4.677021208107171,
+          "imag": 0.9884455424315068,
+          "magnitude": 4.7803296927551955
+        },
+        "soil_storage_rate": {
+          "real": -0.02387472155006437,
+          "imag": -0.055080847148691506,
+          "magnitude": 0.06003250829101367
+        }
+      },
+      "mesh": [
+        {
+          "cells_per_slab_layer_and_soil_skin_depth": 8,
+          "cells": 80,
+          "complex_error_W_m2K": 0.008495294513794431,
+          "harmonic_balance_residual_W_m2": 3.9283700765566935e-15,
+          "steady_error_W_m2K": 1.1879386363489175e-14
+        },
+        {
+          "cells_per_slab_layer_and_soil_skin_depth": 16,
+          "cells": 160,
+          "complex_error_W_m2K": 0.0021239871620502373,
+          "harmonic_balance_residual_W_m2": 1.3655743202889425e-14,
+          "steady_error_W_m2K": 4.052314039881821e-15,
+          "observed_order": 1.9998889173139567
+        },
+        {
+          "cells_per_slab_layer_and_soil_skin_depth": 32,
+          "cells": 320,
+          "complex_error_W_m2K": 0.0005310046241992013,
+          "harmonic_balance_residual_W_m2": 7.478157701545434e-15,
+          "steady_error_W_m2K": 7.399636459126668e-14,
+          "observed_order": 1.9999787163732292
+        },
+        {
+          "cells_per_slab_layer_and_soil_skin_depth": 64,
+          "cells": 640,
+          "complex_error_W_m2K": 0.00013275160834833857,
+          "harmonic_balance_residual_W_m2": 1.6641498776827508e-14,
+          "steady_error_W_m2K": 5.378475442796571e-13,
+          "observed_order": 1.9999950845795553
+        }
+      ]
+    },
+    {
+      "construction": "insulation_below",
+      "soil": "S1",
+      "period_h": 8760,
+      "skin_depth_m": 2.313810199152561,
+      "finite_depth_m": 18.510481593220486,
+      "semi_infinite_Y_W_m2K": {
+        "real": 0.22447190897463776,
+        "imag": 0.15481322752978166,
+        "magnitude": 0.27268071684097134
+      },
+      "finite_depth_Y_W_m2K": {
+        "real": 0.2244718860087855,
+        "imag": 0.15481323789240323,
+        "magnitude": 0.27268070381871734
+      },
+      "depth_4delta_error_W_m2K": 7.509714326861698e-05,
+      "depth_8delta_error_W_m2K": 2.5195521332007357e-08,
+      "finest_mesh": {
+        "Y": {
+          "real": 0.224471020549947,
+          "imag": 0.15480645950388014,
+          "magnitude": 0.27267614301742865
+        },
+        "soil_flux": {
+          "real": 0.22157771814565616,
+          "imag": 0.07509402840796958,
+          "magnitude": 0.23395682995196526
+        },
+        "deep_flux": {
+          "real": 2.8236518669380325e-05,
+          "imag": -0.0001543810095596464,
+          "magnitude": 0.00015694201827178692
+        },
+        "slab_storage_rate": {
+          "real": 0.002893302404810983,
+          "imag": 0.07971243109589093,
+          "magnitude": 0.07976492255385725
+        },
+        "soil_storage_rate": {
+          "real": 0.22154948162699167,
+          "imag": 0.07524840941752874,
+          "magnitude": 0.23397969127481288
+        }
+      },
+      "mesh": [
+        {
+          "cells_per_slab_layer_and_soil_skin_depth": 8,
+          "cells": 80,
+          "complex_error_W_m2K": 0.00043698480639498173,
+          "harmonic_balance_residual_W_m2": 9.730661980249667e-15,
+          "steady_error_W_m2K": 1.2038980923279041e-14
+        },
+        {
+          "cells_per_slab_layer_and_soil_skin_depth": 16,
+          "cells": 160,
+          "complex_error_W_m2K": 0.00010931377941987757,
+          "harmonic_balance_residual_W_m2": 1.280672456422863e-15,
+          "steady_error_W_m2K": 7.126244039312724e-15,
+          "observed_order": 1.9991078495699541
+        },
+        {
+          "cells_per_slab_layer_and_soil_skin_depth": 32,
+          "cells": 320,
+          "complex_error_W_m2K": 2.7332621444973005e-05,
+          "harmonic_balance_residual_W_m2": 7.02850315177419e-14,
+          "steady_error_W_m2K": 9.606204720569167e-14,
+          "observed_order": 1.999779530620032
+        },
+        {
+          "cells_per_slab_layer_and_soil_skin_depth": 64,
+          "cells": 640,
+          "complex_error_W_m2K": 6.833415688444845e-06,
+          "harmonic_balance_residual_W_m2": 5.254099534002051e-13,
+          "steady_error_W_m2K": 5.832487270929221e-13,
+          "observed_order": 1.9999450377477384
+        }
+      ]
+    },
+    {
+      "construction": "insulation_below",
+      "soil": "S2",
+      "period_h": 24,
+      "skin_depth_m": 0.14361922094451576,
+      "finite_depth_m": 1.148953767556126,
+      "semi_infinite_Y_W_m2K": {
+        "real": 4.653195352565767,
+        "imag": 0.9336378231783635,
+        "magnitude": 4.745935795394717
+      },
+      "finite_depth_Y_W_m2K": {
+        "real": 4.6531953525466605,
+        "imag": 0.9336378231252576,
+        "magnitude": 4.745935795365536
+      },
+      "depth_4delta_error_W_m2K": 1.682457060200778e-07,
+      "depth_8delta_error_W_m2K": 5.643847569824159e-11,
+      "finest_mesh": {
+        "Y": {
+          "real": 4.653118516365718,
+          "imag": 0.9335295190740213,
+          "magnitude": 4.745839155547529
+        },
+        "soil_flux": {
+          "real": -0.024771543541317515,
+          "imag": -0.05558507852530573,
+          "magnitude": 0.06085499424109573
+        },
+        "deep_flux": {
+          "real": -3.4476326820305e-05,
+          "imag": 2.1860018682940205e-05,
+          "magnitude": 4.082251251257052e-05
+        },
+        "slab_storage_rate": {
+          "real": 4.6778900599070425,
+          "imag": 0.9891145975993105,
+          "magnitude": 4.781318134130081
+        },
+        "soil_storage_rate": {
+          "real": -0.02473706721449802,
+          "imag": -0.055606938543988585,
+          "magnitude": 0.0608609407469973
+        }
+      },
+      "mesh": [
+        {
+          "cells_per_slab_layer_and_soil_skin_depth": 8,
+          "cells": 80,
+          "complex_error_W_m2K": 0.008497845631821415,
+          "harmonic_balance_residual_W_m2": 3.2953244754398602e-15,
+          "steady_error_W_m2K": 1.0158540675320182e-14
+        },
+        {
+          "cells_per_slab_layer_and_soil_skin_depth": 16,
+          "cells": 160,
+          "complex_error_W_m2K": 0.0021246245682824657,
+          "harmonic_balance_residual_W_m2": 1.3260079192930074e-14,
+          "steady_error_W_m2K": 5.2735593669694936e-15,
+          "observed_order": 1.999889204127087
+        },
+        {
+          "cells_per_slab_layer_and_soil_skin_depth": 32,
+          "cells": 320,
+          "complex_error_W_m2K": 0.0005311639519505982,
+          "harmonic_balance_residual_W_m2": 7.160723346098895e-15,
+          "steady_error_W_m2K": 7.444045380111675e-14,
+          "observed_order": 1.9999787874197557
+        },
+        {
+          "cells_per_slab_layer_and_soil_skin_depth": 64,
+          "cells": 640,
+          "complex_error_W_m2K": 0.0001327914387902378,
+          "harmonic_balance_residual_W_m2": 1.790180836524724e-14,
+          "steady_error_W_m2K": 4.862776847858186e-13,
+          "observed_order": 1.9999951023065312
+        }
+      ]
+    },
+    {
+      "construction": "insulation_below",
+      "soil": "S2",
+      "period_h": 8760,
+      "skin_depth_m": 2.743841363493709,
+      "finite_depth_m": 21.950730907949673,
+      "semi_infinite_Y_W_m2K": {
+        "real": 0.2720367863189705,
+        "imag": 0.14415311206498857,
+        "magnitude": 0.3078703182003331
+      },
+      "finite_depth_Y_W_m2K": {
+        "real": 0.27203676787446096,
+        "imag": 0.14415312471485148,
+        "magnitude": 0.3078703078256149
+      },
+      "depth_4delta_error_W_m2K": 6.666408745776003e-05,
+      "depth_8delta_error_W_m2K": 2.2365575409596195e-08,
+      "finest_mesh": {
+        "Y": {
+          "real": 0.2720349550660978,
+          "imag": 0.1441473402752403,
+          "magnitude": 0.3078659976129871
+        },
+        "soil_flux": {
+          "real": 0.2693512175586416,
+          "imag": 0.06537860601669106,
+          "magnitude": 0.27717222177737866
+        },
+        "deep_flux": {
+          "real": 1.713074347309563e-05,
+          "imag": -0.0001851407512623132,
+          "magnitude": 0.00018593160072971656
+        },
+        "slab_storage_rate": {
+          "real": 0.002683737507974031,
+          "imag": 0.07876873425853087,
+          "magnitude": 0.0788144399441039
+        },
+        "soil_storage_rate": {
+          "real": 0.2693340868151738,
+          "imag": 0.06556374676794674,
+          "magnitude": 0.2771993059349446
+        }
+      },
+      "mesh": [
+        {
+          "cells_per_slab_layer_and_soil_skin_depth": 8,
+          "cells": 80,
+          "complex_error_W_m2K": 0.000387679134567245,
+          "harmonic_balance_residual_W_m2": 1.010684138405209e-14,
+          "steady_error_W_m2K": 1.3808398868775384e-14
+        },
+        {
+          "cells_per_slab_layer_and_soil_skin_depth": 16,
+          "cells": 160,
+          "complex_error_W_m2K": 9.697310736629245e-05,
+          "harmonic_balance_residual_W_m2": 2.6368818604268826e-15,
+          "steady_error_W_m2K": 6.418476861114186e-15,
+          "observed_order": 1.9992064703929031
+        },
+        {
+          "cells_per_slab_layer_and_soil_skin_depth": 32,
+          "cells": 320,
+          "complex_error_W_m2K": 2.4246574244842837e-05,
+          "harmonic_balance_residual_W_m2": 6.501489208558767e-14,
+          "steady_error_W_m2K": 9.84906600720592e-14,
+          "observed_order": 1.9998037879166137
+        },
+        {
+          "cells_per_slab_layer_and_soil_skin_depth": 64,
+          "cells": 640,
+          "complex_error_W_m2K": 6.061849204408089e-06,
+          "harmonic_balance_residual_W_m2": 5.235668089968181e-13,
+          "steady_error_W_m2K": 5.85795301155656e-13,
+          "observed_order": 1.9999510569393135
+        }
+      ]
+    },
+    {
+      "construction": "insulation_below",
+      "soil": "S3",
+      "period_h": 24,
+      "skin_depth_m": 0.16583719174624104,
+      "finite_depth_m": 1.3266975339699283,
+      "semi_infinite_Y_W_m2K": {
+        "real": 4.653199887332535,
+        "imag": 0.9337152812778958,
+        "magnitude": 4.745955479981179
+      },
+      "finite_depth_Y_W_m2K": {
+        "real": 4.653199887318721,
+        "imag": 0.9337152812407039,
+        "magnitude": 4.745955479960317
+      },
+      "depth_4delta_error_W_m2K": 1.1827476227573431e-07,
+      "depth_8delta_error_W_m2K": 3.967474407705634e-11,
+      "finest_mesh": {
+        "Y": {
+          "real": 4.653123026348926,
+          "imag": 0.9336069686846975,
+          "magnitude": 4.745858812724544
+        },
+        "soil_flux": {
+          "real": -0.02524130100938063,
+          "imag": -0.05586183582701681,
+          "magnitude": 0.06129982037992231
+        },
+        "deep_flux": {
+          "real": -3.461420943934894e-05,
+          "imag": 2.2198776259244482e-05,
+          "magnitude": 4.1120909067275123e-05
+        },
+        "slab_storage_rate": {
+          "real": 4.678364327358314,
+          "imag": 0.9894688045116973,
+          "magnitude": 4.781855423849682
+        },
+        "soil_storage_rate": {
+          "real": -0.025206686799941824,
+          "imag": -0.055884034603275956,
+          "magnitude": 0.061305810352449516
+        }
+      },
+      "mesh": [
+        {
+          "cells_per_slab_layer_and_soil_skin_depth": 8,
+          "cells": 80,
+          "complex_error_W_m2K": 0.0084992090074205,
+          "harmonic_balance_residual_W_m2": 3.3984432745746066e-15,
+          "steady_error_W_m2K": 9.880984919163893e-15
+        },
+        {
+          "cells_per_slab_layer_and_soil_skin_depth": 16,
+          "cells": 160,
+          "complex_error_W_m2K": 0.0021249651449044,
+          "harmonic_balance_residual_W_m2": 1.3586517280808823e-14,
+          "steady_error_W_m2K": 5.662137425588298e-15,
+          "observed_order": 1.9998894033613799
+        },
+        {
+          "cells_per_slab_layer_and_soil_skin_depth": 32,
+          "cells": 320,
+          "complex_error_W_m2K": 0.0005312490791303628,
+          "harmonic_balance_residual_W_m2": 7.351822764409068e-15,
+          "steady_error_W_m2K": 8.909539772616881e-14,
+          "observed_order": 1.999978836919937
+        },
+        {
+          "cells_per_slab_layer_and_soil_skin_depth": 64,
+          "cells": 640,
+          "complex_error_W_m2K": 0.00013281271952063033,
+          "harmonic_balance_residual_W_m2": 1.877327716087767e-14,
+          "steady_error_W_m2K": 4.980460488468452e-13,
+          "observed_order": 1.9999951146551296
+        }
+      ]
+    },
+    {
+      "construction": "insulation_below",
+      "soil": "S3",
+      "period_h": 8760,
+      "skin_depth_m": 3.1683150996534457,
+      "finite_depth_m": 25.346520797227566,
+      "semi_infinite_Y_W_m2K": {
+        "real": 0.30342692874427474,
+        "imag": 0.131966801797007,
+        "magnitude": 0.3308823625757555
+      },
+      "finite_depth_Y_W_m2K": {
+        "real": 0.30342691461242655,
+        "imag": 0.1319668142803948,
+        "magnitude": 0.3308823545953048
+      },
+      "depth_4delta_error_W_m2K": 5.6204389167898366e-05,
+      "depth_8delta_error_W_m2K": 1.885587717847286e-08,
+      "finest_mesh": {
+        "Y": {
+          "real": 0.3034248078041789,
+          "imag": 0.13196216154446136,
+          "magnitude": 0.3308785669554458
+        },
+        "soil_flux": {
+          "real": 0.30098152114208976,
+          "imag": 0.05381641849892908,
+          "magnitude": 0.3057549394025518
+        },
+        "deep_flux": {
+          "real": 6.373175760464419e-06,
+          "imag": -0.00020500630933837055,
+          "magnitude": 0.0002051053491204299
+        },
+        "slab_storage_rate": {
+          "real": 0.0024432866625989885,
+          "imag": 0.07814574304551661,
+          "magnitude": 0.07818392933238609
+        },
+        "soil_storage_rate": {
+          "real": 0.30097514796633507,
+          "imag": 0.05402142480826177,
+          "magnitude": 0.305784816548618
+        }
+      },
+      "mesh": [
+        {
+          "cells_per_slab_layer_and_soil_skin_depth": 8,
+          "cells": 80,
+          "complex_error_W_m2K": 0.0003266804501856718,
+          "harmonic_balance_residual_W_m2": 1.0204690547868852e-14,
+          "steady_error_W_m2K": 1.2184697695261093e-14
+        },
+        {
+          "cells_per_slab_layer_and_soil_skin_depth": 16,
+          "cells": 160,
+          "complex_error_W_m2K": 8.170827092263922e-05,
+          "harmonic_balance_residual_W_m2": 1.7592465306975942e-15,
+          "steady_error_W_m2K": 1.0241807402167069e-14,
+          "observed_order": 1.9993260932079888
+        },
+        {
+          "cells_per_slab_layer_and_soil_skin_depth": 32,
+          "cells": 320,
+          "complex_error_W_m2K": 2.042942577557224e-05,
+          "harmonic_balance_residual_W_m2": 6.685589959949323e-14,
+          "steady_error_W_m2K": 9.288403379770216e-14,
+          "observed_order": 1.9998334688362513
+        },
+        {
+          "cells_per_slab_layer_and_soil_skin_depth": 64,
+          "cells": 640,
+          "complex_error_W_m2K": 5.1075035642376804e-06,
+          "harmonic_balance_residual_W_m2": 5.159748636942177e-13,
+          "steady_error_W_m2K": 6.001033003855127e-13,
+          "observed_order": 1.9999584429367718
+        }
+      ]
+    },
+    {
+      "construction": "insulation_above",
+      "soil": "S1",
+      "period_h": 24,
+      "skin_depth_m": 0.12111036105696768,
+      "finite_depth_m": 0.9688828884557414,
+      "semi_infinite_Y_W_m2K": {
+        "real": 0.4032531419994651,
+        "imag": 0.05818001178328958,
+        "magnitude": 0.4074285339830097
+      },
+      "finite_depth_Y_W_m2K": {
+        "real": 0.40325314209923335,
+        "imag": 0.05818001168952483,
+        "magnitude": 0.4074285340683661
+      },
+      "depth_4delta_error_W_m2K": 4.0813352532650374e-07,
+      "depth_8delta_error_W_m2K": 1.3691432518024954e-10,
+      "finest_mesh": {
+        "Y": {
+          "real": 0.40325316097572755,
+          "imag": 0.058176353415299246,
+          "magnitude": 0.40742803037299463
+        },
+        "soil_flux": {
+          "real": 0.012128042743781625,
+          "imag": -0.07439787207142623,
+          "magnitude": 0.07537992298716746
+        },
+        "deep_flux": {
+          "real": -5.055980634422161e-05,
+          "imag": -7.958239395003488e-07,
+          "magnitude": 5.056606918980231e-05
+        },
+        "slab_storage_rate": {
+          "real": 0.39112511823193824,
+          "imag": 0.13257422548672645,
+          "magnitude": 0.41298278823136575
+        },
+        "soil_storage_rate": {
+          "real": 0.012178602550127534,
+          "imag": -0.07439707624748601,
+          "magnitude": 0.07538728881083481
+        }
+      },
+      "mesh": [
+        {
+          "cells_per_slab_layer_and_soil_skin_depth": 8,
+          "cells": 80,
+          "complex_error_W_m2K": 0.00023395068442546164,
+          "harmonic_balance_residual_W_m2": 1.247457973265988e-15,
+          "steady_error_W_m2K": 1.2212453270876722e-15
+        },
+        {
+          "cells_per_slab_layer_and_soil_skin_depth": 16,
+          "cells": 160,
+          "complex_error_W_m2K": 5.852238188683935e-05,
+          "harmonic_balance_residual_W_m2": 1.8452761694870047e-15,
+          "steady_error_W_m2K": 4.385380947269368e-15,
+          "observed_order": 1.999144055215034
+        },
+        {
+          "cells_per_slab_layer_and_soil_skin_depth": 32,
+          "cells": 320,
+          "complex_error_W_m2K": 1.4632753054838163e-05,
+          "harmonic_balance_residual_W_m2": 3.3472809927562375e-15,
+          "steady_error_W_m2K": 2.7755575615628914e-16,
+          "observed_order": 1.9997872605397597
+        },
+        {
+          "cells_per_slab_layer_and_soil_skin_depth": 64,
+          "cells": 640,
+          "complex_error_W_m2K": 3.6583229260961583e-06,
+          "harmonic_balance_residual_W_m2": 7.776961720463783e-15,
+          "steady_error_W_m2K": 4.3798298321462426e-14,
+          "observed_order": 1.999946893607527
+        }
+      ]
+    },
+    {
+      "construction": "insulation_above",
+      "soil": "S1",
+      "period_h": 8760,
+      "skin_depth_m": 2.313810199152561,
+      "finite_depth_m": 18.510481593220486,
+      "semi_infinite_Y_W_m2K": {
+        "real": 0.23563376906179317,
+        "imag": 0.0909263854889808,
+        "magnitude": 0.2525685663346831
+      },
+      "finite_depth_Y_W_m2K": {
+        "real": 0.23563374962206443,
+        "imag": 0.09092639787519813,
+        "magnitude": 0.2525685526575163
+      },
+      "depth_4delta_error_W_m2K": 6.870592998159747e-05,
+      "depth_8delta_error_W_m2K": 2.305041069813642e-08,
+      "finest_mesh": {
+        "Y": {
+          "real": 0.23563205714220384,
+          "imag": 0.09092037275971504,
+          "magnitude": 0.2525648046261243
+        },
+        "soil_flux": {
+          "real": 0.21653808605029692,
+          "imag": 0.056455847539344774,
+          "magnitude": 0.2237766865241139
+        },
+        "deep_flux": {
+          "real": 1.6357824611545533e-05,
+          "imag": -0.00014921909550424936,
+          "magnitude": 0.0001501130137234223
+        },
+        "slab_storage_rate": {
+          "real": 0.019093971092113093,
+          "imag": 0.03446452522026883,
+          "magnitude": 0.03940029480505186
+        },
+        "soil_storage_rate": {
+          "real": 0.21652172822568383,
+          "imag": 0.056605066634852354,
+          "magnitude": 0.22379855308418098
+        }
+      },
+      "mesh": [
+        {
+          "cells_per_slab_layer_and_soil_skin_depth": 8,
+          "cells": 80,
+          "complex_error_W_m2K": 0.00040029673643175907,
+          "harmonic_balance_residual_W_m2": 1.1048427534775991e-14,
+          "steady_error_W_m2K": 1.3981871216373065e-14
+        },
+        {
+          "cells_per_slab_layer_and_soil_skin_depth": 16,
+          "cells": 160,
+          "complex_error_W_m2K": 0.00010011920584488939,
+          "harmonic_balance_residual_W_m2": 2.2503376395609828e-14,
+          "steady_error_W_m2K": 3.1981362003108416e-14,
+          "observed_order": 1.9993511010754177
+        },
+        {
+          "cells_per_slab_layer_and_soil_skin_depth": 32,
+          "cells": 320,
+          "complex_error_W_m2K": 2.50325702310175e-05,
+          "harmonic_balance_residual_W_m2": 3.014747455903474e-14,
+          "steady_error_W_m2K": 6.178391132038996e-14,
+          "observed_order": 1.9998404194479056
+        },
+        {
+          "cells_per_slab_layer_and_soil_skin_depth": 64,
+          "cells": 640,
+          "complex_error_W_m2K": 6.25831484211704e-06,
+          "harmonic_balance_residual_W_m2": 2.2978189261814736e-13,
+          "steady_error_W_m2K": 2.8073376956427865e-13,
+          "observed_order": 1.99996028368288
+        }
+      ]
+    },
+    {
+      "construction": "insulation_above",
+      "soil": "S2",
+      "period_h": 24,
+      "skin_depth_m": 0.14361922094451576,
+      "finite_depth_m": 1.148953767556126,
+      "semi_infinite_Y_W_m2K": {
+        "real": 0.40298811024409675,
+        "imag": 0.05830986310927504,
+        "magnitude": 0.4071847948216272
+      },
+      "finite_depth_Y_W_m2K": {
+        "real": 0.40298811035543247,
+        "imag": 0.05830986300744598,
+        "magnitude": 0.4071847949172333
+      },
+      "depth_4delta_error_W_m2K": 4.4976937090926925e-07,
+      "depth_8delta_error_W_m2K": 1.5088008307417065e-10,
+      "finest_mesh": {
+        "Y": {
+          "real": 0.402988130332173,
+          "imag": 0.05830613913982775,
+          "magnitude": 0.40718428143779495
+        },
+        "soil_flux": {
+          "real": 0.016673910760951056,
+          "imag": -0.09809483936978587,
+          "magnitude": 0.09950184325452595
+        },
+        "deep_flux": {
+          "real": -6.67305290236817e-05,
+          "imag": -1.5025323864701789e-06,
+          "magnitude": 6.674744270271947e-05
+        },
+        "slab_storage_rate": {
+          "real": 0.3863142195712146,
+          "imag": 0.1564009785096149,
+          "magnitude": 0.4167732504872183
+        },
+        "soil_storage_rate": {
+          "real": 0.016740641289975332,
+          "imag": -0.09809333683739976,
+          "magnitude": 0.09951156617547126
+        }
+      },
+      "mesh": [
+        {
+          "cells_per_slab_layer_and_soil_skin_depth": 8,
+          "cells": 80,
+          "complex_error_W_m2K": 0.00023813321473609646,
+          "harmonic_balance_residual_W_m2": 1.6413381145299909e-15,
+          "steady_error_W_m2K": 3.885780586188048e-16
+        },
+        {
+          "cells_per_slab_layer_and_soil_skin_depth": 16,
+          "cells": 160,
+          "complex_error_W_m2K": 5.9571014557612625e-05,
+          "harmonic_balance_residual_W_m2": 1.9991722838696e-15,
+          "steady_error_W_m2K": 1.2212453270876722e-15,
+          "observed_order": 1.9990864262029295
+        },
+        {
+          "cells_per_slab_layer_and_soil_skin_depth": 32,
+          "cells": 320,
+          "complex_error_W_m2K": 1.489509914613407e-05,
+          "harmonic_balance_residual_W_m2": 3.2215603803613454e-15,
+          "steady_error_W_m2K": 1.1102230246251565e-14,
+          "observed_order": 1.9997728032993574
+        },
+        {
+          "cells_per_slab_layer_and_soil_skin_depth": 64,
+          "cells": 640,
+          "complex_error_W_m2K": 3.7239212005925837e-06,
+          "harmonic_balance_residual_W_m2": 7.492566100005702e-15,
+          "steady_error_W_m2K": 7.049916206369744e-15,
+          "observed_order": 1.999943276192443
+        }
+      ]
+    },
+    {
+      "construction": "insulation_above",
+      "soil": "S2",
+      "period_h": 8760,
+      "skin_depth_m": 2.743841363493709,
+      "finite_depth_m": 21.950730907949673,
+      "semi_infinite_Y_W_m2K": {
+        "real": 0.2779395717433742,
+        "imag": 0.07595201530737473,
+        "magnitude": 0.2881303770346715
+      },
+      "finite_depth_Y_W_m2K": {
+        "real": 0.2779395558565955,
+        "imag": 0.0759520286118454,
+        "magnitude": 0.2881303652168861
+      },
+      "depth_4delta_error_W_m2K": 6.176680888398528e-05,
+      "depth_8delta_error_W_m2K": 2.0721937075767158e-08,
+      "finest_mesh": {
+        "Y": {
+          "real": 0.27793734557531985,
+          "imag": 0.07594685511260307,
+          "magnitude": 0.2881268693942818
+        },
+        "soil_flux": {
+          "real": 0.2619870847095503,
+          "imag": 0.050416420803023124,
+          "magnitude": 0.26679401800114744
+        },
+        "deep_flux": {
+          "real": 7.918412295039451e-06,
+          "imag": -0.00017879447550581075,
+          "magnitude": 0.0001789697341023677
+        },
+        "slab_storage_rate": {
+          "real": 0.01595026086594421,
+          "imag": 0.02553043430948604,
+          "magnitude": 0.030103386814819576
+        },
+        "soil_storage_rate": {
+          "real": 0.2619791662972502,
+          "imag": 0.05059521527853465,
+          "magnitude": 0.2668200880422678
+        }
+      },
+      "mesh": [
+        {
+          "cells_per_slab_layer_and_soil_skin_depth": 8,
+          "cells": 80,
+          "complex_error_W_m2K": 0.0003598660728544071,
+          "harmonic_balance_residual_W_m2": 6.373541193922853e-15,
+          "steady_error_W_m2K": 1.7888468484272835e-14
+        },
+        {
+          "cells_per_slab_layer_and_soil_skin_depth": 16,
+          "cells": 160,
+          "complex_error_W_m2K": 9.000279902358637e-05,
+          "harmonic_balance_residual_W_m2": 1.1956380682173814e-14,
+          "steady_error_W_m2K": 2.0622392682412283e-14,
+          "observed_order": 1.999418321454381
+        },
+        {
+          "cells_per_slab_layer_and_soil_skin_depth": 32,
+          "cells": 320,
+          "complex_error_W_m2K": 2.2502932745717133e-05,
+          "harmonic_balance_residual_W_m2": 3.210071214818713e-14,
+          "steady_error_W_m2K": 7.341349750333848e-14,
+          "observed_order": 1.999856832741536
+        },
+        {
+          "cells_per_slab_layer_and_soil_skin_depth": 64,
+          "cells": 640,
+          "complex_error_W_m2K": 5.6258721748654846e-06,
+          "harmonic_balance_residual_W_m2": 1.9829616526789075e-13,
+          "steady_error_W_m2K": 2.1691676233004387e-13,
+          "observed_order": 1.999964357454564
+        }
+      ]
+    },
+    {
+      "construction": "insulation_above",
+      "soil": "S3",
+      "period_h": 24,
+      "skin_depth_m": 0.16583719174624104,
+      "finite_depth_m": 1.3266975339699283,
+      "semi_infinite_Y_W_m2K": {
+        "real": 0.4027642068826894,
+        "imag": 0.05841612209422799,
+        "magnitude": 0.4069784388224634
+      },
+      "finite_depth_Y_W_m2K": {
+        "real": 0.40276420699557786,
+        "imag": 0.058416121993314654,
+        "magnitude": 0.4069784389196982
+      },
+      "depth_4delta_error_W_m2K": 4.51375965648328e-07,
+      "depth_8delta_error_W_m2K": 1.5141766382451224e-10,
+      "finest_mesh": {
+        "Y": {
+          "real": 0.40276423032478725,
+          "imag": 0.058412344650974515,
+          "magnitude": 0.4069779198393231
+        },
+        "soil_flux": {
+          "real": 0.02073897881564291,
+          "imag": -0.11794522163577256,
+          "magnitude": 0.11975466817217272
+        },
+        "deep_flux": {
+          "real": -8.03014228062757e-05,
+          "imag": -2.265162843371129e-06,
+          "magnitude": 8.033336459665588e-05
+        },
+        "slab_storage_rate": {
+          "real": 0.3820252515091365,
+          "imag": 0.17635756628674693,
+          "magnitude": 0.42076749396454494
+        },
+        "soil_storage_rate": {
+          "real": 0.02081928023844879,
+          "imag": -0.11794295647292845,
+          "magnitude": 0.11976637011791816
+        }
+      },
+      "mesh": [
+        {
+          "cells_per_slab_layer_and_soil_skin_depth": 8,
+          "cells": 80,
+          "complex_error_W_m2K": 0.00024154335225979925,
+          "harmonic_balance_residual_W_m2": 1.5432605475025485e-15,
+          "steady_error_W_m2K": 2.0539125955565396e-15
+        },
+        {
+          "cells_per_slab_layer_and_soil_skin_depth": 16,
+          "cells": 160,
+          "complex_error_W_m2K": 6.04261049898587e-05,
+          "harmonic_balance_residual_W_m2": 1.900395703982448e-15,
+          "steady_error_W_m2K": 1.27675647831893e-15,
+          "observed_order": 1.999038292182707
+        },
+        {
+          "cells_per_slab_layer_and_soil_skin_depth": 32,
+          "cells": 320,
+          "complex_error_W_m2K": 1.5109031829498336e-05,
+          "harmonic_balance_residual_W_m2": 3.0486391839429823e-15,
+          "steady_error_W_m2K": 1.609823385706477e-15,
+          "observed_order": 1.9997607331445886
+        },
+        {
+          "cells_per_slab_layer_and_soil_skin_depth": 64,
+          "cells": 640,
+          "complex_error_W_m2K": 3.7774143811099885e-06,
+          "harmonic_balance_residual_W_m2": 8.291673362761919e-15,
+          "steady_error_W_m2K": 1.3156142841808105e-14,
+          "observed_order": 1.9999402563771753
+        }
+      ]
+    },
+    {
+      "construction": "insulation_above",
+      "soil": "S3",
+      "period_h": 8760,
+      "skin_depth_m": 3.1683150996534457,
+      "finite_depth_m": 25.346520797227566,
+      "semi_infinite_Y_W_m2K": {
+        "real": 0.3062074446860515,
+        "imag": 0.06227793175891926,
+        "magnitude": 0.3124764630581476
+      },
+      "finite_depth_Y_W_m2K": {
+        "real": 0.30620743220382457,
+        "imag": 0.0622779443064011,
+        "magnitude": 0.3124764533271123
+      },
+      "depth_4delta_error_W_m2K": 5.2756512296385266e-05,
+      "depth_8delta_error_W_m2K": 1.7698736941730172e-08,
+      "finest_mesh": {
+        "Y": {
+          "real": 0.30620515162727985,
+          "imag": 0.062273714126202695,
+          "magnitude": 0.3124733754324638
+        },
+        "soil_flux": {
+          "real": 0.29312959480936995,
+          "imag": 0.0427143344322917,
+          "magnitude": 0.2962253765616631
+        },
+        "deep_flux": {
+          "real": -2.2967412651383428e-07,
+          "imag": -0.00019871263180220897,
+          "magnitude": 0.0001987127645320367
+        },
+        "slab_storage_rate": {
+          "real": 0.013075556818050572,
+          "imag": 0.019559379693831362,
+          "magnitude": 0.023527420600429862
+        },
+        "soil_storage_rate": {
+          "real": 0.2931298244834961,
+          "imag": 0.04291304706409083,
+          "magnitude": 0.29625432251707334
+        }
+      },
+      "mesh": [
+        {
+          "cells_per_slab_layer_and_soil_skin_depth": 8,
+          "cells": 80,
+          "complex_error_W_m2K": 0.0003074308261399438,
+          "harmonic_balance_residual_W_m2": 4.7046855217699526e-15,
+          "steady_error_W_m2K": 1.752764600126966e-14
+        },
+        {
+          "cells_per_slab_layer_and_soil_skin_depth": 16,
+          "cells": 160,
+          "complex_error_W_m2K": 7.688422129170811e-05,
+          "harmonic_balance_residual_W_m2": 9.745576597343419e-15,
+          "steady_error_W_m2K": 1.4960255256823984e-14,
+          "observed_order": 1.999502377666868
+        },
+        {
+          "cells_per_slab_layer_and_soil_skin_depth": 32,
+          "cells": 320,
+          "complex_error_W_m2K": 1.9222685967201346e-05,
+          "harmonic_balance_residual_W_m2": 2.8098349811796047e-14,
+          "steady_error_W_m2K": 6.98885394001536e-14,
+          "observed_order": 1.999877612202638
+        },
+        {
+          "cells_per_slab_layer_and_soil_skin_depth": 64,
+          "cells": 640,
+          "complex_error_W_m2K": 4.805772975008287e-06,
+          "harmonic_balance_residual_W_m2": 1.6294145584705547e-13,
+          "steady_error_W_m2K": 1.7641443861293737e-13,
+          "observed_order": 1.999969534377199
+        }
+      ]
+    }
+  ],
+  "finite_column_steady_sensitivity": [
+    {
+      "construction": "bare_concrete",
+      "soil": "S1",
+      "depth_m": 1.0,
+      "finite_column_U_W_m2K": 0.650344299923489
+    },
+    {
+      "construction": "bare_concrete",
+      "soil": "S1",
+      "depth_m": 3.0,
+      "finite_column_U_W_m2K": 0.24766899766899764
+    },
+    {
+      "construction": "bare_concrete",
+      "soil": "S1",
+      "depth_m": 10.0,
+      "finite_column_U_W_m2K": 0.07820046920281522
+    },
+    {
+      "construction": "bare_concrete",
+      "soil": "S2",
+      "depth_m": 1.0,
+      "finite_column_U_W_m2K": 1.0478734333264845
+    },
+    {
+      "construction": "bare_concrete",
+      "soil": "S2",
+      "depth_m": 3.0,
+      "finite_column_U_W_m2K": 0.4371303677037799
+    },
+    {
+      "construction": "bare_concrete",
+      "soil": "S2",
+      "depth_m": 10.0,
+      "finite_column_U_W_m2K": 0.14379564101841147
+    },
+    {
+      "construction": "bare_concrete",
+      "soil": "S3",
+      "depth_m": 1.0,
+      "finite_column_U_W_m2K": 1.4542343883661246
+    },
+    {
+      "construction": "bare_concrete",
+      "soil": "S3",
+      "depth_m": 3.0,
+      "finite_column_U_W_m2K": 0.6722024515618822
+    },
+    {
+      "construction": "bare_concrete",
+      "soil": "S3",
+      "depth_m": 10.0,
+      "finite_column_U_W_m2K": 0.23322815200987787
+    },
+    {
+      "construction": "insulation_below",
+      "soil": "S1",
+      "depth_m": 1.0,
+      "finite_column_U_W_m2K": 0.26154995823992266
+    },
+    {
+      "construction": "insulation_below",
+      "soil": "S1",
+      "depth_m": 3.0,
+      "finite_column_U_W_m2K": 0.15814373803954923
+    },
+    {
+      "construction": "insulation_below",
+      "soil": "S1",
+      "depth_m": 10.0,
+      "finite_column_U_W_m2K": 0.06634220311864104
+    },
+    {
+      "construction": "insulation_below",
+      "soil": "S2",
+      "depth_m": 1.0,
+      "finite_column_U_W_m2K": 0.3086393069880435
+    },
+    {
+      "construction": "insulation_below",
+      "soil": "S2",
+      "depth_m": 3.0,
+      "finite_column_U_W_m2K": 0.21865755287286623
+    },
+    {
+      "construction": "insulation_below",
+      "soil": "S2",
+      "depth_m": 10.0,
+      "finite_column_U_W_m2K": 0.10822478013999497
+    },
+    {
+      "construction": "insulation_below",
+      "soil": "S3",
+      "depth_m": 1.0,
+      "finite_column_U_W_m2K": 0.3363197015515926
+    },
+    {
+      "construction": "insulation_below",
+      "soil": "S3",
+      "depth_m": 3.0,
+      "finite_column_U_W_m2K": 0.26501570050998824
+    },
+    {
+      "construction": "insulation_below",
+      "soil": "S3",
+      "depth_m": 10.0,
+      "finite_column_U_W_m2K": 0.1521291691701929
+    },
+    {
+      "construction": "insulation_above",
+      "soil": "S1",
+      "depth_m": 1.0,
+      "finite_column_U_W_m2K": 0.26154995823992266
+    },
+    {
+      "construction": "insulation_above",
+      "soil": "S1",
+      "depth_m": 3.0,
+      "finite_column_U_W_m2K": 0.15814373803954923
+    },
+    {
+      "construction": "insulation_above",
+      "soil": "S1",
+      "depth_m": 10.0,
+      "finite_column_U_W_m2K": 0.06634220311864104
+    },
+    {
+      "construction": "insulation_above",
+      "soil": "S2",
+      "depth_m": 1.0,
+      "finite_column_U_W_m2K": 0.3086393069880435
+    },
+    {
+      "construction": "insulation_above",
+      "soil": "S2",
+      "depth_m": 3.0,
+      "finite_column_U_W_m2K": 0.21865755287286623
+    },
+    {
+      "construction": "insulation_above",
+      "soil": "S2",
+      "depth_m": 10.0,
+      "finite_column_U_W_m2K": 0.10822478013999497
+    },
+    {
+      "construction": "insulation_above",
+      "soil": "S3",
+      "depth_m": 1.0,
+      "finite_column_U_W_m2K": 0.3363197015515926
+    },
+    {
+      "construction": "insulation_above",
+      "soil": "S3",
+      "depth_m": 3.0,
+      "finite_column_U_W_m2K": 0.26501570050998824
+    },
+    {
+      "construction": "insulation_above",
+      "soil": "S3",
+      "depth_m": 10.0,
+      "finite_column_U_W_m2K": 0.1521291691701929
+    }
+  ],
+  "limitations": [
+    "Soil parameters are synthetic; no site identification or moisture-dependent properties.",
+    "Insulated cases add 80 mm to the IFC 200 mm slab; not actual constructions or structural designs.",
+    "Daily and annual perturbations are independent unit-amplitude signals around an unspecified equilibrium, not EPW-driven annual loads.",
+    "No perimeter heat flow, lateral ground spreading, groundwater, foundation geometry, or standardized ground-loss calculation. Finite-column steady U is depth dependent and not comparable as a physical identification of BIM U.",
+    "No modification of frozen building network."
+  ],
+  "input_sha256": {
+    "audit": "7ea1b3b6d69021a0ad4109697e2ebd5a882605c14ecdebf8dc58e83d39334d9a",
+    "materials": "bfb87d1189853fac5902fabe573ea7a4a002b4828b086c6633c0c072046077eb"
+  },
+  "numpy_version": "2.2.6"
+}

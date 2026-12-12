@@ -1,0 +1,244 @@
+{
+  "schema_version": 1,
+  "status": "PASS",
+  "mode": "karlsruhe",
+  "scope": "Software reproduction and archived report audit, not independent EnergyPlus rerun",
+  "python": "3.10.0",
+  "runner_sha256": "5fc8796186eb462ea51cc1514e5e22135f35edb686773c26b4bd4a0256ce5153",
+  "gates": {
+    "preflight": "PASS",
+    "archived_evidence": "PASS",
+    "constant_20_ventilation": {
+      "heating_kWh": {
+        "actual": 19622.721551166902,
+        "reference": 19622.721551,
+        "absolute_error": 1.669031917117536e-07,
+        "limit": 0.001
+      },
+      "peak_hourly_W": {
+        "actual": 5819.490675030718,
+        "reference": 5819.490675,
+        "absolute_error": 3.071818355238065e-08,
+        "limit": 0.001
+      },
+      "internal_gain_kWh": {
+        "actual": 0.0,
+        "reference": 0.0,
+        "absolute_error": 0.0,
+        "limit": 0.001
+      },
+      "envelope_loss_kWh": {
+        "actual": 9252.61242213537,
+        "reference": 9252.612422,
+        "absolute_error": 1.3536919141188264e-07,
+        "limit": 0.001
+      },
+      "ground_loss_kWh": {
+        "actual": 3579.0189688896257,
+        "reference": 3579.018969,
+        "absolute_error": 1.1037445801775903e-07,
+        "limit": 0.001
+      },
+      "ventilation_loss_kWh": {
+        "actual": 6791.090160141929,
+        "reference": 6791.09016,
+        "absolute_error": 1.4192937669577077e-07,
+        "limit": 0.001
+      },
+      "closure_K": {
+        "actual": 1.7763568394002505e-14,
+        "reference": 0.0,
+        "absolute_error": 1.7763568394002505e-14,
+        "limit": 1e-08
+      },
+      "max_step_residual_J": {
+        "actual": 1.2759119272232056e-07,
+        "reference": 0.0,
+        "absolute_error": 1.2759119272232056e-07,
+        "limit": 0.0001
+      },
+      "balance_residual_J": {
+        "actual": 7.62939453125e-05,
+        "reference": 0.0,
+        "absolute_error": 7.62939453125e-05,
+        "limit": 0.1
+      },
+      "storage_residual_J": {
+        "actual": 1.938351585145041e-08,
+        "reference": 0.0,
+        "absolute_error": 1.938351585145041e-08,
+        "limit": 0.1
+      },
+      "max_endpoint_deficit_K": {
+        "actual": 9.992007221626409e-11,
+        "reference": 0.0,
+        "absolute_error": 9.992007221626409e-11,
+        "limit": 1e-07
+      },
+      "storage_change_kWh": {
+        "actual": 6.285982105206737e-15,
+        "reference": 0.0,
+        "absolute_error": 6.285982105206737e-15,
+        "limit": 1e-06
+      }
+    },
+    "night_setback_gains": {
+      "heating_kWh": {
+        "actual": 15429.305316042624,
+        "reference": 15429.305316,
+        "absolute_error": 4.2624378693290055e-08,
+        "limit": 0.001
+      },
+      "peak_hourly_W": {
+        "actual": 9498.849816124197,
+        "reference": 9498.849816,
+        "absolute_error": 1.24196958495304e-07,
+        "limit": 0.001
+      },
+      "internal_gain_kWh": {
+        "actual": 3036.9594976818958,
+        "reference": 3036.959498,
+        "absolute_error": 3.181044121447485e-07,
+        "limit": 0.001
+      },
+      "envelope_loss_kWh": {
+        "actual": 8674.984143411799,
+        "reference": 8674.984143,
+        "absolute_error": 4.117991920793429e-07,
+        "limit": 0.001
+      },
+      "ground_loss_kWh": {
+        "actual": 3411.1344565709433,
+        "reference": 3411.134457,
+        "absolute_error": 4.290568540454842e-07,
+        "limit": 0.001
+      },
+      "ventilation_loss_kWh": {
+        "actual": 6380.14621374179,
+        "reference": 6380.146214,
+        "absolute_error": 2.582100933068432e-07,
+        "limit": 0.001
+      },
+      "closure_K": {
+        "actual": 2.842170943040401e-14,
+        "reference": 0.0,
+        "absolute_error": 2.842170943040401e-14,
+        "limit": 1e-08
+      },
+      "max_step_residual_J": {
+        "actual": 2.0023435354232788e-07,
+        "reference": 0.0,
+        "absolute_error": 2.0023435354232788e-07,
+        "limit": 0.0001
+      },
+      "balance_residual_J": {
+        "actual": 4.57763671875e-05,
+        "reference": 0.0,
+        "absolute_error": 4.57763671875e-05,
+        "limit": 0.1
+      },
+      "storage_residual_J": {
+        "actual": -5.680651586177537e-08,
+        "reference": 0.0,
+        "absolute_error": 5.680651586177537e-08,
+        "limit": 0.1
+      },
+      "max_endpoint_deficit_K": {
+        "actual": 9.962164426724485e-11,
+        "reference": 0.0,
+        "absolute_error": 9.962164426724485e-11,
+        "limit": 1e-07
+      },
+      "storage_change_kWh": {
+        "actual": -3.4896806432192936e-14,
+        "reference": 0.0,
+        "absolute_error": 3.4896806432192936e-14,
+        "limit": 1e-06
+      }
+    },
+    "semantic_comparison": "PASS"
+  },
+  "inputs": {
+    "contract": {
+      "sha256": "dc1794251e38859e831b968b2d24eaad0f4c131a22967927a71eb09a76b4919a",
+      "bytes": 67704
+    },
+    "bim": {
+      "sha256": "eae806f3cdd47c014f434bae4565694321acc9740ba998b6759c82b48b5b2f5a",
+      "bytes": 385651
+    },
+    "configs": {
+      "constant_20_ventilation": {
+        "sha256": "5b3f3ffa2aeabeed3f5af93788f2af7b2f44be79af10498ddcd26898c9ab42a4",
+        "bytes": 423
+      },
+      "night_setback_gains": {
+        "sha256": "d67df24fc37a885eca67934e61a16a4c295a629e6be24826a2cf2e0eb534887a",
+        "bytes": 423
+      }
+    },
+    "contract_content_sha256": "3bf95949fc3e55afdb3ef8d60dbc83c3a55be279304c6a5e94324c537c2b2058",
+    "ep06_evidence": {
+      "sha256": "05830a60b5a090ad1654df2a10851b04e82d2134196b4876de48a684a85f7375",
+      "bytes": 313716
+    },
+    "weather": {
+      "sha256": "68f0696b324c3da4e29e9e63a662393cc69c6d38824342e5ada585651e814ff9",
+      "bytes": 453761
+    },
+    "expected_epw_sha256": "2f78dc3aa8fe41a35d618fffb22a953013bb0e04da299d855da28e2bdb541e2d"
+  },
+  "outputs": {
+    "annual_comparison.zip": {
+      "sha256": "bd799195cde4767d0b8b763cd4dfc11fbc37b8208d6b3629242d6c19948f790d",
+      "bytes": 300015
+    },
+    "constant_20_ventilation.zip": {
+      "sha256": "f54cce87c92a2b3ce885e99f954aee2e7af05888a9d7ab028645d8489c0f7b9f",
+      "bytes": 2109318
+    },
+    "ep06_verification.json": {
+      "sha256": "dc9674efdf733944d4d080275339daa4eff1fd7d6a82a1145fe51a6e5fccf7e7",
+      "bytes": 36867
+    },
+    "night_setback_gains.zip": {
+      "sha256": "7cb7f0b20a660db24830697b4706772345f610e0d26d0a16edcfbf4a31c2b847",
+      "bytes": 1916838
+    }
+  },
+  "historical_qualification": {
+    "B": "PASS",
+    "C1": "PASS",
+    "C2": "FAIL",
+    "C2-diagnostics": "DIAGNOSTIC",
+    "C2-replay": "DIAGNOSTIC",
+    "C2-lag": "DIAGNOSTIC",
+    "C2-closeout": "DIAGNOSTIC",
+    "D1": "PASS",
+    "D2A": "PASS",
+    "D2B": "PASS",
+    "D3A": "PASS",
+    "D3B": "FAIL"
+  },
+  "comparison": {
+    "heating_reduction_pct": 21.37020710501244,
+    "config_changes": {
+      "gain_W_m2": {
+        "baseline": 0.0,
+        "candidate": 2.0
+      },
+      "night_C": {
+        "baseline": 20.0,
+        "candidate": 17.0
+      }
+    },
+    "recovery": {
+      "hour_count": 365,
+      "baseline_mean_W": 2671.597973699102,
+      "candidate_mean_W": 4999.892374104608,
+      "mean_candidate_minus_baseline_W": 2328.2944004055066,
+      "max_abs_difference_W": 3855.3345663164946,
+      "worst_hour_index": 510
+    }
+  }
+}

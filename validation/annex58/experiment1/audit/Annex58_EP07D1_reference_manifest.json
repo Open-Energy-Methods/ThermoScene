@@ -1,0 +1,1424 @@
+{
+  "status": "PASS_solar_geometry_and_transposition_diagnostics_not_building_validation",
+  "source_doi": "10.15129/8a86bbbb-7be8-4a87-be76-0372985ea228",
+  "source_license": "CC BY 4.0",
+  "source_archive_sha256": "0e5759ef7cfe59f7b93b89321c10864886187bf62de95c9c1a76f432e5049f50",
+  "EP07C_manifest_sha256": "0076e30be5e1b7bb27c4bddabb90e952bd9438d0824228dfd1b13ae125623743",
+  "site": {
+    "lat_deg": 47.874,
+    "lon_deg": 11.728,
+    "elevation_m": 680,
+    "timezone": "+01:00 fixed",
+    "albedo": 0.23,
+    "azimuth_convention": "clockwise from north; cardinal vertical surfaces"
+  },
+  "assumptions": {
+    "position": "NOAA fractional year; geometric, no refraction",
+    "beam": "constant equivalent DNI during interval; geometric projection integrated with 60s piecewise-linear segments split at horizon and face crossings; no horizon obstructions",
+    "DNI_cap_W_m2": 1400.0,
+    "horizontal": "nonnegative GHI; DHI clipped to [0,GHI]; unresolved horizontal beam residual explicit; retain diffuse even at night (twilight/sensor offsets not separated)",
+    "diffuse": "isotropic baseline; Hay-Davies sensitivity, circumsolar suppressed when mean positive horizontal projection < sin(5 deg)",
+    "measured_vertical": "unchanged; never used to fit either reconstruction; measured totals and model components are alternative pathways, not additive",
+    "albedo_sensitivity": [
+      0.17,
+      0.23,
+      0.45
+    ]
+  },
+  "checks": {
+    "synthetic_check_groups": 9,
+    "independent_ephemeris_fixtures": {
+      "fixtures": 12,
+      "max_direction_error_deg": 0.4785936864882232,
+      "tolerance_deg": 0.6
+    }
+  },
+  "resolutions": {
+    "10": {
+      "rows": 5904,
+      "file_sha256": "824d143659ae00365daa95a320ba52cf976e4d45944c12cd041412cc4daf7769",
+      "daylight_intervals": 3181,
+      "DHI_above_GHI_count": 1217,
+      "DHI_adjustment_kWh_m2": -0.019515021166666664,
+      "DNI_cap_count": 5,
+      "no_sun_beam_count": 703,
+      "unresolved_horizontal_beam_kWh_m2": 0.014289905938576007,
+      "horizontal_GHI_kWh_m2": 145.76996902266666,
+      "measured_night_GHI_kWh_m2": 0.14321155783333334,
+      "max_energy_component_closure_W_m2": 1.1368683772161603e-13,
+      "max_vector_norm_squared_error": 4.440892098500626e-16,
+      "max_iso_60s_vs_30s_projection_difference_W_m2": 0.005641461405531345,
+      "facades": {
+        "n": {
+          "iso": {
+            "all": {
+              "n": 5904,
+              "measured_kWh_m2": 42.2833312325,
+              "model_kWh_m2": 47.28280927739668,
+              "bias_W_m2": 5.080770370829956,
+              "MAE_W_m2": 7.89197434822175,
+              "RMSE_W_m2": 15.756106464782919,
+              "relative_energy_bias_pct": 11.823756310510266
+            },
+            "daylight": {
+              "n": 3181,
+              "measured_kWh_m2": 42.0101445085,
+              "model_kWh_m2": 47.201825590579176,
+              "bias_W_m2": 9.792545266417813,
+              "MAE_W_m2": 14.28510855459485,
+              "RMSE_W_m2": 21.460036588352278,
+              "relative_energy_bias_pct": 12.358160493898644
+            },
+            "before_logged_end": {
+              "n": 5328,
+              "measured_kWh_m2": 40.28399252333333,
+              "model_kWh_m2": 44.93745458660084,
+              "bias_W_m2": 5.2403852063823315,
+              "MAE_W_m2": 8.307277462842759,
+              "RMSE_W_m2": 16.402816760446136,
+              "relative_energy_bias_pct": 11.551640668615772
+            },
+            "initialization": {
+              "n": 288,
+              "measured_kWh_m2": 2.929525813166667,
+              "model_kWh_m2": 3.054290801468391,
+              "bias_W_m2": 2.5992705896192616,
+              "MAE_W_m2": 8.647898342445915,
+              "RMSE_W_m2": 13.706277092974345,
+              "relative_energy_bias_pct": 4.258879977809788
+            },
+            "constant_30": {
+              "n": 1008,
+              "measured_kWh_m2": 9.057621496166666,
+              "model_kWh_m2": 10.844362398364177,
+              "bias_W_m2": 10.63536251308042,
+              "MAE_W_m2": 12.16454062877636,
+              "RMSE_W_m2": 22.542443899221798,
+              "relative_energy_bias_pct": 19.726380738626453
+            },
+            "ROLBS": {
+              "n": 2160,
+              "measured_kWh_m2": 16.045440585833333,
+              "model_kWh_m2": 17.459144033152068,
+              "bias_W_m2": 3.926954020329824,
+              "MAE_W_m2": 7.5457442093043765,
+              "RMSE_W_m2": 15.15530987569192,
+              "relative_energy_bias_pct": 8.810624050840389
+            },
+            "reinitialization": {
+              "n": 864,
+              "measured_kWh_m2": 5.605777915,
+              "model_kWh_m2": 6.521500411085475,
+              "bias_W_m2": 6.359184000593582,
+              "MAE_W_m2": 7.843978608246232,
+              "RMSE_W_m2": 15.40250173227978,
+              "relative_energy_bias_pct": 16.335333114698958
+            },
+            "free_float_to_logged_end": {
+              "n": 1008,
+              "measured_kWh_m2": 6.645626713166667,
+              "model_kWh_m2": 7.058156942530729,
+              "bias_W_m2": 2.455537079547995,
+              "MAE_W_m2": 6.381664321401805,
+              "RMSE_W_m2": 12.836380179529366,
+              "relative_energy_bias_pct": 6.207544407312803
+            },
+            "post_logged_end": {
+              "n": 576,
+              "measured_kWh_m2": 1.9993387091666666,
+              "model_kWh_m2": 2.3453546907958334,
+              "bias_W_m2": 3.6043331419704865,
+              "MAE_W_m2": 4.0504205379774305,
+              "RMSE_W_m2": 7.475155752088895,
+              "relative_energy_bias_pct": 17.306521403438826
+            }
+          },
+          "hay": {
+            "all": {
+              "n": 5904,
+              "measured_kWh_m2": 42.2833312325,
+              "model_kWh_m2": 40.7996583206388,
+              "bias_W_m2": -1.5077976746556867,
+              "MAE_W_m2": 8.559565468426698,
+              "RMSE_W_m2": 14.951833557630442,
+              "relative_energy_bias_pct": -3.508883686819851
+            },
+            "daylight": {
+              "n": 3181,
+              "measured_kWh_m2": 42.0101445085,
+              "model_kWh_m2": 40.7186746338213,
+              "bias_W_m2": -2.4359695844301084,
+              "MAE_W_m2": 15.524171105267598,
+              "RMSE_W_m2": 20.364036788584112,
+              "relative_energy_bias_pct": -3.074185746772163
+            },
+            "before_logged_end": {
+              "n": 5328,
+              "measured_kWh_m2": 40.28399252333333,
+              "model_kWh_m2": 38.47656091694876,
+              "bias_W_m2": -2.035395953135774,
+              "MAE_W_m2": 9.072101664316262,
+              "RMSE_W_m2": 15.572332334827145,
+              "relative_energy_bias_pct": -4.486724113399795
+            },
+            "initialization": {
+              "n": 288,
+              "measured_kWh_m2": 2.929525813166667,
+              "model_kWh_m2": 2.379130850088963,
+              "bias_W_m2": -11.466561730785484,
+              "MAE_W_m2": 12.136622980195972,
+              "RMSE_W_m2": 17.896882232882525,
+              "relative_energy_bias_pct": -18.787851624449573
+            },
+            "constant_30": {
+              "n": 1008,
+              "measured_kWh_m2": 9.057621496166666,
+              "model_kWh_m2": 9.370269294577616,
+              "bias_W_m2": 1.8609988000651745,
+              "MAE_W_m2": 9.553392447941093,
+              "RMSE_W_m2": 16.309968003497058,
+              "relative_energy_bias_pct": 3.451764887098307
+            },
+            "ROLBS": {
+              "n": 2160,
+              "measured_kWh_m2": 16.045440585833333,
+              "model_kWh_m2": 14.839159987280308,
+              "bias_W_m2": -3.350779440425073,
+              "MAE_W_m2": 9.402649720296791,
+              "RMSE_W_m2": 15.744318122559465,
+              "relative_energy_bias_pct": -7.5179026222443674
+            },
+            "reinitialization": {
+              "n": 864,
+              "measured_kWh_m2": 5.605777915,
+              "model_kWh_m2": 5.954112446581565,
+              "bias_W_m2": 2.4189898026497567,
+              "MAE_W_m2": 7.072684628235327,
+              "RMSE_W_m2": 13.62315187730661,
+              "relative_energy_bias_pct": 6.213848227013913
+            },
+            "free_float_to_logged_end": {
+              "n": 1008,
+              "measured_kWh_m2": 6.645626713166667,
+              "model_kWh_m2": 5.9338883384203145,
+              "bias_W_m2": -4.236537944918764,
+              "MAE_W_m2": 8.720702129979761,
+              "RMSE_W_m2": 15.296646177577172,
+              "relative_energy_bias_pct": -10.709875914881264
+            },
+            "post_logged_end": {
+              "n": 576,
+              "measured_kWh_m2": 1.9993387091666666,
+              "model_kWh_m2": 2.3230974036900385,
+              "bias_W_m2": 3.372486401285123,
+              "MAE_W_m2": 3.81860565644822,
+              "RMSE_W_m2": 6.954164675308306,
+              "relative_energy_bias_pct": 16.193288962944944
+            }
+          }
+        },
+        "e": {
+          "iso": {
+            "all": {
+              "n": 5904,
+              "measured_kWh_m2": 88.33882161300001,
+              "model_kWh_m2": 88.97991761991351,
+              "bias_W_m2": 0.6515203322291788,
+              "MAE_W_m2": 10.950542333410583,
+              "RMSE_W_m2": 23.377250344724136,
+              "relative_energy_bias_pct": 0.7257239741345698
+            },
+            "daylight": {
+              "n": 3181,
+              "measured_kWh_m2": 88.02687783783333,
+              "model_kWh_m2": 88.898933933096,
+              "bias_W_m2": 1.6448716037648765,
+              "MAE_W_m2": 19.887873205416874,
+              "RMSE_W_m2": 31.842257436693487,
+              "relative_energy_bias_pct": 0.9906702551341372
+            },
+            "before_logged_end": {
+              "n": 5328,
+              "measured_kWh_m2": 86.232942738,
+              "model_kWh_m2": 86.45362025204463,
+              "bias_W_m2": 0.24851071401423366,
+              "MAE_W_m2": 11.615114342434843,
+              "RMSE_W_m2": 24.445617022020585,
+              "relative_energy_bias_pct": 0.25590859715308567
+            },
+            "initialization": {
+              "n": 288,
+              "measured_kWh_m2": 8.254035035833333,
+              "model_kWh_m2": 7.604912230128553,
+              "bias_W_m2": -13.52339178551626,
+              "MAE_W_m2": 20.423141213791993,
+              "RMSE_W_m2": 46.349964183431325,
+              "relative_energy_bias_pct": -7.8643088245535235
+            },
+            "constant_30": {
+              "n": 1008,
+              "measured_kWh_m2": 16.320801246666665,
+              "model_kWh_m2": 16.792149324985257,
+              "bias_W_m2": 2.80564332332494,
+              "MAE_W_m2": 14.926841316994414,
+              "RMSE_W_m2": 27.974737610474985,
+              "relative_energy_bias_pct": 2.888020454356414
+            },
+            "ROLBS": {
+              "n": 2160,
+              "measured_kWh_m2": 39.80796358,
+              "model_kWh_m2": 39.423285007001226,
+              "bias_W_m2": -1.068551591663268,
+              "MAE_W_m2": 10.733644273376886,
+              "RMSE_W_m2": 22.578368161936346,
+              "relative_energy_bias_pct": -0.9663357238199536
+            },
+            "reinitialization": {
+              "n": 864,
+              "measured_kWh_m2": 7.801667947833333,
+              "model_kWh_m2": 8.560770595607435,
+              "bias_W_m2": 5.2715461650979325,
+              "MAE_W_m2": 9.043075561562206,
+              "RMSE_W_m2": 16.592166960844835,
+              "relative_energy_bias_pct": 9.730004568893747
+            },
+            "free_float_to_logged_end": {
+              "n": 1008,
+              "measured_kWh_m2": 14.048474927666668,
+              "model_kWh_m2": 14.07250309432217,
+              "bias_W_m2": 0.14302480152085828,
+              "MAE_W_m2": 9.880277364788258,
+              "RMSE_W_m2": 20.830892097063703,
+              "relative_energy_bias_pct": 0.17103754520843967
+            },
+            "post_logged_end": {
+              "n": 576,
+              "measured_kWh_m2": 2.105878875,
+              "model_kWh_m2": 2.5262973678688723,
+              "bias_W_m2": 4.379359300717422,
+              "MAE_W_m2": 4.803251249936171,
+              "RMSE_W_m2": 8.59601785924587,
+              "relative_energy_bias_pct": 19.964039615947637
+            }
+          },
+          "hay": {
+            "all": {
+              "n": 5904,
+              "measured_kWh_m2": 88.33882161300001,
+              "model_kWh_m2": 89.22726674586569,
+              "bias_W_m2": 0.9028913951887058,
+              "MAE_W_m2": 10.648993102986084,
+              "RMSE_W_m2": 20.505688240295182,
+              "relative_energy_bias_pct": 1.0057244557300526
+            },
+            "daylight": {
+              "n": 3181,
+              "measured_kWh_m2": 88.02687783783333,
+              "model_kWh_m2": 89.14628305904819,
+              "bias_W_m2": 2.111421354067626,
+              "MAE_W_m2": 19.328191766741543,
+              "RMSE_W_m2": 27.92932989593731,
+              "relative_energy_bias_pct": 1.2716629837503344
+            },
+            "before_logged_end": {
+              "n": 5328,
+              "measured_kWh_m2": 86.232942738,
+              "model_kWh_m2": 86.69861922992246,
+              "bias_W_m2": 0.5244104638766404,
+              "MAE_W_m2": 11.27829919093334,
+              "RMSE_W_m2": 21.39354687524741,
+              "relative_energy_bias_pct": 0.5400215708019069
+            },
+            "initialization": {
+              "n": 288,
+              "measured_kWh_m2": 8.254035035833333,
+              "model_kWh_m2": 7.618987946823302,
+              "bias_W_m2": -13.230147687708984,
+              "MAE_W_m2": 16.083413704859865,
+              "RMSE_W_m2": 29.04456743692645,
+              "relative_energy_bias_pct": -7.693777482808036
+            },
+            "constant_30": {
+              "n": 1008,
+              "measured_kWh_m2": 16.320801246666665,
+              "model_kWh_m2": 16.664105508713714,
+              "bias_W_m2": 2.04347775028004,
+              "MAE_W_m2": 10.519964248716139,
+              "RMSE_W_m2": 18.213495059116692,
+              "relative_energy_bias_pct": 2.1034767647646135
+            },
+            "ROLBS": {
+              "n": 2160,
+              "measured_kWh_m2": 39.80796358,
+              "model_kWh_m2": 39.84245738434371,
+              "bias_W_m2": 0.09581612317699233,
+              "MAE_W_m2": 11.966897309984242,
+              "RMSE_W_m2": 21.9419770229016,
+              "relative_energy_bias_pct": 0.08665051221320787
+            },
+            "reinitialization": {
+              "n": 864,
+              "measured_kWh_m2": 7.801667947833333,
+              "model_kWh_m2": 8.536494871876567,
+              "bias_W_m2": 5.102964750300226,
+              "MAE_W_m2": 9.025389212340881,
+              "RMSE_W_m2": 18.113913528961223,
+              "relative_energy_bias_pct": 9.418843880010396
+            },
+            "free_float_to_logged_end": {
+              "n": 1008,
+              "measured_kWh_m2": 14.048474927666668,
+              "model_kWh_m2": 14.036573518165156,
+              "bias_W_m2": -0.07084172322326619,
+              "MAE_W_m2": 11.119242569998848,
+              "RMSE_W_m2": 23.09783615789663,
+              "relative_energy_bias_pct": -0.08471673660512732
+            },
+            "post_logged_end": {
+              "n": 576,
+              "measured_kWh_m2": 2.105878875,
+              "model_kWh_m2": 2.52864751594323,
+              "bias_W_m2": 4.403840009825311,
+              "MAE_W_m2": 4.827911789473985,
+              "RMSE_W_m2": 8.73943485171211,
+              "relative_energy_bias_pct": 20.07563901049294
+            }
+          }
+        },
+        "s": {
+          "iso": {
+            "all": {
+              "n": 5904,
+              "measured_kWh_m2": 119.84512318283333,
+              "model_kWh_m2": 116.40657054375187,
+              "bias_W_m2": -3.494464064107179,
+              "MAE_W_m2": 10.09748670180043,
+              "RMSE_W_m2": 18.69370061034983,
+              "relative_energy_bias_pct": -2.8691635902744883
+            },
+            "daylight": {
+              "n": 3181,
+              "measured_kWh_m2": 119.622618021,
+              "model_kWh_m2": 116.32558685693438,
+              "bias_W_m2": -6.218857901412696,
+              "MAE_W_m2": 18.47362447445292,
+              "RMSE_W_m2": 25.464979463102114,
+              "relative_energy_bias_pct": -2.7561937855989993
+            },
+            "before_logged_end": {
+              "n": 5328,
+              "measured_kWh_m2": 117.70991692566666,
+              "model_kWh_m2": 113.75821691865538,
+              "bias_W_m2": -4.450112620508215,
+              "MAE_W_m2": 10.57002464465292,
+              "RMSE_W_m2": 19.39142582552309,
+              "relative_energy_bias_pct": -3.35715130060518
+            },
+            "initialization": {
+              "n": 288,
+              "measured_kWh_m2": 9.882978534833333,
+              "model_kWh_m2": 9.31562997259541,
+              "bias_W_m2": -11.819761713290042,
+              "MAE_W_m2": 11.854360015199765,
+              "RMSE_W_m2": 19.385757639661623,
+              "relative_energy_bias_pct": -5.740663710219115
+            },
+            "constant_30": {
+              "n": 1008,
+              "measured_kWh_m2": 19.97896469533333,
+              "model_kWh_m2": 19.34176700367649,
+              "bias_W_m2": -3.792843402719305,
+              "MAE_W_m2": 11.139318459845308,
+              "RMSE_W_m2": 20.066105131740485,
+              "relative_energy_bias_pct": -3.1893428982617866
+            },
+            "ROLBS": {
+              "n": 2160,
+              "measured_kWh_m2": 51.88579134133333,
+              "model_kWh_m2": 50.021210257035456,
+              "bias_W_m2": -5.179391900827429,
+              "MAE_W_m2": 10.14900072121483,
+              "RMSE_W_m2": 18.870268610542016,
+              "relative_energy_bias_pct": -3.593625607503281
+            },
+            "reinitialization": {
+              "n": 864,
+              "measured_kWh_m2": 10.899807575166667,
+              "model_kWh_m2": 11.237780722233788,
+              "bias_W_m2": 2.347035743521688,
+              "MAE_W_m2": 8.9971182897206,
+              "RMSE_W_m2": 16.376298620953328,
+              "relative_energy_bias_pct": 3.1007258131523043
+            },
+            "free_float_to_logged_end": {
+              "n": 1008,
+              "measured_kWh_m2": 25.062374779,
+              "model_kWh_m2": 23.84182896311422,
+              "bias_W_m2": -7.265153665986779,
+              "MAE_W_m2": 11.88417743518504,
+              "RMSE_W_m2": 22.0144559971413,
+              "relative_energy_bias_pct": -4.870032575318784
+            },
+            "post_logged_end": {
+              "n": 576,
+              "measured_kWh_m2": 2.1352062571666663,
+              "model_kWh_m2": 2.6483536250964983,
+              "bias_W_m2": 5.345285082602412,
+              "MAE_W_m2": 5.726510730414912,
+              "RMSE_W_m2": 10.181091636642842,
+              "relative_energy_bias_pct": 24.03268378441142
+            }
+          },
+          "hay": {
+            "all": {
+              "n": 5904,
+              "measured_kWh_m2": 119.84512318283333,
+              "model_kWh_m2": 120.36099057032047,
+              "bias_W_m2": 0.5242554750885693,
+              "MAE_W_m2": 8.320894930846562,
+              "RMSE_W_m2": 15.453722536015398,
+              "relative_energy_bias_pct": 0.4304450392196228
+            },
+            "daylight": {
+              "n": 3181,
+              "measured_kWh_m2": 119.622618021,
+              "model_kWh_m2": 120.28000688350298,
+              "bias_W_m2": 1.2399664177987781,
+              "MAE_W_m2": 15.176234403496732,
+              "RMSE_W_m2": 21.050436158253948,
+              "relative_energy_bias_pct": 0.5495523115767116
+            },
+            "before_logged_end": {
+              "n": 5328,
+              "measured_kWh_m2": 117.70991692566666,
+              "model_kWh_m2": 117.68159092382909,
+              "bias_W_m2": -0.03189865071797688,
+              "MAE_W_m2": 8.566407162655745,
+              "RMSE_W_m2": 15.869494463550607,
+              "relative_energy_bias_pct": -0.024064244183819472
+            },
+            "initialization": {
+              "n": 288,
+              "measured_kWh_m2": 9.882978534833333,
+              "model_kWh_m2": 9.420682139359917,
+              "bias_W_m2": -9.631174905696152,
+              "MAE_W_m2": 10.561419003642524,
+              "RMSE_W_m2": 18.9744806690673,
+              "relative_energy_bias_pct": -4.677703122029613
+            },
+            "constant_30": {
+              "n": 1008,
+              "measured_kWh_m2": 19.97896469533333,
+              "model_kWh_m2": 19.829642925535012,
+              "bias_W_m2": -0.8888200583233478,
+              "MAE_W_m2": 9.73665482408168,
+              "RMSE_W_m2": 17.371625851961884,
+              "relative_energy_bias_pct": -0.7473949329977085
+            },
+            "ROLBS": {
+              "n": 2160,
+              "measured_kWh_m2": 51.88579134133333,
+              "model_kWh_m2": 51.46170334206065,
+              "bias_W_m2": -1.1780222202018864,
+              "MAE_W_m2": 8.38163235829193,
+              "RMSE_W_m2": 15.38487586639397,
+              "relative_energy_bias_pct": -0.8173490050152546
+            },
+            "reinitialization": {
+              "n": 864,
+              "measured_kWh_m2": 10.899807575166667,
+              "model_kWh_m2": 11.791937170494888,
+              "bias_W_m2": 6.195344412001536,
+              "MAE_W_m2": 8.707027185029956,
+              "RMSE_W_m2": 15.81022147311045,
+              "relative_energy_bias_pct": 8.184819678475652
+            },
+            "free_float_to_logged_end": {
+              "n": 1008,
+              "measured_kWh_m2": 25.062374779,
+              "model_kWh_m2": 25.17762534637863,
+              "bias_W_m2": 0.6860152820156673,
+              "MAE_W_m2": 7.101570679692436,
+              "RMSE_W_m2": 14.320022902600318,
+              "relative_energy_bias_pct": 0.4598549355155348
+            },
+            "post_logged_end": {
+              "n": 576,
+              "measured_kWh_m2": 2.1352062571666663,
+              "model_kWh_m2": 2.6793996464913823,
+              "bias_W_m2": 5.668681138799121,
+              "MAE_W_m2": 6.049906786611621,
+              "RMSE_W_m2": 10.878965156043247,
+              "relative_energy_bias_pct": 25.48668951761309
+            }
+          }
+        },
+        "w": {
+          "iso": {
+            "all": {
+              "n": 5904,
+              "measured_kWh_m2": 90.01784681449999,
+              "model_kWh_m2": 88.99044103495231,
+              "bias_W_m2": -1.0441115645809873,
+              "MAE_W_m2": 11.244050348034449,
+              "RMSE_W_m2": 22.174501687857262,
+              "relative_energy_bias_pct": -1.1413356527676886
+            },
+            "daylight": {
+              "n": 3181,
+              "measured_kWh_m2": 89.72439048416666,
+              "model_kWh_m2": 88.90945734813481,
+              "bias_W_m2": -1.5371263175703078,
+              "MAE_W_m2": 20.467347328645204,
+              "RMSE_W_m2": 30.204705246227693,
+              "relative_energy_bias_pct": -0.9082626603918434
+            },
+            "before_logged_end": {
+              "n": 5328,
+              "measured_kWh_m2": 87.9064423935,
+              "model_kWh_m2": 86.49140871952689,
+              "bias_W_m2": -1.5935063896093498,
+              "MAE_W_m2": 11.974363804863536,
+              "RMSE_W_m2": 23.20649961357461,
+              "relative_energy_bias_pct": -1.6097041757632693
+            },
+            "initialization": {
+              "n": 288,
+              "measured_kWh_m2": 8.461109658,
+              "model_kWh_m2": 7.877285200681351,
+              "bias_W_m2": -12.163009527471838,
+              "MAE_W_m2": 19.133255481603083,
+              "RMSE_W_m2": 35.58706246207048,
+              "relative_energy_bias_pct": -6.900093261013829
+            },
+            "constant_30": {
+              "n": 1008,
+              "measured_kWh_m2": 15.706449267166667,
+              "model_kWh_m2": 16.02650858317091,
+              "bias_W_m2": 1.9051149762157298,
+              "MAE_W_m2": 12.493335763271418,
+              "RMSE_W_m2": 23.49040895618049,
+              "relative_energy_bias_pct": 2.037757296764115
+            },
+            "ROLBS": {
+              "n": 2160,
+              "measured_kWh_m2": 38.17405383716667,
+              "model_kWh_m2": 37.335418683511385,
+              "bias_W_m2": -2.329542093486887,
+              "MAE_W_m2": 12.60367342657029,
+              "RMSE_W_m2": 24.105885514415366,
+              "relative_energy_bias_pct": -2.1968721405185825
+            },
+            "reinitialization": {
+              "n": 864,
+              "measured_kWh_m2": 8.312497018666667,
+              "model_kWh_m2": 8.914879713269507,
+              "bias_W_m2": 4.183213156964168,
+              "MAE_W_m2": 8.439697363956073,
+              "RMSE_W_m2": 15.282038311862232,
+              "relative_energy_bias_pct": 7.2467117070853755
+            },
+            "free_float_to_logged_end": {
+              "n": 1008,
+              "measured_kWh_m2": 17.2523326125,
+              "model_kWh_m2": 16.33731653889374,
+              "bias_W_m2": -5.446524247656295,
+              "MAE_W_m2": 11.091187698793421,
+              "RMSE_W_m2": 22.08075103370522,
+              "relative_energy_bias_pct": -5.303723816124969
+            },
+            "post_logged_end": {
+              "n": 576,
+              "measured_kWh_m2": 2.111404421,
+              "model_kWh_m2": 2.499032315425411,
+              "bias_W_m2": 4.037790566931364,
+              "MAE_W_m2": 4.488650872365392,
+              "RMSE_W_m2": 7.648683377666151,
+              "relative_energy_bias_pct": 18.358770615902344
+            }
+          },
+          "hay": {
+            "all": {
+              "n": 5904,
+              "measured_kWh_m2": 90.01784681449999,
+              "model_kWh_m2": 89.08487141461606,
+              "bias_W_m2": -0.9481457315893623,
+              "MAE_W_m2": 9.318451233244446,
+              "RMSE_W_m2": 16.532630107828762,
+              "relative_energy_bias_pct": -1.0364338105159494
+            },
+            "daylight": {
+              "n": 3181,
+              "measured_kWh_m2": 89.72439048416666,
+              "model_kWh_m2": 89.00388772779856,
+              "bias_W_m2": -1.3590118007571819,
+              "MAE_W_m2": 16.893396629581957,
+              "RMSE_W_m2": 22.516778359436803,
+              "relative_energy_bias_pct": -0.8030177218035754
+            },
+            "before_logged_end": {
+              "n": 5328,
+              "measured_kWh_m2": 87.9064423935,
+              "model_kWh_m2": 86.59012588342486,
+              "bias_W_m2": -1.4823384122467813,
+              "MAE_W_m2": 9.84541582828904,
+              "RMSE_W_m2": 17.220819592446535,
+              "relative_energy_bias_pct": -1.4974061903026952
+            },
+            "initialization": {
+              "n": 288,
+              "measured_kWh_m2": 8.461109658,
+              "model_kWh_m2": 7.98276481400291,
+              "bias_W_m2": -9.965517583272709,
+              "MAE_W_m2": 11.276548050154002,
+              "RMSE_W_m2": 17.846144905595114,
+              "relative_energy_bias_pct": -5.653452836943365
+            },
+            "constant_30": {
+              "n": 1008,
+              "measured_kWh_m2": 15.706449267166667,
+              "model_kWh_m2": 15.74579082724769,
+              "bias_W_m2": 0.23417595286322765,
+              "MAE_W_m2": 10.115450720586509,
+              "RMSE_W_m2": 18.242357529979056,
+              "relative_energy_bias_pct": 0.25048029259715165
+            },
+            "ROLBS": {
+              "n": 2160,
+              "measured_kWh_m2": 38.17405383716667,
+              "model_kWh_m2": 37.43153932013107,
+              "bias_W_m2": -2.0625403250988694,
+              "MAE_W_m2": 10.567714220378608,
+              "RMSE_W_m2": 17.949803912445198,
+              "relative_energy_bias_pct": -1.9450764129029254
+            },
+            "reinitialization": {
+              "n": 864,
+              "measured_kWh_m2": 8.312497018666667,
+              "model_kWh_m2": 8.846319864481597,
+              "bias_W_m2": 3.7071030959370206,
+              "MAE_W_m2": 7.873945491929877,
+              "RMSE_W_m2": 14.177233655375337,
+              "relative_energy_bias_pct": 6.421931275478
+            },
+            "free_float_to_logged_end": {
+              "n": 1008,
+              "measured_kWh_m2": 17.2523326125,
+              "model_kWh_m2": 16.583711057561587,
+              "bias_W_m2": -3.979890207966738,
+              "MAE_W_m2": 9.30853546357465,
+              "RMSE_W_m2": 16.764096623565276,
+              "relative_energy_bias_pct": -3.8755429190715294
+            },
+            "post_logged_end": {
+              "n": 576,
+              "measured_kWh_m2": 2.111404421,
+              "model_kWh_m2": 2.4947455311912092,
+              "bias_W_m2": 3.9931365644917642,
+              "MAE_W_m2": 4.444028729081945,
+              "RMSE_W_m2": 7.646027963212025,
+              "relative_energy_bias_pct": 18.155740623563343
+            }
+          }
+        }
+      },
+      "albedo_energy_delta_kWh_m2_per_vertical_face": {
+        "0.17": -4.3730990706799995,
+        "0.45": 16.034696592493333
+      }
+    },
+    "60": {
+      "rows": 984,
+      "file_sha256": "00765aa69c14f107d40c891bb2551b2ed263c5b16a75c5760ac99098a14311e5",
+      "daylight_intervals": 566,
+      "DHI_above_GHI_count": 247,
+      "DHI_adjustment_kWh_m2": -0.016407927000000003,
+      "DNI_cap_count": 2,
+      "no_sun_beam_count": 104,
+      "unresolved_horizontal_beam_kWh_m2": 0.012271258343011225,
+      "horizontal_GHI_kWh_m2": 145.716931539,
+      "measured_night_GHI_kWh_m2": 0.118776912,
+      "max_energy_component_closure_W_m2": 1.1368683772161603e-13,
+      "max_vector_norm_squared_error": 4.440892098500626e-16,
+      "max_iso_60s_vs_30s_projection_difference_W_m2": 0.0005009214295910169,
+      "facades": {
+        "n": {
+          "iso": {
+            "all": {
+              "n": 984,
+              "measured_kWh_m2": 42.283794449,
+              "model_kWh_m2": 47.44472658332779,
+              "bias_W_m2": 5.244849730007917,
+              "MAE_W_m2": 7.384270947227195,
+              "RMSE_W_m2": 14.299995092986,
+              "relative_energy_bias_pct": 12.205461221207512
+            },
+            "daylight": {
+              "n": 566,
+              "measured_kWh_m2": 42.043137036,
+              "model_kWh_m2": 47.37766824294779,
+              "bias_W_m2": 9.424966796727544,
+              "MAE_W_m2": 12.530960317052227,
+              "RMSE_W_m2": 18.850299324610766,
+              "relative_energy_bias_pct": 12.688233045930959
+            },
+            "before_logged_end": {
+              "n": 888,
+              "measured_kWh_m2": 40.284455721,
+              "model_kWh_m2": 45.09935074362779,
+              "bias_W_m2": 5.422179079535799,
+              "MAE_W_m2": 7.746211798121126,
+              "RMSE_W_m2": 14.867445154923024,
+              "relative_energy_bias_pct": 11.952240477008155
+            },
+            "initialization": {
+              "n": 48,
+              "measured_kWh_m2": 2.929525922,
+              "model_kWh_m2": 3.092211605653162,
+              "bias_W_m2": 3.389285076107544,
+              "MAE_W_m2": 7.91656059246879,
+              "RMSE_W_m2": 12.322821789604935,
+              "relative_energy_bias_pct": 5.553310944662879
+            },
+            "constant_30": {
+              "n": 168,
+              "measured_kWh_m2": 9.057621589,
+              "model_kWh_m2": 10.87481190172887,
+              "bias_W_m2": 10.816609004338513,
+              "MAE_W_m2": 11.755729735206012,
+              "RMSE_W_m2": 21.052604142882995,
+              "relative_energy_bias_pct": 20.062554997172228
+            },
+            "ROLBS": {
+              "n": 360,
+              "measured_kWh_m2": 16.045906872,
+              "model_kWh_m2": 17.550198535667178,
+              "bias_W_m2": 4.178587954631055,
+              "MAE_W_m2": 6.831481538978147,
+              "RMSE_W_m2": 13.611922999432693,
+              "relative_energy_bias_pct": 9.374924556568125
+            },
+            "reinitialization": {
+              "n": 144,
+              "measured_kWh_m2": 5.6057746349999995,
+              "model_kWh_m2": 6.524000885116166,
+              "bias_W_m2": 6.376571181362263,
+              "MAE_W_m2": 7.355365532560146,
+              "RMSE_W_m2": 13.415760776109456,
+              "relative_energy_bias_pct": 16.38000650941555
+            },
+            "free_float_to_logged_end": {
+              "n": 168,
+              "measured_kWh_m2": 6.6456267030000005,
+              "model_kWh_m2": 7.05812781546241,
+              "bias_W_m2": 2.4553637646572084,
+              "MAE_W_m2": 5.983170131295561,
+              "RMSE_W_m2": 11.421551305933601,
+              "relative_energy_bias_pct": 6.2071062805287855
+            },
+            "post_logged_end": {
+              "n": 96,
+              "measured_kWh_m2": 1.999338728,
+              "model_kWh_m2": 2.3453758397000004,
+              "bias_W_m2": 3.604553246875,
+              "MAE_W_m2": 4.0363180764583335,
+              "RMSE_W_m2": 7.1688563410515584,
+              "relative_energy_bias_pct": 17.30757809339049
+            }
+          },
+          "hay": {
+            "all": {
+              "n": 984,
+              "measured_kWh_m2": 42.283794449,
+              "model_kWh_m2": 41.01349844547945,
+              "bias_W_m2": -1.2909512230899955,
+              "MAE_W_m2": 7.647902308537625,
+              "RMSE_W_m2": 13.10122440438196,
+              "relative_energy_bias_pct": -3.0042147826934147
+            },
+            "daylight": {
+              "n": 566,
+              "measured_kWh_m2": 42.043137036,
+              "model_kWh_m2": 40.94644010509944,
+              "bias_W_m2": -1.9376270863967413,
+              "MAE_W_m2": 12.989287630708521,
+              "RMSE_W_m2": 17.269261678751135,
+              "relative_energy_bias_pct": -2.608504046597413
+            },
+            "before_logged_end": {
+              "n": 888,
+              "measured_kWh_m2": 40.284455721,
+              "model_kWh_m2": 38.68968521256996,
+              "bias_W_m2": -1.7959127347185118,
+              "MAE_W_m2": 8.062626061994978,
+              "RMSE_W_m2": 13.615570824122146,
+              "relative_energy_bias_pct": -3.958773874158851
+            },
+            "initialization": {
+              "n": 48,
+              "measured_kWh_m2": 2.929525922,
+              "model_kWh_m2": 2.4214943832940343,
+              "bias_W_m2": -10.58399038970762,
+              "MAE_W_m2": 11.4901796275984,
+              "RMSE_W_m2": 17.02901156408868,
+              "relative_energy_bias_pct": -17.341766286851303
+            },
+            "constant_30": {
+              "n": 168,
+              "measured_kWh_m2": 9.057621589,
+              "model_kWh_m2": 9.42755916299727,
+              "bias_W_m2": 2.202009369031369,
+              "MAE_W_m2": 8.527882591084897,
+              "RMSE_W_m2": 14.143928299549737,
+              "relative_energy_bias_pct": 4.08426837401266
+            },
+            "ROLBS": {
+              "n": 360,
+              "measured_kWh_m2": 16.045906872,
+              "model_kWh_m2": 14.93456546959289,
+              "bias_W_m2": -3.0870594511308647,
+              "MAE_W_m2": 8.34346027052376,
+              "RMSE_W_m2": 13.701975497919916,
+              "relative_energy_bias_pct": -6.926011793988375
+            },
+            "reinitialization": {
+              "n": 144,
+              "measured_kWh_m2": 5.6057746349999995,
+              "model_kWh_m2": 5.980915909250166,
+              "bias_W_m2": 2.605147737848377,
+              "MAE_W_m2": 6.079474014285731,
+              "RMSE_W_m2": 11.365395582727032,
+              "relative_energy_bias_pct": 6.692050584908437
+            },
+            "free_float_to_logged_end": {
+              "n": 168,
+              "measured_kWh_m2": 6.6456267030000005,
+              "model_kWh_m2": 5.925150287435602,
+              "bias_W_m2": -4.288550092645225,
+              "MAE_W_m2": 7.7161255367788995,
+              "RMSE_W_m2": 13.562947085312137,
+              "relative_energy_bias_pct": -10.841361511310241
+            },
+            "post_logged_end": {
+              "n": 96,
+              "measured_kWh_m2": 1.999338728,
+              "model_kWh_m2": 2.3238132329094827,
+              "bias_W_m2": 3.379942759473779,
+              "MAE_W_m2": 3.811707589057112,
+              "RMSE_W_m2": 6.6731901775971805,
+              "relative_energy_bias_pct": 16.22909116726132
+            }
+          }
+        },
+        "e": {
+          "iso": {
+            "all": {
+              "n": 984,
+              "measured_kWh_m2": 88.34247161100001,
+              "model_kWh_m2": 89.73859211295904,
+              "bias_W_m2": 1.4188216483323581,
+              "MAE_W_m2": 10.422840153395136,
+              "RMSE_W_m2": 20.698276904038604,
+              "relative_energy_bias_pct": 1.5803502850889242
+            },
+            "daylight": {
+              "n": 566,
+              "measured_kWh_m2": 88.070085483,
+              "model_kWh_m2": 89.67153377257905,
+              "bias_W_m2": 2.8294139391855837,
+              "MAE_W_m2": 17.757493907139246,
+              "RMSE_W_m2": 27.286852113457293,
+              "relative_energy_bias_pct": 1.8183793972678326
+            },
+            "before_logged_end": {
+              "n": 888,
+              "measured_kWh_m2": 86.236592729,
+              "model_kWh_m2": 87.22602363889186,
+              "bias_W_m2": 1.1142239976259594,
+              "MAE_W_m2": 11.04688359777435,
+              "RMSE_W_m2": 21.63768341950129,
+              "relative_energy_bias_pct": 1.1473446231823605
+            },
+            "initialization": {
+              "n": 48,
+              "measured_kWh_m2": 8.254035308,
+              "model_kWh_m2": 7.6714807098551505,
+              "bias_W_m2": -12.136554128017707,
+              "MAE_W_m2": 19.135358753046177,
+              "RMSE_W_m2": 42.09004432806065,
+              "relative_energy_bias_pct": -7.05781567932263
+            },
+            "constant_30": {
+              "n": 168,
+              "measured_kWh_m2": 16.320801024999998,
+              "model_kWh_m2": 16.88643611232576,
+              "bias_W_m2": 3.3668755197961966,
+              "MAE_W_m2": 13.887088469313628,
+              "RMSE_W_m2": 25.064543788245263,
+              "relative_energy_bias_pct": 3.4657311639258896
+            },
+            "ROLBS": {
+              "n": 360,
+              "measured_kWh_m2": 39.811613119,
+              "model_kWh_m2": 39.793375050094276,
+              "bias_W_m2": -0.05066130251590146,
+              "MAE_W_m2": 10.256973382475545,
+              "RMSE_W_m2": 19.94044138066157,
+              "relative_energy_bias_pct": -0.04581092670424964
+            },
+            "reinitialization": {
+              "n": 144,
+              "measured_kWh_m2": 7.801668307,
+              "model_kWh_m2": 8.65143610732962,
+              "bias_W_m2": 5.901165280066794,
+              "MAE_W_m2": 9.20283511713266,
+              "RMSE_W_m2": 14.920559074163881,
+              "relative_energy_bias_pct": 10.89212930992169
+            },
+            "free_float_to_logged_end": {
+              "n": 168,
+              "measured_kWh_m2": 14.04847497,
+              "model_kWh_m2": 14.223295659287047,
+              "bias_W_m2": 1.0405993409943268,
+              "MAE_W_m2": 9.168963555204872,
+              "RMSE_W_m2": 17.246888057190414,
+              "relative_energy_bias_pct": 1.2444104407088314
+            },
+            "post_logged_end": {
+              "n": 96,
+              "measured_kWh_m2": 2.105878882,
+              "model_kWh_m2": 2.5125684740671885,
+              "bias_W_m2": 4.236349917366548,
+              "MAE_W_m2": 4.65043829288738,
+              "RMSE_W_m2": 7.78073935162675,
+              "relative_energy_bias_pct": 19.312107431408705
+            }
+          },
+          "hay": {
+            "all": {
+              "n": 984,
+              "measured_kWh_m2": 88.34247161100001,
+              "model_kWh_m2": 90.10860547722079,
+              "bias_W_m2": 1.794851490061773,
+              "MAE_W_m2": 10.154831401231606,
+              "RMSE_W_m2": 18.904697466614557,
+              "relative_energy_bias_pct": 1.9991900090792498
+            },
+            "daylight": {
+              "n": 566,
+              "measured_kWh_m2": 88.070085483,
+              "model_kWh_m2": 90.04154713684079,
+              "bias_W_m2": 3.4831477983052728,
+              "MAE_W_m2": 17.291556429879684,
+              "RMSE_W_m2": 24.921549617887088,
+              "relative_energy_bias_pct": 2.23851452286978
+            },
+            "before_logged_end": {
+              "n": 888,
+              "measured_kWh_m2": 86.236592729,
+              "model_kWh_m2": 87.59450956131309,
+              "bias_W_m2": 1.5291856219741977,
+              "MAE_W_m2": 10.748180834295274,
+              "RMSE_W_m2": 19.729183025032587,
+              "relative_energy_bias_pct": 1.5746410999566798
+            },
+            "initialization": {
+              "n": 48,
+              "measured_kWh_m2": 8.254035308,
+              "model_kWh_m2": 7.685421272462378,
+              "bias_W_m2": -11.84612574036713,
+              "MAE_W_m2": 14.537730459427811,
+              "RMSE_W_m2": 25.224155406740252,
+              "relative_energy_bias_pct": -6.8889217736506225
+            },
+            "constant_30": {
+              "n": 168,
+              "measured_kWh_m2": 16.320801024999998,
+              "model_kWh_m2": 16.797553366204763,
+              "bias_W_m2": 2.8378115547902554,
+              "MAE_W_m2": 9.175636243673148,
+              "RMSE_W_m2": 15.31138589931087,
+              "relative_energy_bias_pct": 2.9211332242484893
+            },
+            "ROLBS": {
+              "n": 360,
+              "measured_kWh_m2": 39.811613119,
+              "model_kWh_m2": 40.35022136576264,
+              "bias_W_m2": 1.4961340187851149,
+              "MAE_W_m2": 11.631319748578123,
+              "RMSE_W_m2": 21.94565710846291,
+              "relative_energy_bias_pct": 1.3528922959054674
+            },
+            "reinitialization": {
+              "n": 144,
+              "measured_kWh_m2": 7.801668307,
+              "model_kWh_m2": 8.613057732761352,
+              "bias_W_m2": 5.634648790009389,
+              "MAE_W_m2": 9.383496681989559,
+              "RMSE_W_m2": 15.659069331523785,
+              "relative_energy_bias_pct": 10.400204082418341
+            },
+            "free_float_to_logged_end": {
+              "n": 168,
+              "measured_kWh_m2": 14.04847497,
+              "model_kWh_m2": 14.148255824121954,
+              "bias_W_m2": 0.5939336554878194,
+              "MAE_W_m2": 10.51528570339261,
+              "RMSE_W_m2": 19.974633996372702,
+              "relative_energy_bias_pct": 0.7102611090173986
+            },
+            "post_logged_end": {
+              "n": 96,
+              "measured_kWh_m2": 2.105878882,
+              "model_kWh_m2": 2.514095915907697,
+              "bias_W_m2": 4.252260769871842,
+              "MAE_W_m2": 4.666349145392675,
+              "RMSE_W_m2": 7.921276942032194,
+              "relative_energy_bias_pct": 19.38463970539484
+            }
+          }
+        },
+        "s": {
+          "iso": {
+            "all": {
+              "n": 984,
+              "measured_kWh_m2": 119.84494384999999,
+              "model_kWh_m2": 116.26686169597909,
+              "bias_W_m2": -3.636262351647281,
+              "MAE_W_m2": 9.77636177336272,
+              "RMSE_W_m2": 17.564679769649292,
+              "relative_energy_bias_pct": -2.98559291620956
+            },
+            "daylight": {
+              "n": 566,
+              "measured_kWh_m2": 119.648744273,
+              "model_kWh_m2": 116.19980335559907,
+              "bias_W_m2": -6.0935351897542835,
+              "MAE_W_m2": 16.768175911146496,
+              "RMSE_W_m2": 23.15735352054305,
+              "relative_energy_bias_pct": -2.8825550475745483
+            },
+            "before_logged_end": {
+              "n": 888,
+              "measured_kWh_m2": 117.709737622,
+              "model_kWh_m2": 113.6194247411047,
+              "bias_W_m2": -4.6062081992064305,
+              "MAE_W_m2": 10.215809839937535,
+              "RMSE_W_m2": 18.1985063738185,
+              "relative_energy_bias_pct": -3.474914619239478
+            },
+            "initialization": {
+              "n": 48,
+              "measured_kWh_m2": 9.882978382,
+              "model_kWh_m2": 9.30471846804887,
+              "bias_W_m2": -12.047081540648541,
+              "MAE_W_m2": 12.062080171690207,
+              "RMSE_W_m2": 19.3983883919667,
+              "relative_energy_bias_pct": -5.851069299153002
+            },
+            "constant_30": {
+              "n": 168,
+              "measured_kWh_m2": 19.978963970000002,
+              "model_kWh_m2": 19.319317000235458,
+              "bias_W_m2": -3.926470058122277,
+              "MAE_W_m2": 10.60057727355315,
+              "RMSE_W_m2": 18.651927035254797,
+              "relative_energy_bias_pct": -3.301707589818245
+            },
+            "ROLBS": {
+              "n": 360,
+              "measured_kWh_m2": 51.885613923,
+              "model_kWh_m2": 49.92550620867428,
+              "bias_W_m2": -5.4447436509047895,
+              "MAE_W_m2": 9.87599722347039,
+              "RMSE_W_m2": 17.815209468259045,
+              "relative_energy_bias_pct": -3.7777479461543817
+            },
+            "reinitialization": {
+              "n": 144,
+              "measured_kWh_m2": 10.899806045,
+              "model_kWh_m2": 11.225558965328228,
+              "bias_W_m2": 2.2621730578349157,
+              "MAE_W_m2": 8.549606080147193,
+              "RMSE_W_m2": 14.376421191100658,
+              "relative_energy_bias_pct": 2.988612081566887
+            },
+            "free_float_to_logged_end": {
+              "n": 168,
+              "measured_kWh_m2": 25.062375302,
+              "model_kWh_m2": 23.84432409881786,
+              "bias_W_m2": -7.250304780846079,
+              "MAE_W_m2": 11.459881140928191,
+              "RMSE_W_m2": 20.925714201634918,
+              "relative_energy_bias_pct": -4.860078857269924
+            },
+            "post_logged_end": {
+              "n": 96,
+              "measured_kWh_m2": 2.135206228,
+              "model_kWh_m2": 2.6474369548743857,
+              "bias_W_m2": 5.33573673827485,
+              "MAE_W_m2": 5.711467157545684,
+              "RMSE_W_m2": 9.941938002983182,
+              "relative_energy_bias_pct": 23.98975425217735
+            }
+          },
+          "hay": {
+            "all": {
+              "n": 984,
+              "measured_kWh_m2": 119.84494384999999,
+              "model_kWh_m2": 120.19544135962225,
+              "bias_W_m2": 0.35619665612016954,
+              "MAE_W_m2": 7.660429259592881,
+              "RMSE_W_m2": 13.772638614370761,
+              "relative_energy_bias_pct": 0.2924591546064184
+            },
+            "daylight": {
+              "n": 566,
+              "measured_kWh_m2": 119.648744273,
+              "model_kWh_m2": 120.12838301924225,
+              "bias_W_m2": 0.8474182795799413,
+              "MAE_W_m2": 13.089593590387624,
+              "RMSE_W_m2": 18.1568445320596,
+              "relative_energy_bias_pct": 0.4008723611405944
+            },
+            "before_logged_end": {
+              "n": 888,
+              "measured_kWh_m2": 117.709737622,
+              "model_kWh_m2": 117.51796812209771,
+              "bias_W_m2": -0.2159566440341169,
+              "MAE_W_m2": 7.837303222595554,
+              "RMSE_W_m2": 14.07181708168224,
+              "relative_energy_bias_pct": -0.16291727751371185
+            },
+            "initialization": {
+              "n": 48,
+              "measured_kWh_m2": 9.882978382,
+              "model_kWh_m2": 9.409731995157284,
+              "bias_W_m2": -9.859299725889954,
+              "MAE_W_m2": 10.425367163946298,
+              "RMSE_W_m2": 18.88767221971352,
+              "relative_energy_bias_pct": -4.788499666301485
+            },
+            "constant_30": {
+              "n": 168,
+              "measured_kWh_m2": 19.978963970000002,
+              "model_kWh_m2": 19.795827460022757,
+              "bias_W_m2": -1.0900982736740636,
+              "MAE_W_m2": 8.981121504866989,
+              "RMSE_W_m2": 15.572421902605715,
+              "relative_energy_bias_pct": -0.9166466802394594
+            },
+            "ROLBS": {
+              "n": 360,
+              "measured_kWh_m2": 51.885613923,
+              "model_kWh_m2": 51.36590775372849,
+              "bias_W_m2": -1.44362824797642,
+              "MAE_W_m2": 7.902799287927231,
+              "RMSE_W_m2": 13.99010239535587,
+              "relative_energy_bias_pct": -1.0016382769273438
+            },
+            "reinitialization": {
+              "n": 144,
+              "measured_kWh_m2": 10.899806045,
+              "model_kWh_m2": 11.755921878089923,
+              "bias_W_m2": 5.945248840902243,
+              "MAE_W_m2": 7.376963999299867,
+              "RMSE_W_m2": 13.087923899517508,
+              "relative_energy_bias_pct": 7.854413459794029
+            },
+            "free_float_to_logged_end": {
+              "n": 168,
+              "measured_kWh_m2": 25.062375302,
+              "model_kWh_m2": 25.190579035099255,
+              "bias_W_m2": 0.7631174589241232,
+              "MAE_W_m2": 6.208265865623758,
+              "RMSE_W_m2": 11.661877774787236,
+              "relative_energy_bias_pct": 0.5115386373175168
+            },
+            "post_logged_end": {
+              "n": 96,
+              "measured_kWh_m2": 2.135206228,
+              "model_kWh_m2": 2.6774732375245427,
+              "bias_W_m2": 5.6486146825473185,
+              "MAE_W_m2": 6.024345101818152,
+              "RMSE_W_m2": 10.6126718974574,
+              "relative_energy_bias_pct": 25.396470018377194
+            }
+          }
+        },
+        "w": {
+          "iso": {
+            "all": {
+              "n": 984,
+              "measured_kWh_m2": 90.017789284,
+              "model_kWh_m2": 89.97005335231873,
+              "bias_W_m2": -0.04851212569234487,
+              "MAE_W_m2": 10.21332417500549,
+              "RMSE_W_m2": 19.49176000820226,
+              "relative_energy_bias_pct": -0.05302944235906943
+            },
+            "daylight": {
+              "n": 566,
+              "measured_kWh_m2": 89.757161182,
+              "model_kWh_m2": 89.90299501193874,
+              "bias_W_m2": 0.2576569433546513,
+              "MAE_W_m2": 17.41400553578693,
+              "RMSE_W_m2": 25.696392858940886,
+              "relative_energy_bias_pct": 0.1624759829948569
+            },
+            "before_logged_end": {
+              "n": 888,
+              "measured_kWh_m2": 87.906384883,
+              "model_kWh_m2": 87.47905961639601,
+              "bias_W_m2": -0.4812221470765577,
+              "MAE_W_m2": 10.84194692566744,
+              "RMSE_W_m2": 20.382454305329244,
+              "relative_energy_bias_pct": -0.4861140259296712
+            },
+            "initialization": {
+              "n": 48,
+              "measured_kWh_m2": 8.461109828000001,
+              "model_kWh_m2": 7.968433948258831,
+              "bias_W_m2": -10.264080827941026,
+              "MAE_W_m2": 17.3174375128622,
+              "RMSE_W_m2": 32.13811460441641,
+              "relative_energy_bias_pct": -5.822828089416561
+            },
+            "constant_30": {
+              "n": 168,
+              "measured_kWh_m2": 15.706449284000001,
+              "model_kWh_m2": 16.163930190088884,
+              "bias_W_m2": 2.723100631481442,
+              "MAE_W_m2": 11.462651672038712,
+              "RMSE_W_m2": 20.531156235456102,
+              "relative_energy_bias_pct": 2.9126946378320744
+            },
+            "ROLBS": {
+              "n": 360,
+              "measured_kWh_m2": 38.174004824,
+              "model_kWh_m2": 37.748801661131694,
+              "bias_W_m2": -1.1811198968564054,
+              "MAE_W_m2": 11.158807443544204,
+              "RMSE_W_m2": 20.750726661937307,
+              "relative_energy_bias_pct": -1.1138552657199348
+            },
+            "reinitialization": {
+              "n": 144,
+              "measured_kWh_m2": 8.312487947,
+              "model_kWh_m2": 9.024360379620484,
+              "bias_W_m2": 4.943558559864476,
+              "MAE_W_m2": 7.530038087151983,
+              "RMSE_W_m2": 12.160842936296959,
+              "relative_energy_bias_pct": 8.563891306181098
+            },
+            "free_float_to_logged_end": {
+              "n": 168,
+              "measured_kWh_m2": 17.252333,
+              "model_kWh_m2": 16.573533437296128,
+              "bias_W_m2": -4.040473587523065,
+              "MAE_W_m2": 10.530894191946421,
+              "RMSE_W_m2": 20.732384929712822,
+              "relative_energy_bias_pct": -3.934537796736679
+            },
+            "post_logged_end": {
+              "n": 96,
+              "measured_kWh_m2": 2.111404401,
+              "model_kWh_m2": 2.490993735922716,
+              "bias_W_m2": 3.9540555721116237,
+              "MAE_W_m2": 4.398563731382457,
+              "RMSE_W_m2": 7.169948170743422,
+              "relative_energy_bias_pct": 17.978049810966358
+            }
+          },
+          "hay": {
+            "all": {
+              "n": 984,
+              "measured_kWh_m2": 90.017789284,
+              "model_kWh_m2": 90.12787320152626,
+              "bias_W_m2": 0.11187389992505323,
+              "MAE_W_m2": 9.050252738839967,
+              "RMSE_W_m2": 15.92285408142209,
+              "relative_energy_bias_pct": 0.12229129197890552
+            },
+            "daylight": {
+              "n": 566,
+              "measured_kWh_m2": 89.757161182,
+              "model_kWh_m2": 90.06081486114626,
+              "bias_W_m2": 0.5364905991983258,
+              "MAE_W_m2": 15.391987349944394,
+              "RMSE_W_m2": 20.98978565625018,
+              "relative_energy_bias_pct": 0.3383057966043911
+            },
+            "before_logged_end": {
+              "n": 888,
+              "measured_kWh_m2": 87.906384883,
+              "model_kWh_m2": 87.6415910156272,
+              "bias_W_m2": -0.29819129208648626,
+              "MAE_W_m2": 9.558443836519677,
+              "RMSE_W_m2": 16.595549312729304,
+              "relative_energy_bias_pct": -0.30122256503350714
+            },
+            "initialization": {
+              "n": 48,
+              "measured_kWh_m2": 8.461109828000001,
+              "model_kWh_m2": 8.103678798384188,
+              "bias_W_m2": -7.446479783662746,
+              "MAE_W_m2": 11.728275592755418,
+              "RMSE_W_m2": 17.4724334349652,
+              "relative_energy_bias_pct": -4.224398889528418
+            },
+            "constant_30": {
+              "n": 168,
+              "measured_kWh_m2": 15.706449284000001,
+              "model_kWh_m2": 15.886832908681443,
+              "bias_W_m2": 1.073712051675256,
+              "MAE_W_m2": 9.79935499131972,
+              "RMSE_W_m2": 16.485728978845586,
+              "relative_energy_bias_pct": 1.148468513919298
+            },
+            "ROLBS": {
+              "n": 360,
+              "measured_kWh_m2": 38.174004824,
+              "model_kWh_m2": 37.74366354025025,
+              "bias_W_m2": -1.1953924548604187,
+              "MAE_W_m2": 9.783235598854482,
+              "RMSE_W_m2": 15.650647909335149,
+              "relative_energy_bias_pct": -1.1273150033218289
+            },
+            "reinitialization": {
+              "n": 144,
+              "measured_kWh_m2": 8.312487947,
+              "model_kWh_m2": 8.991608330927429,
+              "bias_W_m2": 4.716113777273808,
+              "MAE_W_m2": 7.313075530692127,
+              "RMSE_W_m2": 12.727287267281802,
+              "relative_energy_bias_pct": 8.169881126534744
+            },
+            "free_float_to_logged_end": {
+              "n": 168,
+              "measured_kWh_m2": 17.252333,
+              "model_kWh_m2": 16.91580743738389,
+              "bias_W_m2": -2.0031283489054084,
+              "MAE_W_m2": 10.140485522787035,
+              "RMSE_W_m2": 20.80927705827434,
+              "relative_energy_bias_pct": -1.9506090139583365
+            },
+            "post_logged_end": {
+              "n": 96,
+              "measured_kWh_m2": 2.111404401,
+              "model_kWh_m2": 2.4862821858990523,
+              "bias_W_m2": 3.9049769260317935,
+              "MAE_W_m2": 4.349485085302627,
+              "RMSE_W_m2": 7.154981784623042,
+              "relative_energy_bias_pct": 17.754902126826256
+            }
+          }
+        }
+      },
+      "albedo_energy_delta_kWh_m2_per_vertical_face": {
+        "0.17": -4.37150794617,
+        "0.45": 16.02886246929
+      }
+    }
+  }
+}

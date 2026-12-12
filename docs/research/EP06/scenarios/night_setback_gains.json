@@ -1,0 +1,19 @@
+{
+  "dt_s": 3600,
+  "ground_C": 10.0,
+  "ach": 0.6,
+  "density_kg_m3": 1.2,
+  "cp_J_kgK": 1005.0,
+  "gain_W_m2": 2.0,
+  "day_C": 20.0,
+  "night_C": 17.0,
+  "night_start_hour": 22,
+  "night_end_hour": 6,
+  "method": "exact",
+  "ventilation_forcing": "hourly_held",
+  "initialization": "periodic",
+  "initial_outdoor_C": 0.0,
+  "max_cycles": 6,
+  "closure_tolerance_K": 0.001,
+  "total_capacity_W": null
+}

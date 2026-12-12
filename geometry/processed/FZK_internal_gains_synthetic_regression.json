@@ -1,0 +1,726 @@
+{
+  "status": "synthetic_regression",
+  "input_sha256": {
+    "bim": "eae806f3cdd47c014f434bae4565694321acc9740ba998b6759c82b48b5b2f5a",
+    "transmission": "0244b97fd5ccc349cfb19aaeb47d9fbf03558adaba53b14bcd77d57943e9583a",
+    "materials": "bfb87d1189853fac5902fabe573ea7a4a002b4828b086c6633c0c072046077eb"
+  },
+  "baseline_sha256": "16622d9ab182f6878c2247cb5f71adb0fd41b5754c32044d1e47c9b924930d31",
+  "weather": {
+    "source": "synthetic constant zero C"
+  },
+  "net_floor_area_m2": 173.3424370823,
+  "parser_tests": 6,
+  "assumptions": {
+    "model": "matched_U/lightweight_cast/N16",
+    "ach": 0.6,
+    "ground_C": 10,
+    "gain_W_m2": [
+      0,
+      2,
+      4
+    ],
+    "gain_schedule": "constant every hour; sensible convective to zone air",
+    "controller": "unlimited endpoint heating, no cooling",
+    "exceedance": "volume-weighted positive endpoint temperature above 26 C times one hour; not comfort compliance",
+    "omissions": "solar, radiant gain split, actual occupancy, heat recovery, thermal bridges, unresolved boundaries, humidity, ground dynamics; no electricity or fuel prediction"
+  },
+  "cases": {
+    "constant_20/0W_m2": {
+      "heating_kWh": 42715.702025203864,
+      "internal_gains_kWh": 0.0,
+      "volume_weighted_endpoint_exceedance_26C_Kh": 0.0,
+      "peak_interval_W": 4876.221692375781,
+      "net_heat_out_kWh": {
+        "fabric": 22583.017964723524,
+        "ground_proxy": 3552.551423999691,
+        "ventilation": 16580.132636489107
+      },
+      "storage_change_kWh": 3.336951342035449e-12,
+      "annual_energy_residual_J": 0.030426025390625,
+      "max_interval_residual_J": 2.0042061805725098e-06,
+      "max_endpoint_deficit_K": 3.552713678800501e-15,
+      "warmup_cycles_including_reported_year": 1,
+      "max_year_end_start_difference_K": 6.130207452770264e-12,
+      "monthly": [
+        {
+          "month": 1,
+          "heating_kWh": 3627.9089391273264,
+          "internal_gains_kWh": 0.0,
+          "fabric_net_out_kWh": 1918.0097449489965,
+          "ground_proxy_net_out_kWh": 301.72354559997945,
+          "ventilation_net_out_kWh": 1408.1756485786543
+        },
+        {
+          "month": 2,
+          "heating_kWh": 3276.8209772762802,
+          "internal_gains_kWh": 0.0,
+          "fabric_net_out_kWh": 1732.3958986636173,
+          "ground_proxy_net_out_kWh": 272.52449279998,
+          "ventilation_net_out_kWh": 1271.90058581298
+        },
+        {
+          "month": 3,
+          "heating_kWh": 3627.9089391273237,
+          "internal_gains_kWh": 0.0,
+          "fabric_net_out_kWh": 1918.0097449489986,
+          "ground_proxy_net_out_kWh": 301.7235455999774,
+          "ventilation_net_out_kWh": 1408.1756485786543
+        },
+        {
+          "month": 4,
+          "heating_kWh": 3510.8796185103092,
+          "internal_gains_kWh": 0.0,
+          "fabric_net_out_kWh": 1856.1384628538715,
+          "ground_proxy_net_out_kWh": 291.9905279999782,
+          "ventilation_net_out_kWh": 1362.7506276567628
+        },
+        {
+          "month": 5,
+          "heating_kWh": 3627.9089391273237,
+          "internal_gains_kWh": 0.0,
+          "fabric_net_out_kWh": 1918.0097449489986,
+          "ground_proxy_net_out_kWh": 301.7235455999774,
+          "ventilation_net_out_kWh": 1408.1756485786543
+        },
+        {
+          "month": 6,
+          "heating_kWh": 3510.8796185103092,
+          "internal_gains_kWh": 0.0,
+          "fabric_net_out_kWh": 1856.1384628538715,
+          "ground_proxy_net_out_kWh": 291.9905279999782,
+          "ventilation_net_out_kWh": 1362.7506276567628
+        },
+        {
+          "month": 7,
+          "heating_kWh": 3627.9089391273237,
+          "internal_gains_kWh": 0.0,
+          "fabric_net_out_kWh": 1918.0097449489986,
+          "ground_proxy_net_out_kWh": 301.7235455999774,
+          "ventilation_net_out_kWh": 1408.1756485786543
+        },
+        {
+          "month": 8,
+          "heating_kWh": 3627.9089391273237,
+          "internal_gains_kWh": 0.0,
+          "fabric_net_out_kWh": 1918.0097449489986,
+          "ground_proxy_net_out_kWh": 301.7235455999774,
+          "ventilation_net_out_kWh": 1408.1756485786543
+        },
+        {
+          "month": 9,
+          "heating_kWh": 3510.8796185103092,
+          "internal_gains_kWh": 0.0,
+          "fabric_net_out_kWh": 1856.1384628538715,
+          "ground_proxy_net_out_kWh": 291.9905279999782,
+          "ventilation_net_out_kWh": 1362.7506276567628
+        },
+        {
+          "month": 10,
+          "heating_kWh": 3627.9089391273237,
+          "internal_gains_kWh": 0.0,
+          "fabric_net_out_kWh": 1918.0097449489986,
+          "ground_proxy_net_out_kWh": 301.7235455999774,
+          "ventilation_net_out_kWh": 1408.1756485786543
+        },
+        {
+          "month": 11,
+          "heating_kWh": 3510.8796185103092,
+          "internal_gains_kWh": 0.0,
+          "fabric_net_out_kWh": 1856.1384628538715,
+          "ground_proxy_net_out_kWh": 291.9905279999782,
+          "ventilation_net_out_kWh": 1362.7506276567628
+        },
+        {
+          "month": 12,
+          "heating_kWh": 3627.9089391273237,
+          "internal_gains_kWh": 0.0,
+          "fabric_net_out_kWh": 1918.0097449489986,
+          "ground_proxy_net_out_kWh": 301.7235455999774,
+          "ventilation_net_out_kWh": 1408.1756485786543
+        }
+      ],
+      "zero_gains_baseline_error_kWh": 0.0
+    },
+    "constant_20/2W_m2": {
+      "heating_kWh": 39678.742527529306,
+      "internal_gains_kWh": 3036.9594976818958,
+      "volume_weighted_endpoint_exceedance_26C_Kh": 0.0,
+      "peak_interval_W": 4529.536818211179,
+      "net_heat_out_kWh": {
+        "fabric": 22583.017964723524,
+        "ground_proxy": 3552.551423999691,
+        "ventilation": 16580.132636489107
+      },
+      "storage_change_kWh": 3.5041357148962728e-12,
+      "annual_energy_residual_J": 0.0040187835693359375,
+      "max_interval_residual_J": 2.01445072889328e-06,
+      "max_endpoint_deficit_K": 0.0,
+      "warmup_cycles_including_reported_year": 1,
+      "max_year_end_start_difference_K": 6.130207452770264e-12,
+      "monthly": [
+        {
+          "month": 1,
+          "heating_kWh": 3369.9753927488414,
+          "internal_gains_kWh": 257.93354637845977,
+          "fabric_net_out_kWh": 1918.0097449489965,
+          "ground_proxy_net_out_kWh": 301.72354559997945,
+          "ventilation_net_out_kWh": 1408.1756485786543
+        },
+        {
+          "month": 2,
+          "heating_kWh": 3043.8487418376594,
+          "internal_gains_kWh": 232.97223543860895,
+          "fabric_net_out_kWh": 1732.3958986636173,
+          "ground_proxy_net_out_kWh": 272.5244927999808,
+          "ventilation_net_out_kWh": 1271.90058581298
+        },
+        {
+          "month": 3,
+          "heating_kWh": 3369.975392748838,
+          "internal_gains_kWh": 257.93354637845977,
+          "fabric_net_out_kWh": 1918.0097449489986,
+          "ground_proxy_net_out_kWh": 301.7235455999782,
+          "ventilation_net_out_kWh": 1408.1756485786543
+        },
+        {
+          "month": 4,
+          "heating_kWh": 3261.2665091117783,
+          "internal_gains_kWh": 249.6131093985095,
+          "fabric_net_out_kWh": 1856.1384628538715,
+          "ground_proxy_net_out_kWh": 291.990527999979,
+          "ventilation_net_out_kWh": 1362.7506276567628
+        },
+        {
+          "month": 5,
+          "heating_kWh": 3369.975392748838,
+          "internal_gains_kWh": 257.93354637845977,
+          "fabric_net_out_kWh": 1918.0097449489986,
+          "ground_proxy_net_out_kWh": 301.7235455999782,
+          "ventilation_net_out_kWh": 1408.1756485786543
+        },
+        {
+          "month": 6,
+          "heating_kWh": 3261.2665091117783,
+          "internal_gains_kWh": 249.6131093985095,
+          "fabric_net_out_kWh": 1856.1384628538715,
+          "ground_proxy_net_out_kWh": 291.990527999979,
+          "ventilation_net_out_kWh": 1362.7506276567628
+        },
+        {
+          "month": 7,
+          "heating_kWh": 3369.975392748838,
+          "internal_gains_kWh": 257.93354637845977,
+          "fabric_net_out_kWh": 1918.0097449489986,
+          "ground_proxy_net_out_kWh": 301.7235455999782,
+          "ventilation_net_out_kWh": 1408.1756485786543
+        },
+        {
+          "month": 8,
+          "heating_kWh": 3369.975392748838,
+          "internal_gains_kWh": 257.93354637845977,
+          "fabric_net_out_kWh": 1918.0097449489986,
+          "ground_proxy_net_out_kWh": 301.7235455999782,
+          "ventilation_net_out_kWh": 1408.1756485786543
+        },
+        {
+          "month": 9,
+          "heating_kWh": 3261.2665091117783,
+          "internal_gains_kWh": 249.6131093985095,
+          "fabric_net_out_kWh": 1856.1384628538715,
+          "ground_proxy_net_out_kWh": 291.990527999979,
+          "ventilation_net_out_kWh": 1362.7506276567628
+        },
+        {
+          "month": 10,
+          "heating_kWh": 3369.975392748838,
+          "internal_gains_kWh": 257.93354637845977,
+          "fabric_net_out_kWh": 1918.0097449489986,
+          "ground_proxy_net_out_kWh": 301.7235455999782,
+          "ventilation_net_out_kWh": 1408.1756485786543
+        },
+        {
+          "month": 11,
+          "heating_kWh": 3261.2665091117783,
+          "internal_gains_kWh": 249.6131093985095,
+          "fabric_net_out_kWh": 1856.1384628538715,
+          "ground_proxy_net_out_kWh": 291.990527999979,
+          "ventilation_net_out_kWh": 1362.7506276567628
+        },
+        {
+          "month": 12,
+          "heating_kWh": 3369.975392748838,
+          "internal_gains_kWh": 257.93354637845977,
+          "fabric_net_out_kWh": 1918.0097449489986,
+          "ground_proxy_net_out_kWh": 301.7235455999782,
+          "ventilation_net_out_kWh": 1408.1756485786543
+        }
+      ],
+      "heating_reduction_kWh": 3036.9594976745575
+    },
+    "constant_20/4W_m2": {
+      "heating_kWh": 36641.78302984326,
+      "internal_gains_kWh": 6073.9189953637915,
+      "volume_weighted_endpoint_exceedance_26C_Kh": 0.0,
+      "peak_interval_W": 4182.85194404658,
+      "net_heat_out_kWh": {
+        "fabric": 22583.017964723524,
+        "ground_proxy": 3552.551423999691,
+        "ventilation": 16580.132636489107
+      },
+      "storage_change_kWh": 3.676199915658641e-12,
+      "annual_energy_residual_J": 0.018962860107421875,
+      "max_interval_residual_J": 2.0079314708709717e-06,
+      "max_endpoint_deficit_K": 0.0,
+      "warmup_cycles_including_reported_year": 1,
+      "max_year_end_start_difference_K": 5.9969806898152456e-12,
+      "monthly": [
+        {
+          "month": 1,
+          "heating_kWh": 3112.041846370357,
+          "internal_gains_kWh": 515.8670927569195,
+          "fabric_net_out_kWh": 1918.0097449489965,
+          "ground_proxy_net_out_kWh": 301.7235455999795,
+          "ventilation_net_out_kWh": 1408.1756485786543
+        },
+        {
+          "month": 2,
+          "heating_kWh": 2810.8765063990395,
+          "internal_gains_kWh": 465.9444708772179,
+          "fabric_net_out_kWh": 1732.3958986636173,
+          "ground_proxy_net_out_kWh": 272.52449279998086,
+          "ventilation_net_out_kWh": 1271.90058581298
+        },
+        {
+          "month": 3,
+          "heating_kWh": 3112.041846370353,
+          "internal_gains_kWh": 515.8670927569195,
+          "fabric_net_out_kWh": 1918.0097449489986,
+          "ground_proxy_net_out_kWh": 301.72354559997825,
+          "ventilation_net_out_kWh": 1408.1756485786543
+        },
+        {
+          "month": 4,
+          "heating_kWh": 3011.6533997132487,
+          "internal_gains_kWh": 499.226218797019,
+          "fabric_net_out_kWh": 1856.1384628538715,
+          "ground_proxy_net_out_kWh": 291.99052799997907,
+          "ventilation_net_out_kWh": 1362.7506276567628
+        },
+        {
+          "month": 5,
+          "heating_kWh": 3112.041846370353,
+          "internal_gains_kWh": 515.8670927569195,
+          "fabric_net_out_kWh": 1918.0097449489986,
+          "ground_proxy_net_out_kWh": 301.72354559997825,
+          "ventilation_net_out_kWh": 1408.1756485786543
+        },
+        {
+          "month": 6,
+          "heating_kWh": 3011.6533997132487,
+          "internal_gains_kWh": 499.226218797019,
+          "fabric_net_out_kWh": 1856.1384628538715,
+          "ground_proxy_net_out_kWh": 291.99052799997907,
+          "ventilation_net_out_kWh": 1362.7506276567628
+        },
+        {
+          "month": 7,
+          "heating_kWh": 3112.041846370353,
+          "internal_gains_kWh": 515.8670927569195,
+          "fabric_net_out_kWh": 1918.0097449489986,
+          "ground_proxy_net_out_kWh": 301.72354559997825,
+          "ventilation_net_out_kWh": 1408.1756485786543
+        },
+        {
+          "month": 8,
+          "heating_kWh": 3112.041846370353,
+          "internal_gains_kWh": 515.8670927569195,
+          "fabric_net_out_kWh": 1918.0097449489986,
+          "ground_proxy_net_out_kWh": 301.72354559997825,
+          "ventilation_net_out_kWh": 1408.1756485786543
+        },
+        {
+          "month": 9,
+          "heating_kWh": 3011.6533997132487,
+          "internal_gains_kWh": 499.226218797019,
+          "fabric_net_out_kWh": 1856.1384628538715,
+          "ground_proxy_net_out_kWh": 291.99052799997907,
+          "ventilation_net_out_kWh": 1362.7506276567628
+        },
+        {
+          "month": 10,
+          "heating_kWh": 3112.041846370353,
+          "internal_gains_kWh": 515.8670927569195,
+          "fabric_net_out_kWh": 1918.0097449489986,
+          "ground_proxy_net_out_kWh": 301.72354559997825,
+          "ventilation_net_out_kWh": 1408.1756485786543
+        },
+        {
+          "month": 11,
+          "heating_kWh": 3011.6533997132487,
+          "internal_gains_kWh": 499.226218797019,
+          "fabric_net_out_kWh": 1856.1384628538715,
+          "ground_proxy_net_out_kWh": 291.99052799997907,
+          "ventilation_net_out_kWh": 1362.7506276567628
+        },
+        {
+          "month": 12,
+          "heating_kWh": 3112.041846370353,
+          "internal_gains_kWh": 515.8670927569195,
+          "fabric_net_out_kWh": 1918.0097449489986,
+          "ground_proxy_net_out_kWh": 301.72354559997825,
+          "ventilation_net_out_kWh": 1408.1756485786543
+        }
+      ],
+      "heating_reduction_kWh": 6073.918995360604
+    },
+    "night_setback_17/0W_m2": {
+      "heating_kWh": 40532.200269242145,
+      "internal_gains_kWh": 0.0,
+      "volume_weighted_endpoint_exceedance_26C_Kh": 0.0,
+      "peak_interval_W": 9051.893629028029,
+      "net_heat_out_kWh": {
+        "fabric": 21499.308714255705,
+        "ground_proxy": 3234.7811470211177,
+        "ventilation": 15798.110407971295
+      },
+      "storage_change_kWh": 0.0,
+      "annual_energy_residual_J": 0.021484375,
+      "max_interval_residual_J": 2.030283212661743e-06,
+      "max_endpoint_deficit_K": 0.0,
+      "warmup_cycles_including_reported_year": 2,
+      "max_year_end_start_difference_K": 0.0,
+      "monthly": [
+        {
+          "month": 1,
+          "heating_kWh": 3442.4608447850123,
+          "internal_gains_kWh": 0.0,
+          "fabric_net_out_kWh": 1825.9686853203193,
+          "ground_proxy_net_out_kWh": 274.73483714424646,
+          "ventilation_net_out_kWh": 1341.7573223208453
+        },
+        {
+          "month": 2,
+          "heating_kWh": 3109.3194727090427,
+          "internal_gains_kWh": 0.0,
+          "fabric_net_out_kWh": 1649.2620383538365,
+          "ground_proxy_net_out_kWh": 248.14759483996454,
+          "ventilation_net_out_kWh": 1211.9098395156013
+        },
+        {
+          "month": 3,
+          "heating_kWh": 3442.4608447850123,
+          "internal_gains_kWh": 0.0,
+          "fabric_net_out_kWh": 1825.9686853203193,
+          "ground_proxy_net_out_kWh": 274.73483714424646,
+          "ventilation_net_out_kWh": 1341.7573223208453
+        },
+        {
+          "month": 4,
+          "heating_kWh": 3331.413720759689,
+          "internal_gains_kWh": 0.0,
+          "fabric_net_out_kWh": 1767.066469664825,
+          "ground_proxy_net_out_kWh": 265.87242304281915,
+          "ventilation_net_out_kWh": 1298.4748280524307
+        },
+        {
+          "month": 5,
+          "heating_kWh": 3442.4608447850123,
+          "internal_gains_kWh": 0.0,
+          "fabric_net_out_kWh": 1825.9686853203193,
+          "ground_proxy_net_out_kWh": 274.73483714424646,
+          "ventilation_net_out_kWh": 1341.7573223208453
+        },
+        {
+          "month": 6,
+          "heating_kWh": 3331.413720759689,
+          "internal_gains_kWh": 0.0,
+          "fabric_net_out_kWh": 1767.066469664825,
+          "ground_proxy_net_out_kWh": 265.87242304281915,
+          "ventilation_net_out_kWh": 1298.4748280524307
+        },
+        {
+          "month": 7,
+          "heating_kWh": 3442.4608447850123,
+          "internal_gains_kWh": 0.0,
+          "fabric_net_out_kWh": 1825.9686853203193,
+          "ground_proxy_net_out_kWh": 274.73483714424646,
+          "ventilation_net_out_kWh": 1341.7573223208453
+        },
+        {
+          "month": 8,
+          "heating_kWh": 3442.4608447850123,
+          "internal_gains_kWh": 0.0,
+          "fabric_net_out_kWh": 1825.9686853203193,
+          "ground_proxy_net_out_kWh": 274.73483714424646,
+          "ventilation_net_out_kWh": 1341.7573223208453
+        },
+        {
+          "month": 9,
+          "heating_kWh": 3331.413720759689,
+          "internal_gains_kWh": 0.0,
+          "fabric_net_out_kWh": 1767.066469664825,
+          "ground_proxy_net_out_kWh": 265.87242304281915,
+          "ventilation_net_out_kWh": 1298.4748280524307
+        },
+        {
+          "month": 10,
+          "heating_kWh": 3442.4608447850123,
+          "internal_gains_kWh": 0.0,
+          "fabric_net_out_kWh": 1825.9686853203193,
+          "ground_proxy_net_out_kWh": 274.73483714424646,
+          "ventilation_net_out_kWh": 1341.7573223208453
+        },
+        {
+          "month": 11,
+          "heating_kWh": 3331.413720759689,
+          "internal_gains_kWh": 0.0,
+          "fabric_net_out_kWh": 1767.066469664825,
+          "ground_proxy_net_out_kWh": 265.87242304281915,
+          "ventilation_net_out_kWh": 1298.4748280524307
+        },
+        {
+          "month": 12,
+          "heating_kWh": 3442.4608447850123,
+          "internal_gains_kWh": 0.0,
+          "fabric_net_out_kWh": 1825.9686853203193,
+          "ground_proxy_net_out_kWh": 274.73483714424646,
+          "ventilation_net_out_kWh": 1341.7573223208453
+        }
+      ],
+      "zero_gains_baseline_error_kWh": 0.0
+    },
+    "night_setback_17/2W_m2": {
+      "heating_kWh": 37520.917953497075,
+      "internal_gains_kWh": 3036.9594976818958,
+      "volume_weighted_endpoint_exceedance_26C_Kh": 0.0,
+      "peak_interval_W": 8608.499407286112,
+      "net_heat_out_kWh": {
+        "fabric": 21508.703640404518,
+        "ground_proxy": 3242.0049709123573,
+        "ventilation": 15807.168839867829
+      },
+      "storage_change_kWh": 0.0,
+      "annual_energy_residual_J": 0.020666122436523438,
+      "max_interval_residual_J": 2.0479783415794373e-06,
+      "max_endpoint_deficit_K": 0.0,
+      "warmup_cycles_including_reported_year": 2,
+      "max_year_end_start_difference_K": 0.0,
+      "monthly": [
+        {
+          "month": 1,
+          "heating_kWh": 3186.7081001601737,
+          "internal_gains_kWh": 257.93354637845977,
+          "fabric_net_out_kWh": 1826.7666105549297,
+          "ground_proxy_net_out_kWh": 275.34836739256406,
+          "ventilation_net_out_kWh": 1342.5266685915374
+        },
+        {
+          "month": 2,
+          "heating_kWh": 2878.316993693062,
+          "internal_gains_kWh": 232.97223543860895,
+          "fabric_net_out_kWh": 1649.9827450173561,
+          "ground_proxy_net_out_kWh": 248.70175119328374,
+          "ventilation_net_out_kWh": 1212.6047329213882
+        },
+        {
+          "month": 3,
+          "heating_kWh": 3186.7081001601737,
+          "internal_gains_kWh": 257.93354637845977,
+          "fabric_net_out_kWh": 1826.7666105549297,
+          "ground_proxy_net_out_kWh": 275.34836739256406,
+          "ventilation_net_out_kWh": 1342.5266685915374
+        },
+        {
+          "month": 4,
+          "heating_kWh": 3083.9110646711365,
+          "internal_gains_kWh": 249.6131093985095,
+          "fabric_net_out_kWh": 1767.8386553757384,
+          "ground_proxy_net_out_kWh": 266.46616199280396,
+          "ventilation_net_out_kWh": 1299.2193567014876
+        },
+        {
+          "month": 5,
+          "heating_kWh": 3186.7081001601737,
+          "internal_gains_kWh": 257.93354637845977,
+          "fabric_net_out_kWh": 1826.7666105549297,
+          "ground_proxy_net_out_kWh": 275.34836739256406,
+          "ventilation_net_out_kWh": 1342.5266685915374
+        },
+        {
+          "month": 6,
+          "heating_kWh": 3083.9110646711365,
+          "internal_gains_kWh": 249.6131093985095,
+          "fabric_net_out_kWh": 1767.8386553757384,
+          "ground_proxy_net_out_kWh": 266.46616199280396,
+          "ventilation_net_out_kWh": 1299.2193567014876
+        },
+        {
+          "month": 7,
+          "heating_kWh": 3186.7081001601737,
+          "internal_gains_kWh": 257.93354637845977,
+          "fabric_net_out_kWh": 1826.7666105549297,
+          "ground_proxy_net_out_kWh": 275.34836739256406,
+          "ventilation_net_out_kWh": 1342.5266685915374
+        },
+        {
+          "month": 8,
+          "heating_kWh": 3186.7081001601737,
+          "internal_gains_kWh": 257.93354637845977,
+          "fabric_net_out_kWh": 1826.7666105549297,
+          "ground_proxy_net_out_kWh": 275.34836739256406,
+          "ventilation_net_out_kWh": 1342.5266685915374
+        },
+        {
+          "month": 9,
+          "heating_kWh": 3083.9110646711365,
+          "internal_gains_kWh": 249.6131093985095,
+          "fabric_net_out_kWh": 1767.8386553757384,
+          "ground_proxy_net_out_kWh": 266.46616199280396,
+          "ventilation_net_out_kWh": 1299.2193567014876
+        },
+        {
+          "month": 10,
+          "heating_kWh": 3186.7081001601737,
+          "internal_gains_kWh": 257.93354637845977,
+          "fabric_net_out_kWh": 1826.7666105549297,
+          "ground_proxy_net_out_kWh": 275.34836739256406,
+          "ventilation_net_out_kWh": 1342.5266685915374
+        },
+        {
+          "month": 11,
+          "heating_kWh": 3083.9110646711365,
+          "internal_gains_kWh": 249.6131093985095,
+          "fabric_net_out_kWh": 1767.8386553757384,
+          "ground_proxy_net_out_kWh": 266.46616199280396,
+          "ventilation_net_out_kWh": 1299.2193567014876
+        },
+        {
+          "month": 12,
+          "heating_kWh": 3186.7081001601737,
+          "internal_gains_kWh": 257.93354637845977,
+          "fabric_net_out_kWh": 1826.7666105549297,
+          "ground_proxy_net_out_kWh": 275.34836739256406,
+          "ventilation_net_out_kWh": 1342.5266685915374
+        }
+      ],
+      "heating_reduction_kWh": 3011.2823157450694
+    },
+    "night_setback_17/4W_m2": {
+      "heating_kWh": 34514.089452526896,
+      "internal_gains_kWh": 6073.9189953637915,
+      "volume_weighted_endpoint_exceedance_26C_Kh": 0.0,
+      "peak_interval_W": 8160.974484236848,
+      "net_heat_out_kWh": {
+        "fabric": 21520.135523388723,
+        "ground_proxy": 3250.300024692772,
+        "ventilation": 15817.572899813053
+      },
+      "storage_change_kWh": 2.4924507086523774e-16,
+      "annual_energy_residual_J": 0.013912200927734375,
+      "max_interval_residual_J": 2.012588083744049e-06,
+      "max_endpoint_deficit_K": 3.552713678800501e-15,
+      "warmup_cycles_including_reported_year": 2,
+      "max_year_end_start_difference_K": 3.552713678800501e-15,
+      "monthly": [
+        {
+          "month": 1,
+          "heating_kWh": 2931.333624735159,
+          "internal_gains_kWh": 515.8670927569195,
+          "fabric_net_out_kWh": 1827.7375376029502,
+          "ground_proxy_net_out_kWh": 276.0528788095192,
+          "ventilation_net_out_kWh": 1343.4103010800086
+        },
+        {
+          "month": 2,
+          "heating_kWh": 2647.656177180143,
+          "internal_gains_kWh": 465.9444708772179,
+          "fabric_net_out_kWh": 1650.859711383308,
+          "ground_proxy_net_out_kWh": 249.33808408601737,
+          "ventilation_net_out_kWh": 1213.4028525883964
+        },
+        {
+          "month": 3,
+          "heating_kWh": 2931.333624735159,
+          "internal_gains_kWh": 515.8670927569195,
+          "fabric_net_out_kWh": 1827.7375376029502,
+          "ground_proxy_net_out_kWh": 276.0528788095192,
+          "ventilation_net_out_kWh": 1343.4103010800086
+        },
+        {
+          "month": 4,
+          "heating_kWh": 2836.7744755501535,
+          "internal_gains_kWh": 499.226218797019,
+          "fabric_net_out_kWh": 1768.778262196403,
+          "ground_proxy_net_out_kWh": 267.1479472350186,
+          "ventilation_net_out_kWh": 1300.0744849161379
+        },
+        {
+          "month": 5,
+          "heating_kWh": 2931.333624735159,
+          "internal_gains_kWh": 515.8670927569195,
+          "fabric_net_out_kWh": 1827.7375376029502,
+          "ground_proxy_net_out_kWh": 276.0528788095192,
+          "ventilation_net_out_kWh": 1343.4103010800086
+        },
+        {
+          "month": 6,
+          "heating_kWh": 2836.7744755501535,
+          "internal_gains_kWh": 499.226218797019,
+          "fabric_net_out_kWh": 1768.778262196403,
+          "ground_proxy_net_out_kWh": 267.1479472350186,
+          "ventilation_net_out_kWh": 1300.0744849161379
+        },
+        {
+          "month": 7,
+          "heating_kWh": 2931.333624735159,
+          "internal_gains_kWh": 515.8670927569195,
+          "fabric_net_out_kWh": 1827.7375376029502,
+          "ground_proxy_net_out_kWh": 276.0528788095192,
+          "ventilation_net_out_kWh": 1343.4103010800086
+        },
+        {
+          "month": 8,
+          "heating_kWh": 2931.333624735159,
+          "internal_gains_kWh": 515.8670927569195,
+          "fabric_net_out_kWh": 1827.7375376029502,
+          "ground_proxy_net_out_kWh": 276.0528788095192,
+          "ventilation_net_out_kWh": 1343.4103010800086
+        },
+        {
+          "month": 9,
+          "heating_kWh": 2836.7744755501535,
+          "internal_gains_kWh": 499.226218797019,
+          "fabric_net_out_kWh": 1768.778262196403,
+          "ground_proxy_net_out_kWh": 267.1479472350186,
+          "ventilation_net_out_kWh": 1300.0744849161379
+        },
+        {
+          "month": 10,
+          "heating_kWh": 2931.333624735159,
+          "internal_gains_kWh": 515.8670927569195,
+          "fabric_net_out_kWh": 1827.7375376029502,
+          "ground_proxy_net_out_kWh": 276.0528788095192,
+          "ventilation_net_out_kWh": 1343.4103010800086
+        },
+        {
+          "month": 11,
+          "heating_kWh": 2836.7744755501535,
+          "internal_gains_kWh": 499.226218797019,
+          "fabric_net_out_kWh": 1768.778262196403,
+          "ground_proxy_net_out_kWh": 267.1479472350186,
+          "ventilation_net_out_kWh": 1300.0744849161379
+        },
+        {
+          "month": 12,
+          "heating_kWh": 2931.333624735159,
+          "internal_gains_kWh": 515.8670927569195,
+          "fabric_net_out_kWh": 1827.7375376029502,
+          "ground_proxy_net_out_kWh": 276.0528788095192,
+          "ventilation_net_out_kWh": 1343.4103010800086
+        }
+      ],
+      "heating_reduction_kWh": 6018.110816715249
+    }
+  }
+}

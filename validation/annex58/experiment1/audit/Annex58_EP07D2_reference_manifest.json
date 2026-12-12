@@ -1,0 +1,3378 @@
+{
+  "status": "PASS_glazing_optics_and_controlled_blind_thermal_diagnostics_not_building_validation",
+  "source_doi": "10.15129/8a86bbbb-7be8-4a87-be76-0372985ea228",
+  "source_license": "CC BY 4.0",
+  "construction_sha256": "6bf0f5be550c75cfac60f242e1e202793dcab585a661dd04f30d3f0a8876317e",
+  "solar_manifest_sha256": "620a1b0249abe47e1537fd90c9b4d10408b24a69c76865692e9b0a78c2297689",
+  "assumptions": {
+    "diffuse": "isotropic angular quadrature of directional data, same sky/ground angular distribution on vertical surfaces; published hemispherical deficits retained in diagnostics",
+    "beam": "D1 beam-weighted effective AOI also used for circumsolar; not exact subinterval optical integration",
+    "measured": "nonnegative measured totals apportioned by reconstructed Hay component ratios, fallback to diffuse when model zero; no addition of measured plus model",
+    "blind": "opaque closed (alpha=.32); separate 5% effective open-area sensitivity, no multiple reflections; not a measured optical transmission",
+    "schedule": "Table 5 + Table 8; post logged end extrapolated, exploratory",
+    "thermal": "steady center-glass illustrative network, U=1.1, h_out=25, h_in=7.7, h_cavity varied 2/5/10 W/m2K, no frame, gap airflow, thermal mass or explicit longwave; SHGC diagnostic alternative only"
+  },
+  "optics": {
+    "NFRC": {
+      "integrated": {
+        "solar_transmission": 0.42737274112570384,
+        "solar_reflectance_front": 0.3473594336867066,
+        "outer_absorptance": 0.12319357301001345,
+        "inner_absorptance": 0.10163630782233583,
+        "SHGC": 0.49813939485038816
+      },
+      "published": {
+        "solar_transmission": 0.427,
+        "solar_reflectance_front": 0.338,
+        "outer_absorptance": 0.123,
+        "inner_absorptance": 0.102,
+        "SHGC": 0.497
+      },
+      "integrated_signed_residual": 0.00043794435524024955,
+      "published_signed_residual": 0.010000000000000009,
+      "refinement_max": 2.2742808442055562e-07,
+      "synthetic_groups": 11
+    },
+    "EN410": {
+      "integrated": {
+        "solar_transmission": 0.4533661702422932,
+        "solar_reflectance_front": 0.32474222957974436,
+        "outer_absorptance": 0.11726422211597265,
+        "inner_absorptance": 0.10407541514665304,
+        "SHGC": 0.5257450398984848
+      },
+      "published": {
+        "solar_transmission": 0.452,
+        "solar_reflectance_front": 0.315,
+        "outer_absorptance": 0.118,
+        "inner_absorptance": 0.104,
+        "SHGC": 0.525
+      },
+      "integrated_signed_residual": 0.0005519629153367678,
+      "published_signed_residual": 0.01100000000000001,
+      "refinement_max": 2.3399046983341165e-07,
+      "synthetic_groups": 11
+    }
+  },
+  "resolutions": {
+    "10": {
+      "source_rows": 5904,
+      "output_rows": 82656,
+      "file_sha256": "75f252ab9fdf2a7f15cb741cbd64df25ccd581e58ca15e279af9ea1b742a2b3a",
+      "measured_diffuse_fallback_face_intervals": 3628,
+      "measured_diffuse_fallback_kWh_m2_sum_faces": 0.17851038849999976,
+      "measured_negative_clip_kWh_m2_sum_faces": 0.0,
+      "max_signed_table_residual_abs_W": 3.845204591071872,
+      "max_explicit_closure_W": 9.094947017729282e-13,
+      "energy_kWh": {
+        "N2/NFRC/measured/opening_0": {
+          "all": {
+            "incident": 1268.4273137958494,
+            "transmitted": 173.74086231981238,
+            "glass_reflected": 137.4287854234172,
+            "outer_absorbed": 49.04261581148128,
+            "inner_absorbed": 40.36467528055279,
+            "blind_absorbed": 277.65718138998733,
+            "blind_reflected": 590.021510453724,
+            "table_residual": 0.1716831168406168,
+            "unshaded_path_SHGC_gain": 201.83928387016263,
+            "unshaded_path_SHGC_secondary": 28.098421550349645
+          },
+          "phases": {
+            "initialization": {
+              "incident": 107.80922100504345,
+              "transmitted": 15.89038099631779,
+              "glass_reflected": 12.297961675089821,
+              "outer_absorbed": 4.417976070942241,
+              "inner_absorbed": 3.6345608979043553,
+              "blind_absorbed": 22.89688466950187,
+              "blind_reflected": 48.65587992269149,
+              "table_residual": 0.015576772595816349,
+              "unshaded_path_SHGC_gain": 18.419351974935218,
+              "unshaded_path_SHGC_secondary": 2.5289709786174375
+            },
+            "constant_30": {
+              "incident": 217.90850884175816,
+              "transmitted": 31.476900820915365,
+              "glass_reflected": 25.343927152312997,
+              "outer_absorbed": 8.995213837544384,
+              "inner_absorbed": 7.413007592990831,
+              "blind_absorbed": 46.28726540614808,
+              "blind_reflected": 98.36043898806477,
+              "table_residual": 0.0317550437813358,
+              "unshaded_path_SHGC_gain": 36.63766440034068,
+              "unshaded_path_SHGC_secondary": 5.160763579425246
+            },
+            "ROLBS": {
+              "incident": 546.193079585071,
+              "transmitted": 74.4613955268629,
+              "glass_reflected": 58.08087990759098,
+              "outer_absorbed": 20.812049367454893,
+              "inner_absorbed": 17.112871726902455,
+              "blind_absorbed": 120.20900137960129,
+              "blind_reflected": 255.4441279316519,
+              "table_residual": 0.0727537450035892,
+              "unshaded_path_SHGC_gain": 86.37333777420699,
+              "unshaded_path_SHGC_secondary": 11.911942247343053
+            },
+            "reinitialization": {
+              "incident": 117.65645431542154,
+              "transmitted": 16.51823743687288,
+              "glass_reflected": 13.507879412970636,
+              "outer_absorbed": 4.7688512896205575,
+              "inner_absorbed": 3.93025039291765,
+              "blind_absorbed": 25.25267419014612,
+              "blind_reflected": 53.661932654060564,
+              "table_residual": 0.016628938833263603,
+              "unshaded_path_SHGC_gain": 19.254997981473156,
+              "unshaded_path_SHGC_secondary": 2.736760544600294
+            },
+            "free_float_to_logged_end": {
+              "incident": 252.6580026568853,
+              "transmitted": 30.800776025033976,
+              "glass_reflected": 24.467620592498623,
+              "outer_absorbed": 8.72531205524614,
+              "inner_absorbed": 7.182442473001612,
+              "blind_absorbed": 58.06450988798723,
+              "blind_reflected": 123.3870835119727,
+              "table_residual": 0.03025811114470678,
+              "unshaded_path_SHGC_gain": 35.80075126493343,
+              "unshaded_path_SHGC_secondary": 4.999975239899481
+            },
+            "post_logged_end": {
+              "incident": 26.202047391641564,
+              "transmitted": 4.593171513809664,
+              "glass_reflected": 3.7305166829546645,
+              "outer_absorbed": 1.3232131906726972,
+              "inner_absorbed": 1.091542196836064,
+              "blind_absorbed": 4.946845856603723,
+              "blind_reflected": 10.512047445282937,
+              "table_residual": 0.004710505481907775,
+              "unshaded_path_SHGC_gain": 5.35318047427341,
+              "unshaded_path_SHGC_secondary": 0.7600089604637388
+            }
+          },
+          "south": {
+            "incident": 867.6786918437241,
+            "transmitted": 0.0,
+            "glass_reflected": 0.0,
+            "outer_absorbed": 0.0,
+            "inner_absorbed": 0.0,
+            "blind_absorbed": 277.65718138998733,
+            "blind_reflected": 590.021510453724,
+            "table_residual": 2.6478323419115315e-14,
+            "unshaded_path_SHGC_gain": 0.0,
+            "unshaded_path_SHGC_secondary": 0.0
+          }
+        },
+        "N2/NFRC/measured/opening_0.05": {
+          "all": {
+            "incident": 1268.4273137958494,
+            "transmitted": 191.51393542514143,
+            "glass_reflected": 152.9166630394845,
+            "outer_absorbed": 54.55689625636931,
+            "inner_absorbed": 44.95475282780574,
+            "blind_absorbed": 263.7743223204878,
+            "blind_reflected": 560.5204349310416,
+            "table_residual": 0.19030899548990066,
+            "unshaded_path_SHGC_gain": 222.81392136310507,
+            "unshaded_path_SHGC_secondary": 31.299985937964216
+          },
+          "phases": {
+            "initialization": {
+              "incident": 107.80922100504345,
+              "transmitted": 17.248580667344257,
+              "glass_reflected": 13.667005396810206,
+              "outer_absorbed": 4.879613594283747,
+              "inner_absorbed": 4.022714007314031,
+              "blind_absorbed": 21.752040436026803,
+              "blind_reflected": 46.22308592655688,
+              "table_residual": 0.016180976707500943,
+              "unshaded_path_SHGC_gain": 20.047777522679038,
+              "unshaded_path_SHGC_secondary": 2.7991968553348077
+            },
+            "constant_30": {
+              "incident": 217.90850884175816,
+              "transmitted": 34.386001927159086,
+              "glass_reflected": 27.976601299669337,
+              "outer_absorbed": 9.914775519103225,
+              "inner_absorbed": 8.18183137061956,
+              "blind_absorbed": 43.972902135840776,
+              "blind_reflected": 93.44241703866169,
+              "table_residual": 0.03397955070446723,
+              "unshaded_path_SHGC_gain": 40.082337645632435,
+              "unshaded_path_SHGC_secondary": 5.696335718473314
+            },
+            "ROLBS": {
+              "incident": 546.193079585071,
+              "transmitted": 82.04362149298565,
+              "glass_reflected": 64.87934389937324,
+              "outer_absorbed": 23.209687974878136,
+              "inner_absorbed": 19.10948911338607,
+              "blind_absorbed": 114.19855131062127,
+              "blind_reflected": 242.67192153506872,
+              "table_residual": 0.08046425875408093,
+              "unshaded_path_SHGC_gain": 95.34834995156137,
+              "unshaded_path_SHGC_secondary": 13.304728458574123
+            },
+            "reinitialization": {
+              "incident": 117.65645431542154,
+              "transmitted": 18.210970204548893,
+              "glass_reflected": 14.8545442200412,
+              "outer_absorbed": 5.263692427735405,
+              "inner_absorbed": 4.339540034088568,
+              "blind_absorbed": 23.990040480638854,
+              "blind_reflected": 50.97883602135749,
+              "table_residual": 0.018830927011247948,
+              "unshaded_path_SHGC_gain": 21.23337166715484,
+              "unshaded_path_SHGC_secondary": 3.022401462606018
+            },
+            "free_float_to_logged_end": {
+              "incident": 252.6580026568853,
+              "transmitted": 34.70059701016835,
+              "glass_reflected": 27.541481945708096,
+              "outer_absorbed": 9.870368773827026,
+              "inner_absorbed": 8.13076072742536,
+              "blind_absorbed": 55.16128439358791,
+              "blind_reflected": 117.21772933637408,
+              "table_residual": 0.03578046979443588,
+              "unshaded_path_SHGC_gain": 40.36296324318761,
+              "unshaded_path_SHGC_secondary": 5.662366233019486
+            },
+            "post_logged_end": {
+              "incident": 26.202047391641564,
+              "transmitted": 4.924164122934726,
+              "glass_reflected": 3.997686277882539,
+              "outer_absorbed": 1.4187579665415253,
+              "inner_absorbed": 1.1704175749723662,
+              "blind_absorbed": 4.699503563773554,
+              "blind_reflected": 9.9864450730188,
+              "table_residual": 0.005072812518169201,
+              "unshaded_path_SHGC_gain": 5.739121332890706,
+              "unshaded_path_SHGC_secondary": 0.8149572099559673
+            }
+          },
+          "south": {
+            "incident": 867.6786918437241,
+            "transmitted": 17.773073105328404,
+            "glass_reflected": 15.48787761606682,
+            "outer_absorbed": 5.514280444888107,
+            "inner_absorbed": 4.590077547253083,
+            "blind_absorbed": 263.7743223204878,
+            "blind_reflected": 560.5204349310416,
+            "table_residual": 0.01862587864930889,
+            "unshaded_path_SHGC_gain": 20.974637492942865,
+            "unshaded_path_SHGC_secondary": 3.2015643876144164
+          }
+        },
+        "N2/NFRC/hay/opening_0": {
+          "all": {
+            "incident": 1268.9872733146308,
+            "transmitted": 172.86216919318522,
+            "glass_reflected": 135.87413065675133,
+            "outer_absorbed": 48.64206696789895,
+            "inner_absorbed": 40.02584238794093,
+            "blind_absorbed": 278.85234295331867,
+            "blind_reflected": 592.5612287758014,
+            "table_residual": 0.16949237972518955,
+            "unshaded_path_SHGC_gain": 200.72465917621784,
+            "unshaded_path_SHGC_secondary": 27.862489983033022
+          },
+          "phases": {
+            "initialization": {
+              "incident": 101.69884515711006,
+              "transmitted": 14.700946147136477,
+              "glass_reflected": 11.334870211962919,
+              "outer_absorbed": 4.083294299643316,
+              "inner_absorbed": 3.3595786358202795,
+              "blind_absorbed": 21.82583638046907,
+              "blind_reflected": 46.37990230849675,
+              "table_residual": 0.014417173581325047,
+              "unshaded_path_SHGC_gain": 17.03862104056905,
+              "unshaded_path_SHGC_secondary": 2.337674893432549
+            },
+            "constant_30": {
+              "incident": 217.77509861141806,
+              "transmitted": 31.953184296742293,
+              "glass_reflected": 25.606551294499752,
+              "outer_absorbed": 9.110400147117241,
+              "inner_absorbed": 7.506334090275104,
+              "blind_absorbed": 45.94131672987939,
+              "blind_reflected": 97.62529805099405,
+              "table_residual": 0.032014001910419664,
+              "unshaded_path_SHGC_gain": 37.17887408135729,
+              "unshaded_path_SHGC_secondary": 5.225689784615187
+            },
+            "ROLBS": {
+              "incident": 539.6953900518524,
+              "transmitted": 73.18069048612888,
+              "glass_reflected": 56.711612071471116,
+              "outer_absorbed": 20.388517131110135,
+              "inner_absorbed": 16.76076981727819,
+              "blind_absorbed": 119.22647430288636,
+              "blind_reflected": 253.35625789363317,
+              "table_residual": 0.07106834934530869,
+              "unshaded_path_SHGC_gain": 84.84749982855395,
+              "unshaded_path_SHGC_secondary": 11.666809342425665
+            },
+            "reinitialization": {
+              "incident": 126.89001380555646,
+              "transmitted": 17.779844559627556,
+              "glass_reflected": 14.408174333570138,
+              "outer_absorbed": 5.105402379845556,
+              "inner_absorbed": 4.205360251347563,
+              "blind_absorbed": 27.319560036602557,
+              "blind_reflected": 58.054065077780365,
+              "table_residual": 0.017607166782651413,
+              "unshaded_path_SHGC_gain": 20.708127470813842,
+              "unshaded_path_SHGC_secondary": 2.928282911186351
+            },
+            "free_float_to_logged_end": {
+              "incident": 250.83387783128543,
+              "transmitted": 29.806862618167884,
+              "glass_reflected": 23.414382004861892,
+              "outer_absorbed": 8.392129475684387,
+              "inner_absorbed": 6.905645786598177,
+              "blind_absorbed": 58.331522402490116,
+              "blind_reflected": 123.9544851052913,
+              "table_residual": 0.028850438191788303,
+              "unshaded_path_SHGC_gain": 34.61398166745157,
+              "unshaded_path_SHGC_secondary": 4.807119049283651
+            },
+            "post_logged_end": {
+              "incident": 32.09404785739788,
+              "transmitted": 5.440641085381315,
+              "glass_reflected": 4.398540740386184,
+              "outer_absorbed": 1.562323534497999,
+              "inner_absorbed": 1.2881538066210299,
+              "blind_absorbed": 6.207633100991232,
+              "blind_reflected": 13.191220339606378,
+              "table_residual": 0.0055352499136964595,
+              "unshaded_path_SHGC_gain": 6.337555087470849,
+              "unshaded_path_SHGC_secondary": 0.8969140020895214
+            }
+          },
+          "south": {
+            "incident": 871.4135717291203,
+            "transmitted": 0.0,
+            "glass_reflected": 0.0,
+            "outer_absorbed": 0.0,
+            "inner_absorbed": 0.0,
+            "blind_absorbed": 278.85234295331867,
+            "blind_reflected": 592.5612287758014,
+            "table_residual": 2.922864747547894e-14,
+            "unshaded_path_SHGC_gain": 0.0,
+            "unshaded_path_SHGC_secondary": 0.0
+          }
+        },
+        "N2/NFRC/hay/opening_0.05": {
+          "all": {
+            "incident": 1268.9872733146308,
+            "transmitted": 190.7924110416424,
+            "glass_reflected": 151.34495942662772,
+            "outer_absorbed": 54.181196325500714,
+            "inner_absorbed": 44.6374172465401,
+            "blind_absorbed": 264.90972580565165,
+            "blind_reflected": 562.9331673370102,
+            "table_residual": 0.1883961316481277,
+            "unshaded_path_SHGC_gain": 221.87148855186138,
+            "unshaded_path_SHGC_secondary": 31.0790775102201
+          },
+          "phases": {
+            "initialization": {
+              "incident": 101.69884515711006,
+              "transmitted": 16.003257000399454,
+              "glass_reflected": 12.629485983723644,
+              "outer_absorbed": 4.5245199798486535,
+              "inner_absorbed": 3.7311498645429917,
+              "blind_absorbed": 20.734544561445606,
+              "blind_reflected": 44.06090719307193,
+              "table_residual": 0.014980574077865957,
+              "unshaded_path_SHGC_gain": 18.59961728997112,
+              "unshaded_path_SHGC_secondary": 2.596360289571613
+            },
+            "constant_30": {
+              "incident": 217.77509861141806,
+              "transmitted": 34.85467020144019,
+              "glass_reflected": 28.20431267983522,
+              "outer_absorbed": 10.023544143462923,
+              "inner_absorbed": 8.270041299027591,
+              "blind_absorbed": 43.64425089338561,
+              "blind_reflected": 92.74403314844456,
+              "table_residual": 0.03424624582268632,
+              "unshaded_path_SHGC_gain": 40.612369148976065,
+              "unshaded_path_SHGC_secondary": 5.757698947536069
+            },
+            "ROLBS": {
+              "incident": 539.6953900518524,
+              "transmitted": 80.73941516932645,
+              "glass_reflected": 63.41158629418088,
+              "outer_absorbed": 22.768483032836567,
+              "inner_absorbed": 18.743513789926013,
+              "blind_absorbed": 113.26515058774133,
+              "blind_reflected": 240.6884449989509,
+              "table_residual": 0.078796178888828,
+              "unshaded_path_SHGC_gain": 93.7893665936246,
+              "unshaded_path_SHGC_secondary": 13.049951424297731
+            },
+            "reinitialization": {
+              "incident": 126.89001380555646,
+              "transmitted": 19.611117313840634,
+              "glass_reflected": 15.865685366589886,
+              "outer_absorbed": 5.640443632247433,
+              "inner_absorbed": 4.647855952200023,
+              "blind_absorbed": 25.9535820347725,
+              "blind_reflected": 55.151361823891364,
+              "table_residual": 0.01996768201472128,
+              "unshaded_path_SHGC_gain": 22.848185876439096,
+              "unshaded_path_SHGC_secondary": 3.2370685625986035
+            },
+            "free_float_to_logged_end": {
+              "incident": 250.83387783128543,
+              "transmitted": 33.72802478083753,
+              "glass_reflected": 26.49999572070205,
+              "outer_absorbed": 9.541999790526676,
+              "inner_absorbed": 7.857734952518209,
+              "blind_absorbed": 55.41494628236551,
+              "blind_reflected": 117.75676085002667,
+              "table_residual": 0.03441545430886049,
+              "unshaded_path_SHGC_gain": 39.20016340983504,
+              "unshaded_path_SHGC_secondary": 5.472138628997796
+            },
+            "post_logged_end": {
+              "incident": 32.09404785739788,
+              "transmitted": 5.855926575795895,
+              "glass_reflected": 4.7338933815964435,
+              "outer_absorbed": 1.682205746578352,
+              "inner_absorbed": 1.387121388324249,
+              "blind_absorbed": 5.897251445941675,
+              "blind_reflected": 12.531659322626082,
+              "table_residual": 0.005989996535161823,
+              "unshaded_path_SHGC_gain": 6.821786233014016,
+              "unshaded_path_SHGC_secondary": 0.9658596572181174
+            }
+          },
+          "south": {
+            "incident": 871.4135717291203,
+            "transmitted": 17.93024184845625,
+            "glass_reflected": 15.470828769876068,
+            "outer_absorbed": 5.539129357601949,
+            "inner_absorbed": 4.611574858598843,
+            "blind_absorbed": 264.90972580565165,
+            "blind_reflected": 562.9331673370102,
+            "table_residual": 0.01890375192296331,
+            "unshaded_path_SHGC_gain": 21.146829375643282,
+            "unshaded_path_SHGC_secondary": 3.2165875271870377
+          }
+        },
+        "N2/EN410/measured/opening_0": {
+          "all": {
+            "incident": 1268.4273137958494,
+            "transmitted": 184.29441775118963,
+            "glass_reflected": 128.23128880008395,
+            "outer_absorbed": 46.70757785004531,
+            "inner_absorbed": 41.30219983206982,
+            "blind_absorbed": 277.65718138998733,
+            "blind_reflected": 590.021510453724,
+            "table_residual": 0.2131377187180659,
+            "unshaded_path_SHGC_gain": 213.02273610182067,
+            "unshaded_path_SHGC_secondary": 28.728318350632183
+          },
+          "phases": {
+            "initialization": {
+              "incident": 107.80922100504345,
+              "transmitted": 16.8543721987116,
+              "glass_reflected": 11.45639561566339,
+              "outer_absorbed": 4.208963125002682,
+              "inner_absorbed": 3.716897629200562,
+              "blind_absorbed": 22.89688466950187,
+              "blind_reflected": 48.65587992269149,
+              "table_residual": 0.019827844271785654,
+              "unshaded_path_SHGC_gain": 19.440804920779808,
+              "unshaded_path_SHGC_secondary": 2.5864327220682255
+            },
+            "constant_30": {
+              "incident": 217.90850884175816,
+              "transmitted": 33.39031050049654,
+              "glass_reflected": 23.678356388251796,
+              "outer_absorbed": 8.564007421742913,
+              "inner_absorbed": 7.588298206367045,
+              "blind_absorbed": 46.28726540614808,
+              "blind_reflected": 98.36043898806477,
+              "table_residual": 0.03983193068662391,
+              "unshaded_path_SHGC_gain": 38.668101770776445,
+              "unshaded_path_SHGC_secondary": 5.2777912702798355
+            },
+            "ROLBS": {
+              "incident": 546.193079585071,
+              "transmitted": 78.98224158431489,
+              "glass_reflected": 54.137717093700466,
+              "outer_absorbed": 19.82669966259448,
+              "inner_absorbed": 17.504662838104032,
+              "blind_absorbed": 120.20900137960129,
+              "blind_reflected": 255.4441279316519,
+              "table_residual": 0.08862909510128784,
+              "unshaded_path_SHGC_gain": 91.1582854513269,
+              "unshaded_path_SHGC_secondary": 12.176043867011764
+            },
+            "reinitialization": {
+              "incident": 117.65645431542154,
+              "transmitted": 17.522892261161836,
+              "glass_reflected": 12.634446021126728,
+              "outer_absorbed": 4.539316917344307,
+              "inner_absorbed": 4.024295993362172,
+              "blind_absorbed": 25.25267419014612,
+              "blind_reflected": 53.661932654060564,
+              "table_residual": 0.020896278220042027,
+              "unshaded_path_SHGC_gain": 20.32135761477968,
+              "unshaded_path_SHGC_secondary": 2.7984653536179143
+            },
+            "free_float_to_logged_end": {
+              "incident": 252.6580026568853,
+              "transmitted": 32.67207472747877,
+              "glass_reflected": 22.836935489992303,
+              "outer_absorbed": 8.30904732033852,
+              "inner_absorbed": 7.350331524196668,
+              "blind_absorbed": 58.06450988798723,
+              "blind_reflected": 123.3870835119727,
+              "table_residual": 0.038020194918691914,
+              "unshaded_path_SHGC_gain": 37.78434139210593,
+              "unshaded_path_SHGC_secondary": 5.112266664627187
+            },
+            "post_logged_end": {
+              "incident": 26.202047391641564,
+              "transmitted": 4.8725264790247405,
+              "glass_reflected": 3.4874381913489225,
+              "outer_absorbed": 1.2595434030225587,
+              "inner_absorbed": 1.11771364083915,
+              "blind_absorbed": 4.946845856603723,
+              "blind_reflected": 10.512047445282937,
+              "table_residual": 0.0059323755196387246,
+              "unshaded_path_SHGC_gain": 5.6498449520518275,
+              "unshaded_path_SHGC_secondary": 0.7773184730270694
+            }
+          },
+          "south": {
+            "incident": 867.6786918437241,
+            "transmitted": 0.0,
+            "glass_reflected": 0.0,
+            "outer_absorbed": 0.0,
+            "inner_absorbed": 0.0,
+            "blind_absorbed": 277.65718138998733,
+            "blind_reflected": 590.021510453724,
+            "table_residual": 2.6478323419115315e-14,
+            "unshaded_path_SHGC_gain": 0.0,
+            "unshaded_path_SHGC_secondary": 0.0
+          }
+        },
+        "N2/EN410/measured/opening_0.05": {
+          "all": {
+            "incident": 1268.4273137958494,
+            "transmitted": 203.15515703896065,
+            "glass_reflected": 142.78030216188233,
+            "outer_absorbed": 51.94800558706971,
+            "inner_absorbed": 46.01337393513456,
+            "blind_absorbed": 263.7743223204878,
+            "blind_reflected": 560.5204349310416,
+            "table_residual": 0.23571782124589902,
+            "unshaded_path_SHGC_gain": 235.15499265449387,
+            "unshaded_path_SHGC_secondary": 31.999835615536355
+          },
+          "phases": {
+            "initialization": {
+              "incident": 107.80922100504345,
+              "transmitted": 18.29579356307293,
+              "glass_reflected": 12.753626669519853,
+              "outer_absorbed": 4.647047401640796,
+              "inner_absorbed": 4.116768341915337,
+              "blind_absorbed": 21.752040436026803,
+              "blind_reflected": 46.22308592655688,
+              "table_residual": 0.02085866631076691,
+              "unshaded_path_SHGC_gain": 21.159205878259705,
+              "unshaded_path_SHGC_secondary": 2.8634123151867747
+            },
+            "constant_30": {
+              "incident": 217.90850884175816,
+              "transmitted": 36.477238556341185,
+              "glass_reflected": 26.157031223453064,
+              "outer_absorbed": 9.437731373258096,
+              "inner_absorbed": 8.378319861100744,
+              "blind_absorbed": 43.972902135840776,
+              "blind_reflected": 93.44241703866169,
+              "table_residual": 0.04286865310247742,
+              "unshaded_path_SHGC_gain": 42.30315499857445,
+              "unshaded_path_SHGC_secondary": 5.825916442233183
+            },
+            "ROLBS": {
+              "incident": 546.193079585071,
+              "transmitted": 87.02819626914925,
+              "glass_reflected": 60.53664194688161,
+              "outer_absorbed": 22.105031949735586,
+              "inner_absorbed": 19.554659437790406,
+              "blind_absorbed": 114.19855131062127,
+              "blind_reflected": 242.67192153506872,
+              "table_residual": 0.09807713582089106,
+              "unshaded_path_SHGC_gain": 100.6277137093555,
+              "unshaded_path_SHGC_secondary": 13.59951744020588
+            },
+            "reinitialization": {
+              "incident": 117.65645431542154,
+              "transmitted": 19.319173369611246,
+              "glass_reflected": 13.891524836029316,
+              "outer_absorbed": 5.009990395450244,
+              "inner_absorbed": 4.4435145886942,
+              "blind_absorbed": 23.990040480638854,
+              "blind_reflected": 50.97883602135749,
+              "table_residual": 0.023374623640362968,
+              "unshaded_path_SHGC_gain": 22.409112113409847,
+              "unshaded_path_SHGC_secondary": 3.0899387437986574
+            },
+            "free_float_to_logged_end": {
+              "incident": 252.6580026568853,
+              "transmitted": 36.81107225383101,
+              "glass_reflected": 25.704392311138548,
+              "outer_absorbed": 9.397734281323572,
+              "inner_absorbed": 8.321627909839796,
+              "blind_absorbed": 55.16128439358791,
+              "blind_reflected": 117.21772933637408,
+              "table_residual": 0.044162170790133876,
+              "unshaded_path_SHGC_gain": 42.59863681171798,
+              "unshaded_path_SHGC_secondary": 5.787564557887144
+            },
+            "post_logged_end": {
+              "incident": 26.202047391641564,
+              "transmitted": 5.2236830269530925,
+              "glass_reflected": 3.7370851748595975,
+              "outer_absorbed": 1.3504701856617005,
+              "inner_absorbed": 1.198483795793684,
+              "blind_absorbed": 4.699503563773554,
+              "blind_reflected": 9.9864450730188,
+              "table_residual": 0.006376571581268434,
+              "unshaded_path_SHGC_gain": 6.057169143177525,
+              "unshaded_path_SHGC_secondary": 0.8334861162244127
+            }
+          },
+          "south": {
+            "incident": 867.6786918437241,
+            "transmitted": 18.86073928777027,
+            "glass_reflected": 14.549013361798588,
+            "outer_absorbed": 5.240427737024571,
+            "inner_absorbed": 4.711174103064487,
+            "blind_absorbed": 263.7743223204878,
+            "blind_reflected": 560.5204349310416,
+            "table_residual": 0.02258010252785697,
+            "unshaded_path_SHGC_gain": 22.132256552674257,
+            "unshaded_path_SHGC_secondary": 3.271517264904058
+          }
+        },
+        "N2/EN410/hay/opening_0": {
+          "all": {
+            "incident": 1268.9872733146308,
+            "transmitted": 183.3610462723731,
+            "glass_reflected": 126.72151542645858,
+            "outer_absorbed": 46.329649331532934,
+            "inner_absorbed": 40.95115326940406,
+            "blind_absorbed": 278.85234295331867,
+            "blind_reflected": 592.5612287758014,
+            "table_residual": 0.21033728572938304,
+            "unshaded_path_SHGC_gain": 211.84516664508766,
+            "unshaded_path_SHGC_secondary": 28.484120372715633
+          },
+          "phases": {
+            "initialization": {
+              "incident": 101.69884515711006,
+              "transmitted": 15.592810231203957,
+              "glass_reflected": 10.556207668445966,
+              "outer_absorbed": 3.89020807694101,
+              "inner_absorbed": 3.435608274984131,
+              "blind_absorbed": 21.82583638046907,
+              "blind_reflected": 46.37990230849675,
+              "table_residual": 0.01827221656925001,
+              "unshaded_path_SHGC_gain": 17.983472724562212,
+              "unshaded_path_SHGC_secondary": 2.3906624933582687
+            },
+            "constant_30": {
+              "incident": 217.77509861141806,
+              "transmitted": 33.8953232087417,
+              "glass_reflected": 23.91570881671375,
+              "outer_absorbed": 8.674237918924428,
+              "inner_absorbed": 7.683197015918268,
+              "blind_absorbed": 45.94131672987939,
+              "blind_reflected": 97.62529805099405,
+              "table_residual": 0.04001687024664158,
+              "unshaded_path_SHGC_gain": 39.23908339638321,
+              "unshaded_path_SHGC_secondary": 5.3437601876414025
+            },
+            "ROLBS": {
+              "incident": 539.6953900518524,
+              "transmitted": 77.62325208757645,
+              "glass_reflected": 52.835673284607545,
+              "outer_absorbed": 19.42478474545035,
+              "inner_absorbed": 17.142603862667976,
+              "blind_absorbed": 119.22647430288636,
+              "blind_reflected": 253.35625789363317,
+              "table_residual": 0.0863438750310452,
+              "unshaded_path_SHGC_gain": 89.54749302588513,
+              "unshaded_path_SHGC_secondary": 11.924240938308406
+            },
+            "reinitialization": {
+              "incident": 126.89001380555646,
+              "transmitted": 18.860928497939053,
+              "glass_reflected": 13.467678800042679,
+              "outer_absorbed": 4.8602902595111575,
+              "inner_absorbed": 4.305239951058743,
+              "blind_absorbed": 27.319560036602557,
+              "blind_reflected": 58.054065077780365,
+              "table_residual": 0.02225118262183873,
+              "unshaded_path_SHGC_gain": 21.854772651992004,
+              "unshaded_path_SHGC_secondary": 2.993844154052834
+            },
+            "free_float_to_logged_end": {
+              "incident": 250.83387783128543,
+              "transmitted": 31.6172366214891,
+              "glass_reflected": 21.835687053180063,
+              "outer_absorbed": 7.992871528352582,
+              "inner_absorbed": 7.065608069633902,
+              "blind_absorbed": 58.331522402490116,
+              "blind_reflected": 123.9544851052913,
+              "table_residual": 0.03646705084856199,
+              "unshaded_path_SHGC_gain": 36.53161843370252,
+              "unshaded_path_SHGC_secondary": 4.914381812213362
+            },
+            "post_logged_end": {
+              "incident": 32.09404785739788,
+              "transmitted": 5.77149562542424,
+              "glass_reflected": 4.110559803469062,
+              "outer_absorbed": 1.4872568023538626,
+              "inner_absorbed": 1.318896095140999,
+              "blind_absorbed": 6.207633100991232,
+              "blind_reflected": 13.191220339606378,
+              "table_residual": 0.006986090412047594,
+              "unshaded_path_SHGC_gain": 6.688726412565702,
+              "unshaded_path_SHGC_secondary": 0.9172307871414174
+            }
+          },
+          "south": {
+            "incident": 871.4135717291203,
+            "transmitted": 0.0,
+            "glass_reflected": 0.0,
+            "outer_absorbed": 0.0,
+            "inner_absorbed": 0.0,
+            "blind_absorbed": 278.85234295331867,
+            "blind_reflected": 592.5612287758014,
+            "table_residual": 2.922864747547894e-14,
+            "unshaded_path_SHGC_gain": 0.0,
+            "unshaded_path_SHGC_secondary": 0.0
+          }
+        },
+        "N2/EN410/hay/opening_0.05": {
+          "all": {
+            "incident": 1268.9872733146308,
+            "transmitted": 202.3884939801507,
+            "glass_reflected": 141.24475552775692,
+            "outer_absorbed": 51.59403692164737,
+            "inner_absorbed": 45.68383947225227,
+            "blind_absorbed": 264.90972580565165,
+            "blind_reflected": 562.9331673370102,
+            "table_residual": 0.233254270147256,
+            "unshaded_path_SHGC_gain": 234.15924092297521,
+            "unshaded_path_SHGC_secondary": 31.770746942826786
+          },
+          "phases": {
+            "initialization": {
+              "incident": 101.69884515711006,
+              "transmitted": 16.974935194793833,
+              "glass_reflected": 11.78187703212607,
+              "outer_absorbed": 4.308929545087104,
+              "inner_absorbed": 3.8183983313394387,
+              "blind_absorbed": 20.734544561445606,
+              "blind_reflected": 44.06090719307193,
+              "table_residual": 0.019253299246143923,
+              "unshaded_path_SHGC_gain": 19.630726848453527,
+              "unshaded_path_SHGC_secondary": 2.655791653659698
+            },
+            "constant_30": {
+              "incident": 217.77509861141806,
+              "transmitted": 36.97415797525907,
+              "glass_reflected": 26.359793482969376,
+              "outer_absorbed": 9.541921037142346,
+              "inner_absorbed": 8.467875950086878,
+              "blind_absorbed": 43.64425089338561,
+              "blind_reflected": 92.74403314844456,
+              "table_residual": 0.043066124130726,
+              "unshaded_path_SHGC_gain": 42.862359546759045,
+              "unshaded_path_SHGC_secondary": 5.888201571499974
+            },
+            "ROLBS": {
+              "incident": 539.6953900518524,
+              "transmitted": 85.64425733497878,
+              "glass_reflected": 59.137115518133434,
+              "outer_absorbed": 21.686462918592554,
+              "inner_absorbed": 19.17813987921194,
+              "blind_absorbed": 113.26515058774133,
+              "blind_reflected": 240.6884449989509,
+              "table_residual": 0.09581881424256355,
+              "unshaded_path_SHGC_gain": 98.98198530803685,
+              "unshaded_path_SHGC_secondary": 13.337727973056744
+            },
+            "reinitialization": {
+              "incident": 126.89001380555646,
+              "transmitted": 20.80419057657302,
+              "glass_reflected": 14.828278118258615,
+              "outer_absorbed": 5.36922042431361,
+              "inner_absorbed": 4.758459237165949,
+              "blind_absorbed": 25.9535820347725,
+              "blind_reflected": 55.151361823891364,
+              "table_residual": 0.024921590581469442,
+              "unshaded_path_SHGC_gain": 24.11315577601651,
+              "unshaded_path_SHGC_secondary": 3.3089651994433043
+            },
+            "free_float_to_logged_end": {
+              "incident": 250.83387783128543,
+              "transmitted": 35.7788723627263,
+              "glass_reflected": 24.713764042465296,
+              "outer_absorbed": 9.086158613538782,
+              "inner_absorbed": 8.040724796219683,
+              "blind_absorbed": 55.41494628236551,
+              "blind_reflected": 117.75676085002667,
+              "table_residual": 0.04265088394320496,
+              "unshaded_path_SHGC_gain": 41.37122669421755,
+              "unshaded_path_SHGC_secondary": 5.592354331491086
+            },
+            "post_logged_end": {
+              "incident": 32.09404785739788,
+              "transmitted": 6.212080535820279,
+              "glass_reflected": 4.4239273338045555,
+              "outer_absorbed": 1.6013443829735885,
+              "inner_absorbed": 1.4202412782285276,
+              "blind_absorbed": 5.897251445941675,
+              "blind_reflected": 12.531659322626082,
+              "table_residual": 0.0075435580031468965,
+              "unshaded_path_SHGC_gain": 7.199786749496546,
+              "unshaded_path_SHGC_secondary": 0.9877062136762035
+            }
+          },
+          "south": {
+            "incident": 871.4135717291203,
+            "transmitted": 19.02744770777733,
+            "glass_reflected": 14.523240101297935,
+            "outer_absorbed": 5.2643875901146115,
+            "inner_absorbed": 4.732686202848415,
+            "blind_absorbed": 264.90972580565165,
+            "blind_reflected": 562.9331673370102,
+            "table_residual": 0.022916984417898648,
+            "unshaded_path_SHGC_gain": 22.314074277888583,
+            "unshaded_path_SHGC_secondary": 3.286626570111263
+          }
+        },
+        "O5/NFRC/measured/opening_0": {
+          "all": {
+            "incident": 1268.4273137958494,
+            "transmitted": 468.1836756523331,
+            "glass_reflected": 392.8721671689349,
+            "outer_absorbed": 140.1986514801153,
+            "inner_absorbed": 116.2173712140022,
+            "blind_absorbed": 48.14955885964803,
+            "blind_reflected": 102.31781257675193,
+            "table_residual": 0.4880768440319231,
+            "unshaded_path_SHGC_gain": 549.1960490605036,
+            "unshaded_path_SHGC_secondary": 81.01237340817539
+          },
+          "phases": {
+            "initialization": {
+              "incident": 107.80922100504345,
+              "transmitted": 15.89038099631779,
+              "glass_reflected": 12.297961675089821,
+              "outer_absorbed": 4.417976070942241,
+              "inner_absorbed": 3.6345608979043553,
+              "blind_absorbed": 22.89688466950187,
+              "blind_reflected": 48.65587992269149,
+              "table_residual": 0.015576772595816349,
+              "unshaded_path_SHGC_gain": 18.419351974935218,
+              "unshaded_path_SHGC_secondary": 2.5289709786174375
+            },
+            "constant_30": {
+              "incident": 217.90850884175816,
+              "transmitted": 89.65892294578828,
+              "glass_reflected": 77.99741009944043,
+              "outer_absorbed": 27.3864474687209,
+              "inner_absorbed": 22.789483145565168,
+              "blind_absorbed": 0.0,
+              "blind_reflected": 0.0,
+              "table_residual": 0.07624518224375232,
+              "unshaded_path_SHGC_gain": 105.53112930617507,
+              "unshaded_path_SHGC_secondary": 15.872206360386404
+            },
+            "ROLBS": {
+              "incident": 546.193079585071,
+              "transmitted": 226.1059148493219,
+              "glass_reflected": 194.0501597432372,
+              "outer_absorbed": 68.76482151591956,
+              "inner_absorbed": 57.045219456577016,
+              "blind_absorbed": 0.0,
+              "blind_reflected": 0.0,
+              "table_residual": 0.22696402001290358,
+              "unshaded_path_SHGC_gain": 265.8735813212847,
+              "unshaded_path_SHGC_secondary": 39.767666471963686
+            },
+            "reinitialization": {
+              "incident": 117.65645431542154,
+              "transmitted": 16.51823743687288,
+              "glass_reflected": 13.507879412970636,
+              "outer_absorbed": 4.7688512896205575,
+              "inner_absorbed": 3.93025039291765,
+              "blind_absorbed": 25.25267419014612,
+              "blind_reflected": 53.661932654060564,
+              "table_residual": 0.016628938833263603,
+              "unshaded_path_SHGC_gain": 19.254997981473156,
+              "unshaded_path_SHGC_secondary": 2.736760544600294
+            },
+            "free_float_to_logged_end": {
+              "incident": 252.6580026568853,
+              "transmitted": 108.79719572771893,
+              "glass_reflected": 85.94484765668692,
+              "outer_absorbed": 31.62644642686348,
+              "inner_absorbed": 26.148807561476442,
+              "blind_absorbed": 0.0,
+              "blind_reflected": 0.0,
+              "table_residual": 0.14070528413907302,
+              "unshaded_path_SHGC_gain": 127.0449908300181,
+              "unshaded_path_SHGC_secondary": 18.247795102299154
+            },
+            "post_logged_end": {
+              "incident": 26.202047391641564,
+              "transmitted": 11.213023696310962,
+              "glass_reflected": 9.0739085815122,
+              "outer_absorbed": 3.2341087080492863,
+              "inner_absorbed": 2.669049759562124,
+              "blind_absorbed": 0.0,
+              "blind_reflected": 0.0,
+              "table_residual": 0.0119566462071194,
+              "unshaded_path_SHGC_gain": 13.071997646619218,
+              "unshaded_path_SHGC_secondary": 1.8589739503082898
+            }
+          },
+          "south": {
+            "incident": 867.6786918437241,
+            "transmitted": 294.4428133325178,
+            "glass_reflected": 255.4433817455193,
+            "outer_absorbed": 91.15603566863531,
+            "inner_absorbed": 75.8526959334495,
+            "blind_absorbed": 48.14955885964803,
+            "blind_reflected": 102.31781257675193,
+            "table_residual": 0.316393727191333,
+            "unshaded_path_SHGC_gain": 347.35676519034365,
+            "unshaded_path_SHGC_secondary": 52.91395185782586
+          }
+        },
+        "O5/NFRC/measured/opening_0.05": {
+          "all": {
+            "incident": 1268.4273137958494,
+            "transmitted": 471.23460809103466,
+            "glass_reflected": 395.5878756977246,
+            "outer_absorbed": 141.15513014157176,
+            "inner_absorbed": 117.01481396458276,
+            "blind_absorbed": 45.74208091666569,
+            "blind_reflected": 97.20192194791458,
+            "table_residual": 0.4908830363215947,
+            "unshaded_path_SHGC_gain": 552.8028482939284,
+            "unshaded_path_SHGC_secondary": 81.56824020289848
+          },
+          "phases": {
+            "initialization": {
+              "incident": 107.80922100504345,
+              "transmitted": 17.248580667344257,
+              "glass_reflected": 13.667005396810206,
+              "outer_absorbed": 4.879613594283747,
+              "inner_absorbed": 4.022714007314031,
+              "blind_absorbed": 21.752040436026803,
+              "blind_reflected": 46.22308592655688,
+              "table_residual": 0.016180976707500943,
+              "unshaded_path_SHGC_gain": 20.047777522679038,
+              "unshaded_path_SHGC_secondary": 2.7991968553348077
+            },
+            "constant_30": {
+              "incident": 217.90850884175816,
+              "transmitted": 89.65892294578828,
+              "glass_reflected": 77.99741009944043,
+              "outer_absorbed": 27.3864474687209,
+              "inner_absorbed": 22.789483145565168,
+              "blind_absorbed": 0.0,
+              "blind_reflected": 0.0,
+              "table_residual": 0.07624518224375232,
+              "unshaded_path_SHGC_gain": 105.53112930617507,
+              "unshaded_path_SHGC_secondary": 15.872206360386404
+            },
+            "ROLBS": {
+              "incident": 546.193079585071,
+              "transmitted": 226.1059148493219,
+              "glass_reflected": 194.0501597432372,
+              "outer_absorbed": 68.76482151591956,
+              "inner_absorbed": 57.045219456577016,
+              "blind_absorbed": 0.0,
+              "blind_reflected": 0.0,
+              "table_residual": 0.22696402001290358,
+              "unshaded_path_SHGC_gain": 265.8735813212847,
+              "unshaded_path_SHGC_secondary": 39.767666471963686
+            },
+            "reinitialization": {
+              "incident": 117.65645431542154,
+              "transmitted": 18.210970204548893,
+              "glass_reflected": 14.8545442200412,
+              "outer_absorbed": 5.263692427735405,
+              "inner_absorbed": 4.339540034088568,
+              "blind_absorbed": 23.990040480638854,
+              "blind_reflected": 50.97883602135749,
+              "table_residual": 0.018830927011247948,
+              "unshaded_path_SHGC_gain": 21.23337166715484,
+              "unshaded_path_SHGC_secondary": 3.022401462606018
+            },
+            "free_float_to_logged_end": {
+              "incident": 252.6580026568853,
+              "transmitted": 108.79719572771893,
+              "glass_reflected": 85.94484765668692,
+              "outer_absorbed": 31.62644642686348,
+              "inner_absorbed": 26.148807561476442,
+              "blind_absorbed": 0.0,
+              "blind_reflected": 0.0,
+              "table_residual": 0.14070528413907302,
+              "unshaded_path_SHGC_gain": 127.0449908300181,
+              "unshaded_path_SHGC_secondary": 18.247795102299154
+            },
+            "post_logged_end": {
+              "incident": 26.202047391641564,
+              "transmitted": 11.213023696310962,
+              "glass_reflected": 9.0739085815122,
+              "outer_absorbed": 3.2341087080492863,
+              "inner_absorbed": 2.669049759562124,
+              "blind_absorbed": 0.0,
+              "blind_reflected": 0.0,
+              "table_residual": 0.0119566462071194,
+              "unshaded_path_SHGC_gain": 13.071997646619218,
+              "unshaded_path_SHGC_secondary": 1.8589739503082898
+            }
+          },
+          "south": {
+            "incident": 867.6786918437241,
+            "transmitted": 297.49374577122086,
+            "glass_reflected": 258.15909027430945,
+            "outer_absorbed": 92.11251433009188,
+            "inner_absorbed": 76.65013868403008,
+            "blind_absorbed": 45.74208091666569,
+            "blind_reflected": 97.20192194791458,
+            "table_residual": 0.3191999194810018,
+            "unshaded_path_SHGC_gain": 350.96356442376924,
+            "unshaded_path_SHGC_secondary": 53.46981865254886
+          }
+        },
+        "O5/NFRC/hay/opening_0": {
+          "all": {
+            "incident": 1268.9872733146308,
+            "transmitted": 468.79533401278945,
+            "glass_reflected": 390.2481699586597,
+            "outer_absorbed": 139.89931546779607,
+            "inner_absorbed": 115.97600096841323,
+            "blind_absorbed": 49.14539641707158,
+            "blind_reflected": 104.4339673862771,
+            "table_residual": 0.48908910361076285,
+            "unshaded_path_SHGC_gain": 549.6401535885442,
+            "unshaded_path_SHGC_secondary": 80.84481957574835
+          },
+          "phases": {
+            "initialization": {
+              "incident": 101.69884515711006,
+              "transmitted": 14.700946147136477,
+              "glass_reflected": 11.334870211962919,
+              "outer_absorbed": 4.083294299643316,
+              "inner_absorbed": 3.3595786358202795,
+              "blind_absorbed": 21.82583638046907,
+              "blind_reflected": 46.37990230849675,
+              "table_residual": 0.014417173581325047,
+              "unshaded_path_SHGC_gain": 17.03862104056905,
+              "unshaded_path_SHGC_secondary": 2.337674893432549
+            },
+            "constant_30": {
+              "incident": 217.77509861141806,
+              "transmitted": 89.98290239070003,
+              "glass_reflected": 77.56177900120743,
+              "outer_absorbed": 27.37328007403038,
+              "inner_absorbed": 22.780478265324977,
+              "blind_absorbed": 0.0,
+              "blind_reflected": 0.0,
+              "table_residual": 0.07665888015557068,
+              "unshaded_path_SHGC_gain": 105.84877543373307,
+              "unshaded_path_SHGC_secondary": 15.865873043032675
+            },
+            "ROLBS": {
+              "incident": 539.6953900518524,
+              "transmitted": 224.35518415009244,
+              "glass_reflected": 190.71109652566756,
+              "outer_absorbed": 67.98783516563947,
+              "inner_absorbed": 56.415649270236635,
+              "blind_absorbed": 0.0,
+              "blind_reflected": 0.0,
+              "table_residual": 0.2256249402152202,
+              "unshaded_path_SHGC_gain": 263.68483512996437,
+              "unshaded_path_SHGC_secondary": 39.32965097986859
+            },
+            "reinitialization": {
+              "incident": 126.89001380555646,
+              "transmitted": 17.779844559627556,
+              "glass_reflected": 14.408174333570138,
+              "outer_absorbed": 5.105402379845556,
+              "inner_absorbed": 4.205360251347563,
+              "blind_absorbed": 27.319560036602557,
+              "blind_reflected": 58.054065077780365,
+              "table_residual": 0.017607166782651413,
+              "unshaded_path_SHGC_gain": 20.708127470813842,
+              "unshaded_path_SHGC_secondary": 2.928282911186351
+            },
+            "free_float_to_logged_end": {
+              "incident": 250.83387783128543,
+              "transmitted": 108.23010587155808,
+              "glass_reflected": 85.12665632166492,
+              "outer_absorbed": 31.389535772530362,
+              "inner_absorbed": 25.94742910499908,
+              "blind_absorbed": 0.0,
+              "blind_reflected": 0.0,
+              "table_residual": 0.1401507605330251,
+              "unshaded_path_SHGC_gain": 126.33761651512432,
+              "unshaded_path_SHGC_secondary": 18.107510643566147
+            },
+            "post_logged_end": {
+              "incident": 32.09404785739788,
+              "transmitted": 13.746350893672878,
+              "glass_reflected": 11.10559356459146,
+              "outer_absorbed": 3.959967776105139,
+              "inner_absorbed": 3.2675054406853694,
+              "blind_absorbed": 0.0,
+              "blind_reflected": 0.0,
+              "table_residual": 0.01463018234298099,
+              "unshaded_path_SHGC_gain": 16.02217799833421,
+              "unshaded_path_SHGC_secondary": 2.275827104661427
+            }
+          },
+          "south": {
+            "incident": 871.4135717291203,
+            "transmitted": 295.9331648196049,
+            "glass_reflected": 254.37403930191164,
+            "outer_absorbed": 91.25724849989572,
+            "inner_absorbed": 75.95015858047368,
+            "blind_absorbed": 49.14539641707158,
+            "blind_reflected": 104.4339673862771,
+            "table_residual": 0.31959672388561067,
+            "unshaded_path_SHGC_gain": 348.91549441231587,
+            "unshaded_path_SHGC_secondary": 52.98232959271462
+          }
+        },
+        "O5/NFRC/hay/opening_0.05": {
+          "all": {
+            "incident": 1268.9872733146308,
+            "transmitted": 471.92891762026477,
+            "glass_reflected": 393.0002967634406,
+            "outer_absorbed": 140.87558240040337,
+            "inner_absorbed": 116.79006789798835,
+            "blind_absorbed": 46.68812659621809,
+            "blind_reflected": 99.21226901696323,
+            "table_residual": 0.492013019339374,
+            "unshaded_path_SHGC_gain": 553.3412082435705,
+            "unshaded_path_SHGC_secondary": 81.41229062329964
+          },
+          "phases": {
+            "initialization": {
+              "incident": 101.69884515711006,
+              "transmitted": 16.003257000399454,
+              "glass_reflected": 12.629485983723644,
+              "outer_absorbed": 4.5245199798486535,
+              "inner_absorbed": 3.7311498645429917,
+              "blind_absorbed": 20.734544561445606,
+              "blind_reflected": 44.06090719307193,
+              "table_residual": 0.014980574077865957,
+              "unshaded_path_SHGC_gain": 18.59961728997112,
+              "unshaded_path_SHGC_secondary": 2.596360289571613
+            },
+            "constant_30": {
+              "incident": 217.77509861141806,
+              "transmitted": 89.98290239070003,
+              "glass_reflected": 77.56177900120743,
+              "outer_absorbed": 27.37328007403038,
+              "inner_absorbed": 22.780478265324977,
+              "blind_absorbed": 0.0,
+              "blind_reflected": 0.0,
+              "table_residual": 0.07665888015557068,
+              "unshaded_path_SHGC_gain": 105.84877543373307,
+              "unshaded_path_SHGC_secondary": 15.865873043032675
+            },
+            "ROLBS": {
+              "incident": 539.6953900518524,
+              "transmitted": 224.35518415009244,
+              "glass_reflected": 190.71109652566756,
+              "outer_absorbed": 67.98783516563947,
+              "inner_absorbed": 56.415649270236635,
+              "blind_absorbed": 0.0,
+              "blind_reflected": 0.0,
+              "table_residual": 0.2256249402152202,
+              "unshaded_path_SHGC_gain": 263.68483512996437,
+              "unshaded_path_SHGC_secondary": 39.32965097986859
+            },
+            "reinitialization": {
+              "incident": 126.89001380555646,
+              "transmitted": 19.611117313840634,
+              "glass_reflected": 15.865685366589886,
+              "outer_absorbed": 5.640443632247433,
+              "inner_absorbed": 4.647855952200023,
+              "blind_absorbed": 25.9535820347725,
+              "blind_reflected": 55.151361823891364,
+              "table_residual": 0.01996768201472128,
+              "unshaded_path_SHGC_gain": 22.848185876439096,
+              "unshaded_path_SHGC_secondary": 3.2370685625986035
+            },
+            "free_float_to_logged_end": {
+              "incident": 250.83387783128543,
+              "transmitted": 108.23010587155808,
+              "glass_reflected": 85.12665632166492,
+              "outer_absorbed": 31.389535772530362,
+              "inner_absorbed": 25.94742910499908,
+              "blind_absorbed": 0.0,
+              "blind_reflected": 0.0,
+              "table_residual": 0.1401507605330251,
+              "unshaded_path_SHGC_gain": 126.33761651512432,
+              "unshaded_path_SHGC_secondary": 18.107510643566147
+            },
+            "post_logged_end": {
+              "incident": 32.09404785739788,
+              "transmitted": 13.746350893672878,
+              "glass_reflected": 11.10559356459146,
+              "outer_absorbed": 3.959967776105139,
+              "inner_absorbed": 3.2675054406853694,
+              "blind_absorbed": 0.0,
+              "blind_reflected": 0.0,
+              "table_residual": 0.01463018234298099,
+              "unshaded_path_SHGC_gain": 16.02217799833421,
+              "unshaded_path_SHGC_secondary": 2.275827104661427
+            }
+          },
+          "south": {
+            "incident": 871.4135717291203,
+            "transmitted": 299.06674842708065,
+            "glass_reflected": 257.12616610669244,
+            "outer_absorbed": 92.23351543250308,
+            "inner_absorbed": 76.76422551004882,
+            "blind_absorbed": 46.68812659621809,
+            "blind_reflected": 99.21226901696323,
+            "table_residual": 0.3225206396142221,
+            "unshaded_path_SHGC_gain": 352.61654906734344,
+            "unshaded_path_SHGC_secondary": 53.54980064026586
+          }
+        },
+        "O5/EN410/measured/opening_0": {
+          "all": {
+            "incident": 1268.4273137958494,
+            "transmitted": 496.75515405037163,
+            "glass_reflected": 368.12535866087165,
+            "outer_absorbed": 133.3409774956568,
+            "inner_absorbed": 119.14389573242298,
+            "blind_absorbed": 48.14955885964803,
+            "blind_reflected": 102.31781257675193,
+            "table_residual": 0.5945564200877094,
+            "unshaded_path_SHGC_gain": 579.5447580331004,
+            "unshaded_path_SHGC_secondary": 82.78960398272677
+          },
+          "phases": {
+            "initialization": {
+              "incident": 107.80922100504345,
+              "transmitted": 16.8543721987116,
+              "glass_reflected": 11.45639561566339,
+              "outer_absorbed": 4.208963125002682,
+              "inner_absorbed": 3.716897629200562,
+              "blind_absorbed": 22.89688466950187,
+              "blind_reflected": 48.65587992269149,
+              "table_residual": 0.019827844271785654,
+              "unshaded_path_SHGC_gain": 19.440804920779808,
+              "unshaded_path_SHGC_secondary": 2.5864327220682255
+            },
+            "constant_30": {
+              "incident": 217.90850884175816,
+              "transmitted": 95.12887161738935,
+              "glass_reflected": 73.25185309227798,
+              "outer_absorbed": 26.03848645204701,
+              "inner_absorbed": 23.38873130104062,
+              "blind_absorbed": 0.0,
+              "blind_reflected": 0.0,
+              "table_residual": 0.10056637900348729,
+              "unshaded_path_SHGC_gain": 111.36916632673669,
+              "unshaded_path_SHGC_secondary": 16.240294709346802
+            },
+            "ROLBS": {
+              "incident": 546.193079585071,
+              "transmitted": 239.901335281004,
+              "glass_reflected": 182.11621415732463,
+              "outer_absorbed": 65.3933454054168,
+              "inner_absorbed": 58.504594831830595,
+              "blind_absorbed": 0.0,
+              "blind_reflected": 0.0,
+              "table_residual": 0.27758990949285745,
+              "unshaded_path_SHGC_gain": 280.54685061189684,
+              "unshaded_path_SHGC_secondary": 40.64551533089397
+            },
+            "reinitialization": {
+              "incident": 117.65645431542154,
+              "transmitted": 17.522892261161836,
+              "glass_reflected": 12.634446021126728,
+              "outer_absorbed": 4.539316917344307,
+              "inner_absorbed": 4.024295993362172,
+              "blind_absorbed": 25.25267419014612,
+              "blind_reflected": 53.661932654060564,
+              "table_residual": 0.020896278220042027,
+              "unshaded_path_SHGC_gain": 20.32135761477968,
+              "unshaded_path_SHGC_secondary": 2.7984653536179143
+            },
+            "free_float_to_logged_end": {
+              "incident": 252.6580026568853,
+              "transmitted": 115.45202525452078,
+              "glass_reflected": 80.18607191291828,
+              "outer_absorbed": 30.082786540039535,
+              "inner_absorbed": 26.776259237059847,
+              "blind_absorbed": 0.0,
+              "blind_reflected": 0.0,
+              "table_residual": 0.16085971234731655,
+              "unshaded_path_SHGC_gain": 134.0702497843468,
+              "unshaded_path_SHGC_secondary": 18.61822452982645
+            },
+            "post_logged_end": {
+              "incident": 26.202047391641564,
+              "transmitted": 11.895657437591641,
+              "glass_reflected": 8.480377861562607,
+              "outer_absorbed": 3.07807905580531,
+              "inner_absorbed": 2.7331167399298386,
+              "blind_absorbed": 0.0,
+              "blind_reflected": 0.0,
+              "table_residual": 0.01481629675221342,
+              "unshaded_path_SHGC_gain": 13.796328774565637,
+              "unshaded_path_SHGC_secondary": 1.900671336973926
+            }
+          },
+          "south": {
+            "incident": 867.6786918437241,
+            "transmitted": 312.46073629918914,
+            "glass_reflected": 239.89406986078947,
+            "outer_absorbed": 86.63339964560984,
+            "inner_absorbed": 77.84169590035413,
+            "blind_absorbed": 48.14955885964803,
+            "blind_reflected": 102.31781257675193,
+            "table_residual": 0.38141870136965766,
+            "unshaded_path_SHGC_gain": 366.52202193128335,
+            "unshaded_path_SHGC_secondary": 54.06128563209508
+          }
+        },
+        "O5/EN410/measured/opening_0.05": {
+          "all": {
+            "incident": 1268.4273137958494,
+            "transmitted": 499.99285652318076,
+            "glass_reflected": 370.67966852963156,
+            "outer_absorbed": 134.24973525040124,
+            "inner_absorbed": 119.96298504047007,
+            "blind_absorbed": 45.74208091666569,
+            "blind_reflected": 97.20192194791458,
+            "table_residual": 0.5980655875470142,
+            "unshaded_path_SHGC_gain": 583.3509134892106,
+            "unshaded_path_SHGC_secondary": 83.35805696602614
+          },
+          "phases": {
+            "initialization": {
+              "incident": 107.80922100504345,
+              "transmitted": 18.29579356307293,
+              "glass_reflected": 12.753626669519853,
+              "outer_absorbed": 4.647047401640796,
+              "inner_absorbed": 4.116768341915337,
+              "blind_absorbed": 21.752040436026803,
+              "blind_reflected": 46.22308592655688,
+              "table_residual": 0.02085866631076691,
+              "unshaded_path_SHGC_gain": 21.159205878259705,
+              "unshaded_path_SHGC_secondary": 2.8634123151867747
+            },
+            "constant_30": {
+              "incident": 217.90850884175816,
+              "transmitted": 95.12887161738935,
+              "glass_reflected": 73.25185309227798,
+              "outer_absorbed": 26.03848645204701,
+              "inner_absorbed": 23.38873130104062,
+              "blind_absorbed": 0.0,
+              "blind_reflected": 0.0,
+              "table_residual": 0.10056637900348729,
+              "unshaded_path_SHGC_gain": 111.36916632673669,
+              "unshaded_path_SHGC_secondary": 16.240294709346802
+            },
+            "ROLBS": {
+              "incident": 546.193079585071,
+              "transmitted": 239.901335281004,
+              "glass_reflected": 182.11621415732463,
+              "outer_absorbed": 65.3933454054168,
+              "inner_absorbed": 58.504594831830595,
+              "blind_absorbed": 0.0,
+              "blind_reflected": 0.0,
+              "table_residual": 0.27758990949285745,
+              "unshaded_path_SHGC_gain": 280.54685061189684,
+              "unshaded_path_SHGC_secondary": 40.64551533089397
+            },
+            "reinitialization": {
+              "incident": 117.65645431542154,
+              "transmitted": 19.319173369611246,
+              "glass_reflected": 13.891524836029316,
+              "outer_absorbed": 5.009990395450244,
+              "inner_absorbed": 4.4435145886942,
+              "blind_absorbed": 23.990040480638854,
+              "blind_reflected": 50.97883602135749,
+              "table_residual": 0.023374623640362968,
+              "unshaded_path_SHGC_gain": 22.409112113409847,
+              "unshaded_path_SHGC_secondary": 3.0899387437986574
+            },
+            "free_float_to_logged_end": {
+              "incident": 252.6580026568853,
+              "transmitted": 115.45202525452078,
+              "glass_reflected": 80.18607191291828,
+              "outer_absorbed": 30.082786540039535,
+              "inner_absorbed": 26.776259237059847,
+              "blind_absorbed": 0.0,
+              "blind_reflected": 0.0,
+              "table_residual": 0.16085971234731655,
+              "unshaded_path_SHGC_gain": 134.0702497843468,
+              "unshaded_path_SHGC_secondary": 18.61822452982645
+            },
+            "post_logged_end": {
+              "incident": 26.202047391641564,
+              "transmitted": 11.895657437591641,
+              "glass_reflected": 8.480377861562607,
+              "outer_absorbed": 3.07807905580531,
+              "inner_absorbed": 2.7331167399298386,
+              "blind_absorbed": 0.0,
+              "blind_reflected": 0.0,
+              "table_residual": 0.01481629675221342,
+              "unshaded_path_SHGC_gain": 13.796328774565637,
+              "unshaded_path_SHGC_secondary": 1.900671336973926
+            }
+          },
+          "south": {
+            "incident": 867.6786918437241,
+            "transmitted": 315.6984387720002,
+            "glass_reflected": 242.4483797295484,
+            "outer_absorbed": 87.5421574003539,
+            "inner_absorbed": 78.66078520840082,
+            "blind_absorbed": 45.74208091666569,
+            "blind_reflected": 97.20192194791458,
+            "table_residual": 0.38492786882896224,
+            "unshaded_path_SHGC_gain": 370.3281773873934,
+            "unshaded_path_SHGC_secondary": 54.629738615394366
+          }
+        },
+        "O5/EN410/hay/opening_0": {
+          "all": {
+            "incident": 1268.9872733146308,
+            "transmitted": 497.4022595834491,
+            "glass_reflected": 365.4609438145008,
+            "outer_absorbed": 133.06436847485446,
+            "inner_absorbed": 118.8846904771207,
+            "blind_absorbed": 49.14539641707158,
+            "blind_reflected": 104.4339673862771,
+            "table_residual": 0.5956471613553572,
+            "unshaded_path_SHGC_gain": 580.0139072445495,
+            "unshaded_path_SHGC_secondary": 82.61164766110298
+          },
+          "phases": {
+            "initialization": {
+              "incident": 101.69884515711006,
+              "transmitted": 15.592810231203957,
+              "glass_reflected": 10.556207668445966,
+              "outer_absorbed": 3.89020807694101,
+              "inner_absorbed": 3.435608274984131,
+              "blind_absorbed": 21.82583638046907,
+              "blind_reflected": 46.37990230849675,
+              "table_residual": 0.01827221656925001,
+              "unshaded_path_SHGC_gain": 17.983472724562212,
+              "unshaded_path_SHGC_secondary": 2.3906624933582687
+            },
+            "constant_30": {
+              "incident": 217.77509861141806,
+              "transmitted": 95.47201853909058,
+              "glass_reflected": 72.79740214182576,
+              "outer_absorbed": 26.02790028328306,
+              "inner_absorbed": 23.376775699290825,
+              "blind_absorbed": 0.0,
+              "blind_reflected": 0.0,
+              "table_residual": 0.1010019479281311,
+              "unshaded_path_SHGC_gain": 111.70460640390276,
+              "unshaded_path_SHGC_secondary": 16.232587864812654
+            },
+            "ROLBS": {
+              "incident": 539.6953900518524,
+              "transmitted": 238.0433570356324,
+              "glass_reflected": 178.8645179551169,
+              "outer_absorbed": 64.65834820829515,
+              "inner_absorbed": 57.85332419354778,
+              "blind_absorbed": 0.0,
+              "blind_reflected": 0.0,
+              "table_residual": 0.275842659260932,
+              "unshaded_path_SHGC_gain": 278.23733866890467,
+              "unshaded_path_SHGC_secondary": 40.19398163327448
+            },
+            "reinitialization": {
+              "incident": 126.89001380555646,
+              "transmitted": 18.860928497939053,
+              "glass_reflected": 13.467678800042679,
+              "outer_absorbed": 4.8602902595111575,
+              "inner_absorbed": 4.305239951058743,
+              "blind_absorbed": 27.319560036602557,
+              "blind_reflected": 58.054065077780365,
+              "table_residual": 0.02225118262183873,
+              "unshaded_path_SHGC_gain": 21.854772651992004,
+              "unshaded_path_SHGC_secondary": 2.993844154052834
+            },
+            "free_float_to_logged_end": {
+              "incident": 250.83387783128543,
+              "transmitted": 114.84995144623457,
+              "glass_reflected": 79.39722683888445,
+              "outer_absorbed": 29.85861323207591,
+              "inner_absorbed": 26.567942601349305,
+              "blind_absorbed": 0.0,
+              "blind_reflected": 0.0,
+              "table_residual": 0.16014371274119563,
+              "unshaded_path_SHGC_gain": 133.3237836440025,
+              "unshaded_path_SHGC_secondary": 18.473832197767774
+            },
+            "post_logged_end": {
+              "incident": 32.09404785739788,
+              "transmitted": 14.583193833345058,
+              "glass_reflected": 10.377910410178876,
+              "outer_absorbed": 3.7690084147483955,
+              "inner_absorbed": 3.3457997568915023,
+              "blind_absorbed": 0.0,
+              "blind_reflected": 0.0,
+              "table_residual": 0.018135442234008613,
+              "unshaded_path_SHGC_gain": 16.90993315118218,
+              "unshaded_path_SHGC_secondary": 2.326739317837146
+            }
+          },
+          "south": {
+            "incident": 871.4135717291203,
+            "transmitted": 314.04121331106927,
+            "glass_reflected": 238.73942838803603,
+            "outer_absorbed": 86.73471914332126,
+            "inner_absorbed": 77.93353720771813,
+            "blind_absorbed": 49.14539641707158,
+            "blind_reflected": 104.4339673862771,
+            "table_residual": 0.38530987562599694,
+            "unshaded_path_SHGC_gain": 368.1687405994586,
+            "unshaded_path_SHGC_secondary": 54.12752728838761
+          }
+        },
+        "O5/EN410/hay/opening_0.05": {
+          "all": {
+            "incident": 1268.9872733146308,
+            "transmitted": 500.7276466256728,
+            "glass_reflected": 368.0472124963957,
+            "outer_absorbed": 133.9920201078034,
+            "inner_absorbed": 119.72069981958383,
+            "blind_absorbed": 46.68812659621809,
+            "blind_reflected": 99.21226901696323,
+            "table_residual": 0.5992986519918853,
+            "unshaded_path_SHGC_gain": 583.9195444924658,
+            "unshaded_path_SHGC_secondary": 83.19189786679483
+          },
+          "phases": {
+            "initialization": {
+              "incident": 101.69884515711006,
+              "transmitted": 16.974935194793833,
+              "glass_reflected": 11.78187703212607,
+              "outer_absorbed": 4.308929545087104,
+              "inner_absorbed": 3.8183983313394387,
+              "blind_absorbed": 20.734544561445606,
+              "blind_reflected": 44.06090719307193,
+              "table_residual": 0.019253299246143923,
+              "unshaded_path_SHGC_gain": 19.630726848453527,
+              "unshaded_path_SHGC_secondary": 2.655791653659698
+            },
+            "constant_30": {
+              "incident": 217.77509861141806,
+              "transmitted": 95.47201853909058,
+              "glass_reflected": 72.79740214182576,
+              "outer_absorbed": 26.02790028328306,
+              "inner_absorbed": 23.376775699290825,
+              "blind_absorbed": 0.0,
+              "blind_reflected": 0.0,
+              "table_residual": 0.1010019479281311,
+              "unshaded_path_SHGC_gain": 111.70460640390276,
+              "unshaded_path_SHGC_secondary": 16.232587864812654
+            },
+            "ROLBS": {
+              "incident": 539.6953900518524,
+              "transmitted": 238.0433570356324,
+              "glass_reflected": 178.8645179551169,
+              "outer_absorbed": 64.65834820829515,
+              "inner_absorbed": 57.85332419354778,
+              "blind_absorbed": 0.0,
+              "blind_reflected": 0.0,
+              "table_residual": 0.275842659260932,
+              "unshaded_path_SHGC_gain": 278.23733866890467,
+              "unshaded_path_SHGC_secondary": 40.19398163327448
+            },
+            "reinitialization": {
+              "incident": 126.89001380555646,
+              "transmitted": 20.80419057657302,
+              "glass_reflected": 14.828278118258615,
+              "outer_absorbed": 5.36922042431361,
+              "inner_absorbed": 4.758459237165949,
+              "blind_absorbed": 25.9535820347725,
+              "blind_reflected": 55.151361823891364,
+              "table_residual": 0.024921590581469442,
+              "unshaded_path_SHGC_gain": 24.11315577601651,
+              "unshaded_path_SHGC_secondary": 3.3089651994433043
+            },
+            "free_float_to_logged_end": {
+              "incident": 250.83387783128543,
+              "transmitted": 114.84995144623457,
+              "glass_reflected": 79.39722683888445,
+              "outer_absorbed": 29.85861323207591,
+              "inner_absorbed": 26.567942601349305,
+              "blind_absorbed": 0.0,
+              "blind_reflected": 0.0,
+              "table_residual": 0.16014371274119563,
+              "unshaded_path_SHGC_gain": 133.3237836440025,
+              "unshaded_path_SHGC_secondary": 18.473832197767774
+            },
+            "post_logged_end": {
+              "incident": 32.09404785739788,
+              "transmitted": 14.583193833345058,
+              "glass_reflected": 10.377910410178876,
+              "outer_absorbed": 3.7690084147483955,
+              "inner_absorbed": 3.3457997568915023,
+              "blind_absorbed": 0.0,
+              "blind_reflected": 0.0,
+              "table_residual": 0.018135442234008613,
+              "unshaded_path_SHGC_gain": 16.90993315118218,
+              "unshaded_path_SHGC_secondary": 2.326739317837146
+            }
+          },
+          "south": {
+            "incident": 871.4135717291203,
+            "transmitted": 317.36660035329305,
+            "glass_reflected": 241.3256970699327,
+            "outer_absorbed": 87.6623707762697,
+            "inner_absorbed": 78.76954655018052,
+            "blind_absorbed": 46.68812659621809,
+            "blind_reflected": 99.21226901696323,
+            "table_residual": 0.3889613662625242,
+            "unshaded_path_SHGC_gain": 372.0743778473744,
+            "unshaded_path_SHGC_secondary": 54.707777494079494
+          }
+        }
+      }
+    },
+    "60": {
+      "source_rows": 984,
+      "output_rows": 13776,
+      "file_sha256": "80c88488f1810c911e2ade66536f983bb6c4349576a1d29b84fc4e98df2fb436",
+      "measured_diffuse_fallback_face_intervals": 511,
+      "measured_diffuse_fallback_kWh_m2_sum_faces": 0.13101560799999998,
+      "measured_negative_clip_kWh_m2_sum_faces": 0.0,
+      "max_signed_table_residual_abs_W": 3.556546368229208,
+      "max_explicit_closure_W": 4.547473508864641e-13,
+      "energy_kWh": {
+        "N2/NFRC/measured/opening_0": {
+          "all": {
+            "incident": 1268.4311730441223,
+            "transmitted": 174.00949618925256,
+            "glass_reflected": 136.99405248707822,
+            "outer_absorbed": 49.12334429798651,
+            "inner_absorbed": 40.45936695721696,
+            "blind_absorbed": 277.65676591167977,
+            "blind_reflected": 590.0206275623214,
+            "table_residual": 0.16751963858575464,
+            "unshaded_path_SHGC_gain": 202.17272629924332,
+            "unshaded_path_SHGC_secondary": 28.16323010999146
+          },
+          "phases": {
+            "initialization": {
+              "incident": 107.80922082862001,
+              "transmitted": 15.916843386932957,
+              "glass_reflected": 12.257963576917106,
+              "outer_absorbed": 4.4224809673108165,
+              "inner_absorbed": 3.643689328010226,
+              "blind_absorbed": 22.896884315417616,
+              "blind_reflected": 48.65587917026238,
+              "table_residual": 0.015480083768891999,
+              "unshaded_path_SHGC_gain": 18.451830356983876,
+              "unshaded_path_SHGC_secondary": 2.5349869700509053
+            },
+            "constant_30": {
+              "incident": 217.90850346758023,
+              "transmitted": 31.5151483659115,
+              "glass_reflected": 25.284116136665823,
+              "outer_absorbed": 9.003808692109095,
+              "inner_absorbed": 7.426729929191671,
+              "blind_absorbed": 46.287263725695986,
+              "blind_reflected": 98.36043541710401,
+              "table_residual": 0.031001200901845556,
+              "unshaded_path_SHGC_gain": 36.68500969110996,
+              "unshaded_path_SHGC_secondary": 5.169861325198472
+            },
+            "ROLBS": {
+              "incident": 546.1969780368308,
+              "transmitted": 74.57256888176587,
+              "glass_reflected": 57.90513216586606,
+              "outer_absorbed": 20.841057642682102,
+              "inner_absorbed": 17.15598369462109,
+              "blind_absorbed": 120.2085903368065,
+              "blind_reflected": 255.44325446571366,
+              "table_residual": 0.07039084937487261,
+              "unshaded_path_SHGC_gain": 86.51373892870792,
+              "unshaded_path_SHGC_secondary": 11.941170046942137
+            },
+            "reinitialization": {
+              "incident": 117.65641606423989,
+              "transmitted": 16.551939345489227,
+              "glass_reflected": 13.45766745884451,
+              "outer_absorbed": 4.7776692008956445,
+              "inner_absorbed": 3.9381428538017262,
+              "blind_absorbed": 25.252670645056003,
+              "blind_reflected": 53.661925120744016,
+              "table_residual": 0.016401439408888267,
+              "unshaded_path_SHGC_gain": 19.294239757817234,
+              "unshaded_path_SHGC_secondary": 2.742300412327992
+            },
+            "free_float_to_logged_end": {
+              "incident": 252.65800748465023,
+              "transmitted": 30.858235006103598,
+              "glass_reflected": 24.3608237346788,
+              "outer_absorbed": 8.754741650649974,
+              "inner_absorbed": 7.20306832669895,
+              "blind_absorbed": 58.06451109967364,
+              "blind_reflected": 123.3870860868064,
+              "table_residual": 0.029541580038777313,
+              "unshaded_path_SHGC_gain": 35.872988621954626,
+              "unshaded_path_SHGC_secondary": 5.014753615851012
+            },
+            "post_logged_end": {
+              "incident": 26.202047162200028,
+              "transmitted": 4.594761203049322,
+              "glass_reflected": 3.7283494141060087,
+              "outer_absorbed": 1.3235861443389476,
+              "inner_absorbed": 1.0917528248932473,
+              "blind_absorbed": 4.9468457890304025,
+              "blind_reflected": 10.512047301689602,
+              "table_residual": 0.004704485092478771,
+              "unshaded_path_SHGC_gain": 5.354918942670302,
+              "unshaded_path_SHGC_secondary": 0.7601577396209774
+            }
+          },
+          "south": {
+            "incident": 867.6773934739991,
+            "transmitted": 0.0,
+            "glass_reflected": 0.0,
+            "outer_absorbed": 0.0,
+            "inner_absorbed": 0.0,
+            "blind_absorbed": 277.65676591167977,
+            "blind_reflected": 590.0206275623214,
+            "table_residual": 3.0801742970446046e-14,
+            "unshaded_path_SHGC_gain": 0.0,
+            "unshaded_path_SHGC_secondary": 0.0
+          }
+        },
+        "N2/NFRC/measured/opening_0.05": {
+          "all": {
+            "incident": 1268.4311730441223,
+            "transmitted": 191.79178153708787,
+            "glass_reflected": 152.45597566039885,
+            "outer_absorbed": 54.64576406182696,
+            "inner_absorbed": 45.058225867944536,
+            "blind_absorbed": 263.7739276160966,
+            "blind_reflected": 560.519596184204,
+            "table_residual": 0.18590211656217231,
+            "unshaded_path_SHGC_gain": 223.1625456090497,
+            "unshaded_path_SHGC_secondary": 31.37076407196184
+          },
+          "phases": {
+            "initialization": {
+              "incident": 107.80922082862001,
+              "transmitted": 17.27559050660074,
+              "glass_reflected": 13.624416097117367,
+              "outer_absorbed": 4.885085351665955,
+              "inner_absorbed": 4.032956537249599,
+              "blind_absorbed": 21.752040099646734,
+              "blind_reflected": 46.223085211749286,
+              "table_residual": 0.01604702459034179,
+              "unshaded_path_SHGC_gain": 20.081556575765685,
+              "unshaded_path_SHGC_secondary": 2.8059660691649393
+            },
+            "constant_30": {
+              "incident": 217.90850346758023,
+              "transmitted": 34.42556720529229,
+              "glass_reflected": 27.91354832910629,
+              "outer_absorbed": 9.924402365353727,
+              "inner_absorbed": 8.196465404831562,
+              "blind_absorbed": 43.97290053941114,
+              "blind_reflected": 93.44241364624888,
+              "table_residual": 0.03320597733606073,
+              "unshaded_path_SHGC_gain": 40.13161704628175,
+              "unshaded_path_SHGC_secondary": 5.706049840989543
+            },
+            "ROLBS": {
+              "incident": 546.1969780368308,
+              "transmitted": 82.16371403501559,
+              "glass_reflected": 64.68217336699351,
+              "outer_absorbed": 23.24495668689756,
+              "inner_absorbed": 19.15891428541745,
+              "blind_absorbed": 114.1981608199661,
+              "blind_reflected": 242.6710917424275,
+              "table_residual": 0.07796710011194127,
+              "unshaded_path_SHGC_gain": 95.501985276849,
+              "unshaded_path_SHGC_secondary": 13.338271241833517
+            },
+            "reinitialization": {
+              "incident": 117.65641606423989,
+              "transmitted": 18.24410544939984,
+              "glass_reflected": 14.804935296721185,
+              "outer_absorbed": 5.2724555290759,
+              "inner_absorbed": 4.347454804108712,
+              "blind_absorbed": 23.99003711280319,
+              "blind_reflected": 50.978828864706806,
+              "table_residual": 0.01859900742437247,
+              "unshaded_path_SHGC_gain": 21.272066619381906,
+              "unshaded_path_SHGC_secondary": 3.027961169982068
+            },
+            "free_float_to_logged_end": {
+              "incident": 252.65800748465023,
+              "transmitted": 34.756974152930276,
+              "glass_reflected": 27.435517859770275,
+              "outer_absorbed": 9.899705682682196,
+              "inner_absorbed": 8.151775384888415,
+              "blind_absorbed": 55.16128554468994,
+              "blind_reflected": 117.21773178246619,
+              "table_residual": 0.03501707722295919,
+              "unshaded_path_SHGC_gain": 40.43436270751878,
+              "unshaded_path_SHGC_secondary": 5.677388554588519
+            },
+            "post_logged_end": {
+              "incident": 26.202047162200028,
+              "transmitted": 4.925830187848873,
+              "glass_reflected": 3.995384710690325,
+              "outer_absorbed": 1.4191584461517224,
+              "inner_absorbed": 1.170659451448597,
+              "blind_absorbed": 4.69950349957888,
+              "blind_reflected": 9.98644493660512,
+              "table_residual": 0.005065929876497116,
+              "unshaded_path_SHGC_gain": 5.740957383252233,
+              "unshaded_path_SHGC_secondary": 0.8151271954033611
+            }
+          },
+          "south": {
+            "incident": 867.6773934739991,
+            "transmitted": 17.782285347835064,
+            "glass_reflected": 15.461923173320669,
+            "outer_absorbed": 5.522419763840509,
+            "inner_absorbed": 4.598858910727444,
+            "blind_absorbed": 263.7739276160966,
+            "blind_reflected": 560.519596184204,
+            "table_residual": 0.01838247797644875,
+            "unshaded_path_SHGC_gain": 20.989819309805505,
+            "unshaded_path_SHGC_secondary": 3.2075339619704404
+          }
+        },
+        "N2/NFRC/hay/opening_0": {
+          "all": {
+            "incident": 1271.8924223638915,
+            "transmitted": 175.1582063992937,
+            "glass_reflected": 136.67384374782958,
+            "outer_absorbed": 49.189525271083504,
+            "inner_absorbed": 40.489367143438066,
+            "blind_absorbed": 278.46879854197306,
+            "blind_reflected": 591.7461969016907,
+            "table_residual": 0.1664843585766173,
+            "unshaded_path_SHGC_gain": 203.34257425016852,
+            "unshaded_path_SHGC_secondary": 28.18436785087577
+          },
+          "phases": {
+            "initialization": {
+              "incident": 102.07187214069575,
+              "transmitted": 14.950654238603493,
+              "glass_reflected": 11.42928611077547,
+              "outer_absorbed": 4.140515548352307,
+              "inner_absorbed": 3.4105189794637694,
+              "blind_absorbed": 21.80046708638039,
+              "blind_reflected": 46.32599255855833,
+              "table_residual": 0.014437618561926123,
+              "unshaded_path_SHGC_gain": 17.32339417791576,
+              "unshaded_path_SHGC_secondary": 2.372739939312249
+            },
+            "constant_30": {
+              "incident": 218.1402148776335,
+              "transmitted": 32.28076404100144,
+              "glass_reflected": 25.738648662376608,
+              "outer_absorbed": 9.190279154233343,
+              "inner_absorbed": 7.577195864398438,
+              "blind_absorbed": 45.86297305938075,
+              "blind_reflected": 97.45881775118399,
+              "table_residual": 0.03153634505895344,
+              "unshaded_path_SHGC_gain": 37.55531248469849,
+              "unshaded_path_SHGC_secondary": 5.274548443697032
+            },
+            "ROLBS": {
+              "incident": 540.5851990884483,
+              "transmitted": 74.09377382199489,
+              "glass_reflected": 56.9921261258207,
+              "outer_absorbed": 20.596924195849397,
+              "inner_absorbed": 16.943979766819552,
+              "blind_absorbed": 119.00453508383843,
+              "blind_reflected": 252.8846370531563,
+              "table_residual": 0.06922304096986183,
+              "unshaded_path_SHGC_gain": 85.88752407950885,
+              "unshaded_path_SHGC_secondary": 11.793750257513896
+            },
+            "reinitialization": {
+              "incident": 127.13744988935844,
+              "transmitted": 18.04648754540885,
+              "glass_reflected": 14.526498567938033,
+              "outer_absorbed": 5.173263654539384,
+              "inner_absorbed": 4.2608304842719,
+              "blind_absorbed": 27.23611980715876,
+              "blind_reflected": 57.87675459021229,
+              "table_residual": 0.017495239829495527,
+              "unshaded_path_SHGC_gain": 21.013510514735128,
+              "unshaded_path_SHGC_secondary": 2.9670229693262957
+            },
+            "free_float_to_logged_end": {
+              "incident": 251.9172692864786,
+              "transmitted": 30.364955342748402,
+              "glass_reflected": 23.602407369389393,
+              "outer_absorbed": 8.530165498992504,
+              "inner_absorbed": 7.0116861899500975,
+              "blind_absorbed": 58.36153350851798,
+              "blind_reflected": 124.01825870560069,
+              "table_residual": 0.028262671279280113,
+              "unshaded_path_SHGC_gain": 35.246451713349074,
+              "unshaded_path_SHGC_secondary": 4.8814963706006385
+            },
+            "post_logged_end": {
+              "incident": 32.040417081271364,
+              "transmitted": 5.421571409536481,
+              "glass_reflected": 4.3848769115288695,
+              "outer_absorbed": 1.558377219116784,
+              "inner_absorbed": 1.285155858534475,
+              "blind_absorbed": 6.203169996696867,
+              "blind_reflected": 13.181736242980836,
+              "table_residual": 0.005529442877100319,
+              "unshaded_path_SHGC_gain": 6.316381279962048,
+              "unshaded_path_SHGC_secondary": 0.8948098704255637
+            }
+          },
+          "south": {
+            "incident": 870.2149954436646,
+            "transmitted": 0.0,
+            "glass_reflected": 0.0,
+            "outer_absorbed": 0.0,
+            "inner_absorbed": 0.0,
+            "blind_absorbed": 278.46879854197306,
+            "blind_reflected": 591.7461969016907,
+            "table_residual": 2.322660228707791e-14,
+            "unshaded_path_SHGC_gain": 0.0,
+            "unshaded_path_SHGC_secondary": 0.0
+          }
+        },
+        "N2/NFRC/hay/opening_0.05": {
+          "all": {
+            "incident": 1271.8924223638915,
+            "transmitted": 193.07655525543933,
+            "glass_reflected": 152.09499348728124,
+            "outer_absorbed": 54.72830615050505,
+            "inner_absorbed": 45.103217942885365,
+            "blind_absorbed": 264.54535861487426,
+            "blind_reflected": 562.1588870566076,
+            "table_residual": 0.18510385629371226,
+            "unshaded_path_SHGC_gain": 224.47893986031497,
+            "unshaded_path_SHGC_secondary": 31.40238460487648
+          },
+          "phases": {
+            "initialization": {
+              "incident": 102.07187214069575,
+              "transmitted": 16.25318142936365,
+              "glass_reflected": 12.718577797535357,
+              "outer_absorbed": 4.582179028979649,
+              "inner_absorbed": 3.782835177554856,
+              "blind_absorbed": 20.710443732061364,
+              "blind_reflected": 44.009692930630415,
+              "table_residual": 0.014962044570398146,
+              "unshaded_path_SHGC_gain": 18.885102197026715,
+              "unshaded_path_SHGC_secondary": 2.6319207676630483
+            },
+            "constant_30": {
+              "incident": 218.1402148776335,
+              "transmitted": 35.17944636692377,
+              "glass_reflected": 28.328225273333704,
+              "outer_absorbed": 10.10265820984231,
+              "inner_absorbed": 8.340442046849333,
+              "blind_absorbed": 43.56982440641173,
+              "blind_reflected": 92.58587686362483,
+              "table_residual": 0.03374171064790094,
+              "unshaded_path_SHGC_gain": 40.98566313790827,
+              "unshaded_path_SHGC_secondary": 5.806216770984388
+            },
+            "ROLBS": {
+              "incident": 540.5851990884483,
+              "transmitted": 81.64812657128138,
+              "glass_reflected": 63.658685520586445,
+              "outer_absorbed": 22.977950938851166,
+              "inner_absorbed": 18.92892379671512,
+              "blind_absorbed": 113.05430832964629,
+              "blind_reflected": 240.24040520049857,
+              "table_residual": 0.07679873087019314,
+              "unshaded_path_SHGC_gain": 94.82646558060155,
+              "unshaded_path_SHGC_secondary": 13.178339009320153
+            },
+            "reinitialization": {
+              "incident": 127.13744988935844,
+              "transmitted": 19.871851146344277,
+              "glass_reflected": 15.979744601977877,
+              "outer_absorbed": 5.706680435890851,
+              "inner_absorbed": 4.7021013753901,
+              "blind_absorbed": 25.87431381680081,
+              "blind_reflected": 54.98291686070171,
+              "table_residual": 0.019841652253082723,
+              "unshaded_path_SHGC_gain": 23.14680893353155,
+              "unshaded_path_SHGC_secondary": 3.2749577871872555
+            },
+            "free_float_to_logged_end": {
+              "incident": 251.9172692864786,
+              "transmitted": 34.28719183505342,
+              "glass_reflected": 26.69008287695566,
+              "outer_absorbed": 9.68060985440833,
+              "inner_absorbed": 7.964805255941994,
+              "blind_absorbed": 55.443456833092014,
+              "blind_reflected": 117.81734577032057,
+              "table_residual": 0.033776860706186525,
+              "unshaded_path_SHGC_gain": 39.834396425722794,
+              "unshaded_path_SHGC_secondary": 5.547204590669285
+            },
+            "post_logged_end": {
+              "incident": 32.040417081271364,
+              "transmitted": 5.836757906472373,
+              "glass_reflected": 4.719677416892273,
+              "outer_absorbed": 1.6782276825329736,
+              "inner_absorbed": 1.384110290434016,
+              "blind_absorbed": 5.893011496862021,
+              "blind_reflected": 12.522649430831782,
+              "table_residual": 0.005982857245949473,
+              "unshaded_path_SHGC_gain": 6.800503585524633,
+              "unshaded_path_SHGC_secondary": 0.9637456790522525
+            }
+          },
+          "south": {
+            "incident": 870.2149954436646,
+            "transmitted": 17.918348856145318,
+            "glass_reflected": 15.42114973945223,
+            "outer_absorbed": 5.538780879421529,
+            "inner_absorbed": 4.613850799447166,
+            "blind_absorbed": 264.54535861487426,
+            "blind_reflected": 562.1588870566076,
+            "table_residual": 0.018619497717117,
+            "unshaded_path_SHGC_gain": 21.136365610146008,
+            "unshaded_path_SHGC_secondary": 3.218016754000696
+          }
+        },
+        "N2/EN410/measured/opening_0": {
+          "all": {
+            "incident": 1268.4311730441223,
+            "transmitted": 184.57566115653748,
+            "glass_reflected": 127.7845737823545,
+            "outer_absorbed": 46.78593449257478,
+            "inner_absorbed": 41.394920366403916,
+            "blind_absorbed": 277.65676591167977,
+            "blind_reflected": 590.0206275623214,
+            "table_residual": 0.21268977224977983,
+            "unshaded_path_SHGC_gain": 213.3689953112468,
+            "unshaded_path_SHGC_secondary": 28.793334154709978
+          },
+          "phases": {
+            "initialization": {
+              "incident": 107.80922082862001,
+              "transmitted": 16.882010694796605,
+              "glass_reflected": 11.41456095342955,
+              "outer_absorbed": 4.213483506822299,
+              "inner_absorbed": 3.7262931793970284,
+              "blind_absorbed": 22.896884315417616,
+              "blind_reflected": 48.65587917026238,
+              "table_residual": 0.020109008494509955,
+              "unshaded_path_SHGC_gain": 19.47521348504676,
+              "unshaded_path_SHGC_secondary": 2.593202790250148
+            },
+            "constant_30": {
+              "incident": 217.90850346758023,
+              "transmitted": 33.430249283372426,
+              "glass_reflected": 23.616268482131943,
+              "outer_absorbed": 8.572464764732109,
+              "inner_absorbed": 7.60210144614072,
+              "blind_absorbed": 46.287263725695986,
+              "blind_reflected": 98.36043541710401,
+              "table_residual": 0.03972034840282379,
+              "unshaded_path_SHGC_gain": 38.71765025873736,
+              "unshaded_path_SHGC_secondary": 5.287400975364919
+            },
+            "ROLBS": {
+              "incident": 546.1969780368308,
+              "transmitted": 79.09832217997499,
+              "glass_reflected": 53.956949131408855,
+              "outer_absorbed": 19.855146834079765,
+              "inner_absorbed": 17.546649717450418,
+              "blind_absorbed": 120.2085903368065,
+              "blind_reflected": 255.44325446571366,
+              "table_residual": 0.08806537139604409,
+              "unshaded_path_SHGC_gain": 91.30368345993845,
+              "unshaded_path_SHGC_secondary": 12.205361279963359
+            },
+            "reinitialization": {
+              "incident": 117.65641606423989,
+              "transmitted": 17.55842237299164,
+              "glass_reflected": 12.582654853293766,
+              "outer_absorbed": 4.547959003950623,
+              "inner_absorbed": 4.032090562916455,
+              "blind_absorbed": 25.252670645056003,
+              "blind_reflected": 53.661925120744016,
+              "table_residual": 0.020693505287507213,
+              "unshaded_path_SHGC_gain": 20.36224942304062,
+              "unshaded_path_SHGC_secondary": 2.803827050048972
+            },
+            "free_float_to_logged_end": {
+              "incident": 252.65800748465023,
+              "transmitted": 32.73245654284796,
+              "glass_reflected": 22.728925545972125,
+              "outer_absorbed": 8.336977801100158,
+              "inner_absorbed": 7.369886451814068,
+              "blind_absorbed": 58.06451109967364,
+              "blind_reflected": 123.3870860868064,
+              "table_residual": 0.03816395643565664,
+              "unshaded_path_SHGC_gain": 37.85854170628567,
+              "unshaded_path_SHGC_secondary": 5.1260851634376925
+            },
+            "post_logged_end": {
+              "incident": 26.202047162200028,
+              "transmitted": 4.874200082553464,
+              "glass_reflected": 3.4852148161182015,
+              "outer_absorbed": 1.2599025818898812,
+              "inner_absorbed": 1.1178990086852176,
+              "blind_absorbed": 4.9468457890304025,
+              "blind_reflected": 10.512047301689602,
+              "table_residual": 0.0059375822332384896,
+              "unshaded_path_SHGC_gain": 5.651656978198386,
+              "unshaded_path_SHGC_secondary": 0.7774568956449314
+            }
+          },
+          "south": {
+            "incident": 867.6773934739991,
+            "transmitted": 0.0,
+            "glass_reflected": 0.0,
+            "outer_absorbed": 0.0,
+            "inner_absorbed": 0.0,
+            "blind_absorbed": 277.65676591167977,
+            "blind_reflected": 590.0206275623214,
+            "table_residual": 3.0801742970446046e-14,
+            "unshaded_path_SHGC_gain": 0.0,
+            "unshaded_path_SHGC_secondary": 0.0
+          }
+        },
+        "N2/EN410/measured/opening_0.05": {
+          "all": {
+            "incident": 1268.4311730441223,
+            "transmitted": 203.44613850012098,
+            "glass_reflected": 142.3069892792237,
+            "outer_absorbed": 52.03403503787193,
+            "inner_absorbed": 46.11537137486719,
+            "blind_absorbed": 263.7739276160966,
+            "blind_reflected": 560.519596184204,
+            "table_residual": 0.2351150517375623,
+            "unshaded_path_SHGC_gain": 235.51728206305623,
+            "unshaded_path_SHGC_secondary": 32.07114356293635
+          },
+          "phases": {
+            "initialization": {
+              "incident": 107.80922082862001,
+              "transmitted": 18.324010001690166,
+              "glass_reflected": 12.70914714782841,
+              "outer_absorbed": 4.652473829887652,
+              "inner_absorbed": 4.127346902359337,
+              "blind_absorbed": 21.752040099646734,
+              "blind_reflected": 46.223085211749286,
+              "table_residual": 0.021117635458435324,
+              "unshaded_path_SHGC_gain": 21.194990849181416,
+              "unshaded_path_SHGC_secondary": 2.8709808474912437
+            },
+            "constant_30": {
+              "incident": 217.90850346758023,
+              "transmitted": 36.51860775402204,
+              "glass_reflected": 26.091593659420244,
+              "outer_absorbed": 9.447139775035273,
+              "inner_absorbed": 8.393124621070001,
+              "blind_absorbed": 43.97290053941114,
+              "blind_reflected": 93.44241364624888,
+              "table_residual": 0.04272347237246563,
+              "unshaded_path_SHGC_gain": 42.35478902618353,
+              "unshaded_path_SHGC_secondary": 5.836181272161434
+            },
+            "ROLBS": {
+              "incident": 546.1969780368308,
+              "transmitted": 87.15370719728382,
+              "glass_reflected": 60.333919456373614,
+              "outer_absorbed": 22.139392237942808,
+              "inner_absorbed": 19.603265542571055,
+              "blind_absorbed": 114.1981608199661,
+              "blind_reflected": 242.6710917424275,
+              "table_residual": 0.09744104026485317,
+              "unshaded_path_SHGC_gain": 100.78706462353315,
+              "unshaded_path_SHGC_secondary": 13.633357426249221
+            },
+            "reinitialization": {
+              "incident": 117.65641606423989,
+              "transmitted": 19.354043068993548,
+              "glass_reflected": 13.840417104322226,
+              "outer_absorbed": 5.018618630470085,
+              "inner_absorbed": 4.451278677649352,
+              "blind_absorbed": 23.99003711280319,
+              "blind_reflected": 50.978828864706806,
+              "table_residual": 0.023192605294801244,
+              "unshaded_path_SHGC_gain": 22.44936162117144,
+              "unshaded_path_SHGC_secondary": 3.095318552177868
+            },
+            "free_float_to_logged_end": {
+              "incident": 252.65800748465023,
+              "transmitted": 36.87033275464342,
+              "glass_reflected": 25.597189637484377,
+              "outer_absorbed": 9.425555150691741,
+              "inner_absorbed": 8.341653414391248,
+              "blind_absorbed": 55.16128554468994,
+              "blind_reflected": 117.21773178246619,
+              "table_residual": 0.0442592002831864,
+              "unshaded_path_SHGC_gain": 42.67199143079372,
+              "unshaded_path_SHGC_secondary": 5.801658676150298
+            },
+            "post_logged_end": {
+              "incident": 26.202047162200028,
+              "transmitted": 5.225437723487338,
+              "glass_reflected": 3.734722273794264,
+              "outer_absorbed": 1.3508554138444906,
+              "inner_absorbed": 1.1987022168260884,
+              "blind_absorbed": 4.69950349957888,
+              "blind_reflected": 9.98644493660512,
+              "table_residual": 0.006381098063820949,
+              "unshaded_path_SHGC_gain": 6.059084512193674,
+              "unshaded_path_SHGC_secondary": 0.8336467887063447
+            }
+          },
+          "south": {
+            "incident": 867.6773934739991,
+            "transmitted": 18.870477343583193,
+            "glass_reflected": 14.52241549686862,
+            "outer_absorbed": 5.24810054529719,
+            "inner_absorbed": 4.720451008463191,
+            "blind_absorbed": 263.7739276160966,
+            "blind_reflected": 560.519596184204,
+            "table_residual": 0.02242527948781346,
+            "unshaded_path_SHGC_gain": 22.148286751809717,
+            "unshaded_path_SHGC_secondary": 3.2778094082264064
+          }
+        },
+        "N2/EN410/hay/opening_0": {
+          "all": {
+            "incident": 1271.8924223638915,
+            "transmitted": 185.7922025765546,
+            "glass_reflected": 127.40197016786894,
+            "outer_absorbed": 46.8558888555303,
+            "inner_absorbed": 41.41833159234875,
+            "blind_absorbed": 278.46879854197306,
+            "blind_reflected": 591.7461969016907,
+            "table_residual": 0.2090337279174916,
+            "unshaded_path_SHGC_gain": 214.6009473757799,
+            "unshaded_path_SHGC_secondary": 28.808744799223895
+          },
+          "phases": {
+            "initialization": {
+              "incident": 102.07187214069575,
+              "transmitted": 15.857100633514902,
+              "glass_reflected": 10.637018411540986,
+              "outer_absorbed": 3.9452411197066226,
+              "inner_absorbed": 3.487446720958784,
+              "blind_absorbed": 21.80046708638039,
+              "blind_reflected": 46.32599255855833,
+              "table_residual": 0.018605610035688648,
+              "unshaded_path_SHGC_gain": 18.28406641412189,
+              "unshaded_path_SHGC_secondary": 2.426965780606999
+            },
+            "constant_30": {
+              "incident": 218.1402148776335,
+              "transmitted": 34.24209811538972,
+              "glass_reflected": 24.030195766954268,
+              "outer_absorbed": 8.750866443127967,
+              "inner_absorbed": 7.755196787008759,
+              "blind_absorbed": 45.86297305938075,
+              "blind_reflected": 97.45881775118399,
+              "table_residual": 0.040066954588023604,
+              "unshaded_path_SHGC_gain": 39.63594660876665,
+              "unshaded_path_SHGC_secondary": 5.393848493376925
+            },
+            "ROLBS": {
+              "incident": 540.5851990884483,
+              "transmitted": 78.58974877846191,
+              "glass_reflected": 53.06866481346247,
+              "outer_absorbed": 19.62546638407005,
+              "inner_absorbed": 17.32666234953149,
+              "blind_absorbed": 119.00453508383843,
+              "blind_reflected": 252.8846370531563,
+              "table_residual": 0.08548462592836917,
+              "unshaded_path_SHGC_gain": 90.64180321428738,
+              "unshaded_path_SHGC_secondary": 12.05205443582546
+            },
+            "reinitialization": {
+              "incident": 127.13744988935844,
+              "transmitted": 19.143554506876566,
+              "glass_reflected": 13.5721214320095,
+              "outer_absorbed": 4.925450255026769,
+              "inner_absorbed": 4.361541813417657,
+              "blind_absorbed": 27.23611980715876,
+              "blind_reflected": 57.87675459021229,
+              "table_residual": 0.02190748465712748,
+              "unshaded_path_SHGC_gain": 22.176317049204002,
+              "unshaded_path_SHGC_secondary": 3.0327625423274496
+            },
+            "free_float_to_logged_end": {
+              "incident": 251.9172692864786,
+              "transmitted": 32.20844085893189,
+              "glass_reflected": 21.995997834111638,
+              "outer_absorbed": 8.125386921797208,
+              "inner_absorbed": 7.17164887838798,
+              "blind_absorbed": 58.36153350851798,
+              "blind_reflected": 124.01825870560069,
+              "table_residual": 0.03600257913098355,
+              "unshaded_path_SHGC_gain": 37.19643305699738,
+              "unshaded_path_SHGC_secondary": 4.987992198065528
+            },
+            "post_logged_end": {
+              "incident": 32.040417081271364,
+              "transmitted": 5.75125968338058,
+              "glass_reflected": 4.097971909790258,
+              "outer_absorbed": 1.4834777318015784,
+              "inner_absorbed": 1.3158350430440011,
+              "blind_absorbed": 6.203169996696867,
+              "blind_reflected": 13.181736242980836,
+              "table_residual": 0.006966473577300069,
+              "unshaded_path_SHGC_gain": 6.666381032402231,
+              "unshaded_path_SHGC_secondary": 0.9151213490216512
+            }
+          },
+          "south": {
+            "incident": 870.2149954436646,
+            "transmitted": 0.0,
+            "glass_reflected": 0.0,
+            "outer_absorbed": 0.0,
+            "inner_absorbed": 0.0,
+            "blind_absorbed": 278.46879854197306,
+            "blind_reflected": 591.7461969016907,
+            "table_residual": 2.322660228707791e-14,
+            "unshaded_path_SHGC_gain": 0.0,
+            "unshaded_path_SHGC_secondary": 0.0
+          }
+        },
+        "N2/EN410/hay/opening_0.05": {
+          "all": {
+            "incident": 1271.8924223638915,
+            "transmitted": 204.80697553646243,
+            "glass_reflected": 141.87593188234004,
+            "outer_absorbed": 52.11991632083467,
+            "inner_absorbed": 46.153578036254686,
+            "blind_absorbed": 264.54535861487426,
+            "blind_reflected": 562.1588870566076,
+            "table_residual": 0.2317749165114717,
+            "unshaded_path_SHGC_gain": 236.9039802508555,
+            "unshaded_path_SHGC_secondary": 32.09700471439203
+          },
+          "phases": {
+            "initialization": {
+              "incident": 102.07187214069575,
+              "transmitted": 17.23944858053502,
+              "glass_reflected": 11.857316753365284,
+              "outer_absorbed": 4.36437312788641,
+              "inner_absorbed": 3.8710306087352633,
+              "blind_absorbed": 20.710443732061364,
+              "blind_reflected": 44.009692930630415,
+              "table_residual": 0.019566407481945457,
+              "unshaded_path_SHGC_gain": 19.932074542564475,
+              "unshaded_path_SHGC_secondary": 2.69262596202946
+            },
+            "constant_30": {
+              "incident": 218.1402148776335,
+              "transmitted": 37.31798657923834,
+              "glass_reflected": 26.466188897165676,
+              "outer_absorbed": 9.617801216607688,
+              "inner_absorbed": 8.539457036280591,
+              "blind_absorbed": 43.56982440641173,
+              "blind_reflected": 92.58587686362483,
+              "table_residual": 0.04307987830474316,
+              "unshaded_path_SHGC_gain": 43.25594745168115,
+              "unshaded_path_SHGC_secondary": 5.9379608724428925
+            },
+            "ROLBS": {
+              "incident": 540.5851990884483,
+              "transmitted": 86.60607609493366,
+              "glass_reflected": 59.33682824720711,
+              "outer_absorbed": 21.888131978706447,
+              "inner_absorbed": 19.364575059931266,
+              "blind_absorbed": 113.05430832964629,
+              "blind_reflected": 240.24040520049857,
+              "table_residual": 0.09487417752551788,
+              "unshaded_path_SHGC_gain": 100.07319708505223,
+              "unshaded_path_SHGC_secondary": 13.467120990118607
+            },
+            "reinitialization": {
+              "incident": 127.13744988935844,
+              "transmitted": 21.080487585144244,
+              "glass_reflected": 14.928813229919209,
+              "outer_absorbed": 5.432873461297691,
+              "inner_absorbed": 4.813455704324584,
+              "blind_absorbed": 25.87431381680081,
+              "blind_reflected": 54.98291686070171,
+              "table_residual": 0.024589231170438593,
+              "unshaded_path_SHGC_gain": 24.427500633637933,
+              "unshaded_path_SHGC_secondary": 3.347013048493718
+            },
+            "free_float_to_logged_end": {
+              "incident": 251.9172692864786,
+              "transmitted": 36.371237038979544,
+              "glass_reflected": 24.875994067282342,
+              "outer_absorbed": 9.219201490187881,
+              "inner_absorbed": 8.147891735686482,
+              "blind_absorbed": 55.443456833092014,
+              "blind_reflected": 117.81734577032057,
+              "table_residual": 0.042142350929419176,
+              "unshaded_path_SHGC_gain": 42.03793359169116,
+              "unshaded_path_SHGC_secondary": 5.66669655271175
+            },
+            "post_logged_end": {
+              "incident": 32.040417081271364,
+              "transmitted": 6.191739657632805,
+              "glass_reflected": 4.410790687400674,
+              "outer_absorbed": 1.597535046148336,
+              "inner_absorbed": 1.417167891296383,
+              "blind_absorbed": 5.893011496862021,
+              "blind_reflected": 12.522649430831782,
+              "table_residual": 0.007522871099408166,
+              "unshaded_path_SHGC_gain": 7.1773269462286065,
+              "unshaded_path_SHGC_secondary": 0.9855872885957883
+            }
+          },
+          "south": {
+            "incident": 870.2149954436646,
+            "transmitted": 19.01477295990783,
+            "glass_reflected": 14.473961714471281,
+            "outer_absorbed": 5.264027465304318,
+            "inner_absorbed": 4.735246443905884,
+            "blind_absorbed": 264.54535861487426,
+            "blind_reflected": 562.1588870566076,
+            "table_residual": 0.0227411885940032,
+            "unshaded_path_SHGC_gain": 22.303032875076063,
+            "unshaded_path_SHGC_secondary": 3.2882599151681995
+          }
+        },
+        "O5/NFRC/measured/opening_0": {
+          "all": {
+            "incident": 1268.4311730441223,
+            "transmitted": 468.6369386743881,
+            "glass_reflected": 391.9581087919518,
+            "outer_absorbed": 140.42392532408905,
+            "inner_absorbed": 116.46496198083837,
+            "blind_absorbed": 48.149554960473665,
+            "blind_reflected": 102.31780429100634,
+            "table_residual": 0.47987902137465177,
+            "unshaded_path_SHGC_gain": 549.8180508884243,
+            "unshaded_path_SHGC_secondary": 81.1811122140379
+          },
+          "phases": {
+            "initialization": {
+              "incident": 107.80922082862001,
+              "transmitted": 15.916843386932957,
+              "glass_reflected": 12.257963576917106,
+              "outer_absorbed": 4.4224809673108165,
+              "inner_absorbed": 3.643689328010226,
+              "blind_absorbed": 22.896884315417616,
+              "blind_reflected": 48.65587917026238,
+              "table_residual": 0.015480083768891999,
+              "unshaded_path_SHGC_gain": 18.451830356983876,
+              "unshaded_path_SHGC_secondary": 2.5349869700509053
+            },
+            "constant_30": {
+              "incident": 217.90850346758023,
+              "transmitted": 89.72352515352686,
+              "glass_reflected": 77.87275998547602,
+              "outer_absorbed": 27.415682157001743,
+              "inner_absorbed": 22.821439441989465,
+              "blind_absorbed": 0.0,
+              "blind_reflected": 0.0,
+              "table_residual": 0.07509672958596798,
+              "unshaded_path_SHGC_gain": 105.61715679454684,
+              "unshaded_path_SHGC_secondary": 15.893631641019963
+            },
+            "ROLBS": {
+              "incident": 546.1969780368308,
+              "transmitted": 226.3954719467593,
+              "glass_reflected": 193.44595618841504,
+              "outer_absorbed": 68.91903852699174,
+              "inner_absorbed": 57.21459551054865,
+              "blind_absorbed": 0.0,
+              "blind_reflected": 0.0,
+              "table_residual": 0.22191586411586067,
+              "unshaded_path_SHGC_gain": 266.2786658915289,
+              "unshaded_path_SHGC_secondary": 39.883193944769125
+            },
+            "reinitialization": {
+              "incident": 117.65641606423989,
+              "transmitted": 16.551939345489227,
+              "glass_reflected": 13.45766745884451,
+              "outer_absorbed": 4.7776692008956445,
+              "inner_absorbed": 3.9381428538017262,
+              "blind_absorbed": 25.252670645056003,
+              "blind_reflected": 53.661925120744016,
+              "table_residual": 0.016401439408888267,
+              "unshaded_path_SHGC_gain": 19.294239757817234,
+              "unshaded_path_SHGC_secondary": 2.742300412327992
+            },
+            "free_float_to_logged_end": {
+              "incident": 252.65800748465023,
+              "transmitted": 108.83301794263687,
+              "glass_reflected": 85.8547062365083,
+              "outer_absorbed": 31.654022291294147,
+              "inner_absorbed": 26.17720949048838,
+              "blind_absorbed": 0.0,
+              "blind_reflected": 0.0,
+              "table_residual": 0.1390515237222151,
+              "unshaded_path_SHGC_gain": 127.10047033323818,
+              "unshaded_path_SHGC_secondary": 18.267452390601253
+            },
+            "post_logged_end": {
+              "incident": 26.202047162200028,
+              "transmitted": 11.216140899040244,
+              "glass_reflected": 9.06905534579227,
+              "outer_absorbed": 3.235032180594426,
+              "inner_absorbed": 2.669885356000219,
+              "blind_absorbed": 0.0,
+              "blind_reflected": 0.0,
+              "table_residual": 0.011933380772828192,
+              "unshaded_path_SHGC_gain": 13.075687754308886,
+              "unshaded_path_SHGC_secondary": 1.859546855268647
+            }
+          },
+          "south": {
+            "incident": 867.6773934739991,
+            "transmitted": 294.62744248513354,
+            "glass_reflected": 254.96405630487425,
+            "outer_absorbed": 91.30058102610187,
+            "inner_absorbed": 76.00559502362184,
+            "blind_absorbed": 48.149554960473665,
+            "blind_reflected": 102.31780429100634,
+            "table_residual": 0.3123593827889285,
+            "unshaded_path_SHGC_gain": 347.64532458917967,
+            "unshaded_path_SHGC_secondary": 53.0178821040465
+          }
+        },
+        "O5/NFRC/measured/opening_0.05": {
+          "all": {
+            "incident": 1268.4311730441223,
+            "transmitted": 471.68785189796694,
+            "glass_reflected": 394.67182915002905,
+            "outer_absorbed": 141.38131603662458,
+            "inner_absorbed": 117.26354114038466,
+            "blind_absorbed": 45.7420772124499,
+            "blind_reflected": 97.20191407645613,
+            "table_residual": 0.48264353021158624,
+            "unshaded_path_SHGC_gain": 553.4256039687704,
+            "unshaded_path_SHGC_secondary": 81.73775207080604
+          },
+          "phases": {
+            "initialization": {
+              "incident": 107.80922082862001,
+              "transmitted": 17.27559050660074,
+              "glass_reflected": 13.624416097117367,
+              "outer_absorbed": 4.885085351665955,
+              "inner_absorbed": 4.032956537249599,
+              "blind_absorbed": 21.752040099646734,
+              "blind_reflected": 46.223085211749286,
+              "table_residual": 0.01604702459034179,
+              "unshaded_path_SHGC_gain": 20.081556575765685,
+              "unshaded_path_SHGC_secondary": 2.8059660691649393
+            },
+            "constant_30": {
+              "incident": 217.90850346758023,
+              "transmitted": 89.72352515352686,
+              "glass_reflected": 77.87275998547602,
+              "outer_absorbed": 27.415682157001743,
+              "inner_absorbed": 22.821439441989465,
+              "blind_absorbed": 0.0,
+              "blind_reflected": 0.0,
+              "table_residual": 0.07509672958596798,
+              "unshaded_path_SHGC_gain": 105.61715679454684,
+              "unshaded_path_SHGC_secondary": 15.893631641019963
+            },
+            "ROLBS": {
+              "incident": 546.1969780368308,
+              "transmitted": 226.3954719467593,
+              "glass_reflected": 193.44595618841504,
+              "outer_absorbed": 68.91903852699174,
+              "inner_absorbed": 57.21459551054865,
+              "blind_absorbed": 0.0,
+              "blind_reflected": 0.0,
+              "table_residual": 0.22191586411586067,
+              "unshaded_path_SHGC_gain": 266.2786658915289,
+              "unshaded_path_SHGC_secondary": 39.883193944769125
+            },
+            "reinitialization": {
+              "incident": 117.65641606423989,
+              "transmitted": 18.24410544939984,
+              "glass_reflected": 14.804935296721185,
+              "outer_absorbed": 5.2724555290759,
+              "inner_absorbed": 4.347454804108712,
+              "blind_absorbed": 23.99003711280319,
+              "blind_reflected": 50.978828864706806,
+              "table_residual": 0.01859900742437247,
+              "unshaded_path_SHGC_gain": 21.272066619381906,
+              "unshaded_path_SHGC_secondary": 3.027961169982068
+            },
+            "free_float_to_logged_end": {
+              "incident": 252.65800748465023,
+              "transmitted": 108.83301794263687,
+              "glass_reflected": 85.8547062365083,
+              "outer_absorbed": 31.654022291294147,
+              "inner_absorbed": 26.17720949048838,
+              "blind_absorbed": 0.0,
+              "blind_reflected": 0.0,
+              "table_residual": 0.1390515237222151,
+              "unshaded_path_SHGC_gain": 127.10047033323818,
+              "unshaded_path_SHGC_secondary": 18.267452390601253
+            },
+            "post_logged_end": {
+              "incident": 26.202047162200028,
+              "transmitted": 11.216140899040244,
+              "glass_reflected": 9.06905534579227,
+              "outer_absorbed": 3.235032180594426,
+              "inner_absorbed": 2.669885356000219,
+              "blind_absorbed": 0.0,
+              "blind_reflected": 0.0,
+              "table_residual": 0.011933380772828192,
+              "unshaded_path_SHGC_gain": 13.075687754308886,
+              "unshaded_path_SHGC_secondary": 1.859546855268647
+            }
+          },
+          "south": {
+            "incident": 867.6773934739991,
+            "transmitted": 297.67835570871154,
+            "glass_reflected": 257.6777766629505,
+            "outer_absorbed": 92.25797173863728,
+            "inner_absorbed": 76.80417418316821,
+            "blind_absorbed": 45.7420772124499,
+            "blind_reflected": 97.20191407645613,
+            "table_residual": 0.31512389162586263,
+            "unshaded_path_SHGC_gain": 351.2528776695263,
+            "unshaded_path_SHGC_secondary": 53.57452196081457
+          }
+        },
+        "O5/NFRC/hay/opening_0": {
+          "all": {
+            "incident": 1271.8924223638915,
+            "transmitted": 470.96736768828805,
+            "glass_reflected": 390.2460841208784,
+            "outer_absorbed": 140.46353761993782,
+            "inner_absorbed": 116.494641348195,
+            "blind_absorbed": 49.036586893539145,
+            "blind_reflected": 104.20274714877078,
+            "table_residual": 0.4814575442763067,
+            "unshaded_path_SHGC_gain": 552.1697576949404,
+            "unshaded_path_SHGC_secondary": 81.20239000665482
+          },
+          "phases": {
+            "initialization": {
+              "incident": 102.07187214069575,
+              "transmitted": 14.950654238603493,
+              "glass_reflected": 11.42928611077547,
+              "outer_absorbed": 4.140515548352307,
+              "inner_absorbed": 3.4105189794637694,
+              "blind_absorbed": 21.80046708638039,
+              "blind_reflected": 46.32599255855833,
+              "table_residual": 0.014437618561926123,
+              "unshaded_path_SHGC_gain": 17.32339417791576,
+              "unshaded_path_SHGC_secondary": 2.372739939312249
+            },
+            "constant_30": {
+              "incident": 218.1402148776335,
+              "transmitted": 90.25441055944862,
+              "glass_reflected": 77.53018088151845,
+              "outer_absorbed": 27.437860266412567,
+              "inner_absorbed": 22.842119513416257,
+              "blind_absorbed": 0.0,
+              "blind_reflected": 0.0,
+              "table_residual": 0.07564365683772241,
+              "unshaded_path_SHGC_gain": 106.16232554889274,
+              "unshaded_path_SHGC_secondary": 15.90791498944406
+            },
+            "ROLBS": {
+              "incident": 540.5851990884483,
+              "transmitted": 225.1808288077237,
+              "glass_reflected": 190.3233140211341,
+              "outer_absorbed": 68.21745905588381,
+              "inner_absorbed": 56.64286036473043,
+              "blind_absorbed": 0.0,
+              "blind_reflected": 0.0,
+              "table_residual": 0.22073683897583432,
+              "unshaded_path_SHGC_gain": 264.66635410136263,
+              "unshaded_path_SHGC_secondary": 39.4855252936388
+            },
+            "reinitialization": {
+              "incident": 127.13744988935844,
+              "transmitted": 18.04648754540885,
+              "glass_reflected": 14.526498567938033,
+              "outer_absorbed": 5.173263654539384,
+              "inner_absorbed": 4.2608304842719,
+              "blind_absorbed": 27.23611980715876,
+              "blind_reflected": 57.87675459021229,
+              "table_residual": 0.017495239829495527,
+              "unshaded_path_SHGC_gain": 21.013510514735128,
+              "unshaded_path_SHGC_secondary": 2.9670229693262957
+            },
+            "free_float_to_logged_end": {
+              "incident": 251.9172692864786,
+              "transmitted": 108.80968518884896,
+              "glass_reflected": 85.35591752071508,
+              "outer_absorbed": 31.53905260730902,
+              "inner_absorbed": 26.074067509787756,
+              "blind_absorbed": 0.0,
+              "blind_reflected": 0.0,
+              "table_residual": 0.13854645981727257,
+              "unshaded_path_SHGC_gain": 127.00534596082282,
+              "unshaded_path_SHGC_secondary": 18.19566077197373
+            },
+            "post_logged_end": {
+              "incident": 32.040417081271364,
+              "transmitted": 13.725301348254439,
+              "glass_reflected": 11.080887018797052,
+              "outer_absorbed": 3.9553864874406055,
+              "inner_absorbed": 3.264244496525291,
+              "blind_absorbed": 0.0,
+              "blind_reflected": 0.0,
+              "table_residual": 0.014597730254057594,
+              "unshaded_path_SHGC_gain": 15.998827391213785,
+              "unshaded_path_SHGC_secondary": 2.273526042959337
+            }
+          },
+          "south": {
+            "incident": 870.2149954436646,
+            "transmitted": 295.8091612889942,
+            "glass_reflected": 253.5722403730497,
+            "outer_absorbed": 91.27401234885428,
+            "inner_absorbed": 76.00527420475704,
+            "blind_absorbed": 49.036586893539145,
+            "blind_reflected": 104.20274714877078,
+            "table_residual": 0.31497318569971355,
+            "unshaded_path_SHGC_gain": 348.8271834447726,
+            "unshaded_path_SHGC_secondary": 53.01802215577892
+          }
+        },
+        "O5/NFRC/hay/opening_0.05": {
+          "all": {
+            "incident": 1271.8924223638915,
+            "transmitted": 474.0952584799841,
+            "glass_reflected": 392.98862184167814,
+            "outer_absorbed": 141.43861788191666,
+            "inner_absorbed": 117.30822843740417,
+            "blind_absorbed": 46.58475754886217,
+            "blind_reflected": 98.992609791332,
+            "table_residual": 0.484328382708366,
+            "unshaded_path_SHGC_gain": 555.8647641328484,
+            "unshaded_path_SHGC_secondary": 81.76950565286661
+          },
+          "phases": {
+            "initialization": {
+              "incident": 102.07187214069575,
+              "transmitted": 16.25318142936365,
+              "glass_reflected": 12.718577797535357,
+              "outer_absorbed": 4.582179028979649,
+              "inner_absorbed": 3.782835177554856,
+              "blind_absorbed": 20.710443732061364,
+              "blind_reflected": 44.009692930630415,
+              "table_residual": 0.014962044570398146,
+              "unshaded_path_SHGC_gain": 18.885102197026715,
+              "unshaded_path_SHGC_secondary": 2.6319207676630483
+            },
+            "constant_30": {
+              "incident": 218.1402148776335,
+              "transmitted": 90.25441055944862,
+              "glass_reflected": 77.53018088151845,
+              "outer_absorbed": 27.437860266412567,
+              "inner_absorbed": 22.842119513416257,
+              "blind_absorbed": 0.0,
+              "blind_reflected": 0.0,
+              "table_residual": 0.07564365683772241,
+              "unshaded_path_SHGC_gain": 106.16232554889274,
+              "unshaded_path_SHGC_secondary": 15.90791498944406
+            },
+            "ROLBS": {
+              "incident": 540.5851990884483,
+              "transmitted": 225.1808288077237,
+              "glass_reflected": 190.3233140211341,
+              "outer_absorbed": 68.21745905588381,
+              "inner_absorbed": 56.64286036473043,
+              "blind_absorbed": 0.0,
+              "blind_reflected": 0.0,
+              "table_residual": 0.22073683897583432,
+              "unshaded_path_SHGC_gain": 264.66635410136263,
+              "unshaded_path_SHGC_secondary": 39.4855252936388
+            },
+            "reinitialization": {
+              "incident": 127.13744988935844,
+              "transmitted": 19.871851146344277,
+              "glass_reflected": 15.979744601977877,
+              "outer_absorbed": 5.706680435890851,
+              "inner_absorbed": 4.7021013753901,
+              "blind_absorbed": 25.87431381680081,
+              "blind_reflected": 54.98291686070171,
+              "table_residual": 0.019841652253082723,
+              "unshaded_path_SHGC_gain": 23.14680893353155,
+              "unshaded_path_SHGC_secondary": 3.2749577871872555
+            },
+            "free_float_to_logged_end": {
+              "incident": 251.9172692864786,
+              "transmitted": 108.80968518884896,
+              "glass_reflected": 85.35591752071508,
+              "outer_absorbed": 31.53905260730902,
+              "inner_absorbed": 26.074067509787756,
+              "blind_absorbed": 0.0,
+              "blind_reflected": 0.0,
+              "table_residual": 0.13854645981727257,
+              "unshaded_path_SHGC_gain": 127.00534596082282,
+              "unshaded_path_SHGC_secondary": 18.19566077197373
+            },
+            "post_logged_end": {
+              "incident": 32.040417081271364,
+              "transmitted": 13.725301348254439,
+              "glass_reflected": 11.080887018797052,
+              "outer_absorbed": 3.9553864874406055,
+              "inner_absorbed": 3.264244496525291,
+              "blind_absorbed": 0.0,
+              "blind_reflected": 0.0,
+              "table_residual": 0.014597730254057594,
+              "unshaded_path_SHGC_gain": 15.998827391213785,
+              "unshaded_path_SHGC_secondary": 2.273526042959337
+            }
+          },
+          "south": {
+            "incident": 870.2149954436646,
+            "transmitted": 298.9370520806895,
+            "glass_reflected": 256.3147780938502,
+            "outer_absorbed": 92.24909261083313,
+            "inner_absorbed": 76.8188612939663,
+            "blind_absorbed": 46.58475754886217,
+            "blind_reflected": 98.992609791332,
+            "table_residual": 0.31784402413177315,
+            "unshaded_path_SHGC_gain": 352.52218988268,
+            "unshaded_path_SHGC_secondary": 53.58513780199068
+          }
+        },
+        "O5/EN410/measured/opening_0": {
+          "all": {
+            "incident": 1268.4311730441223,
+            "transmitted": 497.2328079702931,
+            "glass_reflected": 367.18591481117943,
+            "outer_absorbed": 133.55494640682227,
+            "inner_absorbed": 119.39910378176344,
+            "blind_absorbed": 48.149554960473665,
+            "blind_reflected": 102.31780429100634,
+            "table_residual": 0.5910408225803109,
+            "unshaded_path_SHGC_gain": 580.1969391021308,
+            "unshaded_path_SHGC_secondary": 82.96413113183793
+          },
+          "phases": {
+            "initialization": {
+              "incident": 107.80922082862001,
+              "transmitted": 16.882010694796605,
+              "glass_reflected": 11.41456095342955,
+              "outer_absorbed": 4.213483506822299,
+              "inner_absorbed": 3.7262931793970284,
+              "blind_absorbed": 22.896884315417616,
+              "blind_reflected": 48.65587917026238,
+              "table_residual": 0.020109008494509955,
+              "unshaded_path_SHGC_gain": 19.47521348504676,
+              "unshaded_path_SHGC_secondary": 2.593202790250148
+            },
+            "constant_30": {
+              "incident": 217.90850346758023,
+              "transmitted": 95.19741869636519,
+              "glass_reflected": 73.1227720278975,
+              "outer_absorbed": 26.065964970795598,
+              "inner_absorbed": 23.42256494472631,
+              "blind_absorbed": 0.0,
+              "blind_reflected": 0.0,
+              "table_residual": 0.09978282779549749,
+              "unshaded_path_SHGC_gain": 111.46042560766051,
+              "unshaded_path_SHGC_secondary": 16.263006911295253
+            },
+            "ROLBS": {
+              "incident": 546.1969780368308,
+              "transmitted": 240.206022526152,
+              "glass_reflected": 181.49635563070288,
+              "outer_absorbed": 65.5400549113398,
+              "inner_absorbed": 58.67896621986361,
+              "blind_absorbed": 0.0,
+              "blind_reflected": 0.0,
+              "table_residual": 0.2755787487718272,
+              "unshaded_path_SHGC_gain": 280.97130673183204,
+              "unshaded_path_SHGC_secondary": 40.765284205680764
+            },
+            "reinitialization": {
+              "incident": 117.65641606423989,
+              "transmitted": 17.55842237299164,
+              "glass_reflected": 12.582654853293766,
+              "outer_absorbed": 4.547959003950623,
+              "inner_absorbed": 4.032090562916455,
+              "blind_absorbed": 25.252670645056003,
+              "blind_reflected": 53.661925120744016,
+              "table_residual": 0.020693505287507213,
+              "unshaded_path_SHGC_gain": 20.36224942304062,
+              "unshaded_path_SHGC_secondary": 2.803827050048972
+            },
+            "free_float_to_logged_end": {
+              "incident": 252.65800748465023,
+              "transmitted": 115.48998077875694,
+              "glass_reflected": 80.09420737621737,
+              "outer_absorbed": 30.108524792931867,
+              "inner_absorbed": 26.80522570335763,
+              "blind_absorbed": 0.0,
+              "blind_reflected": 0.0,
+              "table_residual": 0.1600688333861015,
+              "unshaded_path_SHGC_gain": 134.12753619644695,
+              "unshaded_path_SHGC_secondary": 18.637555417689917
+            },
+            "post_logged_end": {
+              "incident": 26.202047162200028,
+              "transmitted": 11.898952901230954,
+              "glass_reflected": 8.475363969639472,
+              "outer_absorbed": 3.0789592209820653,
+              "inner_absorbed": 2.733963171502644,
+              "blind_absorbed": 0.0,
+              "blind_reflected": 0.0,
+              "table_residual": 0.014807898844867592,
+              "unshaded_path_SHGC_gain": 13.800207658104156,
+              "unshaded_path_SHGC_secondary": 1.9012547568731863
+            }
+          },
+          "south": {
+            "incident": 867.6773934739991,
+            "transmitted": 312.6571468137564,
+            "glass_reflected": 239.40134102882627,
+            "outer_absorbed": 86.76901191424749,
+            "inner_absorbed": 78.00418341535985,
+            "blind_absorbed": 48.149554960473665,
+            "blind_reflected": 102.31780429100634,
+            "table_residual": 0.37835105033056143,
+            "unshaded_path_SHGC_gain": 366.8279437908843,
+            "unshaded_path_SHGC_secondary": 54.170796977128084
+          }
+        },
+        "O5/EN410/measured/opening_0.05": {
+          "all": {
+            "incident": 1268.4311730441223,
+            "transmitted": 500.47042797318875,
+            "glass_reflected": 369.7382632566063,
+            "outer_absorbed": 134.46459635640704,
+            "inner_absorbed": 120.21934561945857,
+            "blind_absorbed": 45.7420772124499,
+            "blind_reflected": 97.20191407645613,
+            "table_residual": 0.5945485495515308,
+            "unshaded_path_SHGC_gain": 584.0038286643971,
+            "unshaded_path_SHGC_secondary": 83.53340069120785
+          },
+          "phases": {
+            "initialization": {
+              "incident": 107.80922082862001,
+              "transmitted": 18.324010001690166,
+              "glass_reflected": 12.70914714782841,
+              "outer_absorbed": 4.652473829887652,
+              "inner_absorbed": 4.127346902359337,
+              "blind_absorbed": 21.752040099646734,
+              "blind_reflected": 46.223085211749286,
+              "table_residual": 0.021117635458435324,
+              "unshaded_path_SHGC_gain": 21.194990849181416,
+              "unshaded_path_SHGC_secondary": 2.8709808474912437
+            },
+            "constant_30": {
+              "incident": 217.90850346758023,
+              "transmitted": 95.19741869636519,
+              "glass_reflected": 73.1227720278975,
+              "outer_absorbed": 26.065964970795598,
+              "inner_absorbed": 23.42256494472631,
+              "blind_absorbed": 0.0,
+              "blind_reflected": 0.0,
+              "table_residual": 0.09978282779549749,
+              "unshaded_path_SHGC_gain": 111.46042560766051,
+              "unshaded_path_SHGC_secondary": 16.263006911295253
+            },
+            "ROLBS": {
+              "incident": 546.1969780368308,
+              "transmitted": 240.206022526152,
+              "glass_reflected": 181.49635563070288,
+              "outer_absorbed": 65.5400549113398,
+              "inner_absorbed": 58.67896621986361,
+              "blind_absorbed": 0.0,
+              "blind_reflected": 0.0,
+              "table_residual": 0.2755787487718272,
+              "unshaded_path_SHGC_gain": 280.97130673183204,
+              "unshaded_path_SHGC_secondary": 40.765284205680764
+            },
+            "reinitialization": {
+              "incident": 117.65641606423989,
+              "transmitted": 19.354043068993548,
+              "glass_reflected": 13.840417104322226,
+              "outer_absorbed": 5.018618630470085,
+              "inner_absorbed": 4.451278677649352,
+              "blind_absorbed": 23.99003711280319,
+              "blind_reflected": 50.978828864706806,
+              "table_residual": 0.023192605294801244,
+              "unshaded_path_SHGC_gain": 22.44936162117144,
+              "unshaded_path_SHGC_secondary": 3.095318552177868
+            },
+            "free_float_to_logged_end": {
+              "incident": 252.65800748465023,
+              "transmitted": 115.48998077875694,
+              "glass_reflected": 80.09420737621737,
+              "outer_absorbed": 30.108524792931867,
+              "inner_absorbed": 26.80522570335763,
+              "blind_absorbed": 0.0,
+              "blind_reflected": 0.0,
+              "table_residual": 0.1600688333861015,
+              "unshaded_path_SHGC_gain": 134.12753619644695,
+              "unshaded_path_SHGC_secondary": 18.637555417689917
+            },
+            "post_logged_end": {
+              "incident": 26.202047162200028,
+              "transmitted": 11.898952901230954,
+              "glass_reflected": 8.475363969639472,
+              "outer_absorbed": 3.0789592209820653,
+              "inner_absorbed": 2.733963171502644,
+              "blind_absorbed": 0.0,
+              "blind_reflected": 0.0,
+              "table_residual": 0.014807898844867592,
+              "unshaded_path_SHGC_gain": 13.800207658104156,
+              "unshaded_path_SHGC_secondary": 1.9012547568731863
+            }
+          },
+          "south": {
+            "incident": 867.6773934739991,
+            "transmitted": 315.894766816652,
+            "glass_reflected": 241.95368947425374,
+            "outer_absorbed": 87.67866186383225,
+            "inner_absorbed": 78.82442525305504,
+            "blind_absorbed": 45.7420772124499,
+            "blind_reflected": 97.20191407645613,
+            "table_residual": 0.3818587773017807,
+            "unshaded_path_SHGC_gain": 370.63483335315004,
+            "unshaded_path_SHGC_secondary": 54.740066536498034
+          }
+        },
+        "O5/EN410/hay/opening_0": {
+          "all": {
+            "incident": 1271.8924223638915,
+            "transmitted": 499.7020412689568,
+            "glass_reflected": 365.34140166261557,
+            "outer_absorbed": 133.60533387260156,
+            "inner_absorbed": 119.41330489679854,
+            "blind_absorbed": 49.036586893539145,
+            "blind_reflected": 104.20274714877078,
+            "table_residual": 0.5910066206045969,
+            "unshaded_path_SHGC_gain": 582.6777706197682,
+            "unshaded_path_SHGC_secondary": 82.97572935081398
+          },
+          "phases": {
+            "initialization": {
+              "incident": 102.07187214069575,
+              "transmitted": 15.857100633514902,
+              "glass_reflected": 10.637018411540986,
+              "outer_absorbed": 3.9452411197066226,
+              "inner_absorbed": 3.487446720958784,
+              "blind_absorbed": 21.80046708638039,
+              "blind_reflected": 46.32599255855833,
+              "table_residual": 0.018605610035688648,
+              "unshaded_path_SHGC_gain": 18.28406641412189,
+              "unshaded_path_SHGC_secondary": 2.426965780606999
+            },
+            "constant_30": {
+              "incident": 218.1402148776335,
+              "transmitted": 95.75986739236149,
+              "glass_reflected": 72.75005837118225,
+              "outer_absorbed": 26.089561912722196,
+              "inner_absorbed": 23.440401772445462,
+              "blind_absorbed": 0.0,
+              "blind_reflected": 0.0,
+              "table_residual": 0.10032542892216675,
+              "unshaded_path_SHGC_gain": 112.03596346705766,
+              "unshaded_path_SHGC_secondary": 16.27609607469633
+            },
+            "ROLBS": {
+              "incident": 540.5851990884483,
+              "transmitted": 238.91629510789437,
+              "glass_reflected": 178.43193348835777,
+              "outer_absorbed": 64.87877827679961,
+              "inner_absorbed": 58.08491655752631,
+              "blind_absorbed": 0.0,
+              "blind_reflected": 0.0,
+              "table_residual": 0.2732756578707283,
+              "unshaded_path_SHGC_gain": 279.26968062958247,
+              "unshaded_path_SHGC_secondary": 40.35338552168846
+            },
+            "reinitialization": {
+              "incident": 127.13744988935844,
+              "transmitted": 19.143554506876566,
+              "glass_reflected": 13.5721214320095,
+              "outer_absorbed": 4.925450255026769,
+              "inner_absorbed": 4.361541813417657,
+              "blind_absorbed": 27.23611980715876,
+              "blind_reflected": 57.87675459021229,
+              "table_residual": 0.02190748465712748,
+              "unshaded_path_SHGC_gain": 22.176317049204002,
+              "unshaded_path_SHGC_secondary": 3.0327625423274496
+            },
+            "free_float_to_logged_end": {
+              "incident": 251.9172692864786,
+              "transmitted": 115.46436445988425,
+              "glass_reflected": 79.59592249752595,
+              "outer_absorbed": 30.00167828961056,
+              "inner_absorbed": 26.696506024358325,
+              "blind_absorbed": 0.0,
+              "blind_reflected": 0.0,
+              "table_residual": 0.1587980150994547,
+              "unshaded_path_SHGC_gain": 134.02644375087394,
+              "unshaded_path_SHGC_secondary": 18.56207929098991
+            },
+            "post_logged_end": {
+              "incident": 32.040417081271364,
+              "transmitted": 14.560859168425125,
+              "glass_reflected": 10.354347461998564,
+              "outer_absorbed": 3.7646240187367135,
+              "inner_absorbed": 3.342492008091629,
+              "blind_absorbed": 0.0,
+              "blind_reflected": 0.0,
+              "table_residual": 0.018094424019432922,
+              "unshaded_path_SHGC_gain": 16.885299308929536,
+              "unshaded_path_SHGC_secondary": 2.324440140504402
+            }
+          },
+          "south": {
+            "incident": 870.2149954436646,
+            "transmitted": 313.9098386924006,
+            "glass_reflected": 237.93943149474558,
+            "outer_absorbed": 86.7494450170722,
+            "inner_absorbed": 77.9949733044494,
+            "blind_absorbed": 49.036586893539145,
+            "blind_reflected": 104.20274714877078,
+            "table_residual": 0.3819728926871301,
+            "unshaded_path_SHGC_gain": 368.0768232439895,
+            "unshaded_path_SHGC_secondary": 54.16698455158953
+          }
+        },
+        "O5/EN410/hay/opening_0.05": {
+          "all": {
+            "incident": 1271.8924223638915,
+            "transmitted": 503.0213222942448,
+            "glass_reflected": 367.91839180234945,
+            "outer_absorbed": 134.53188908705232,
+            "inner_absorbed": 120.24880267548204,
+            "blind_absorbed": 46.58475754886217,
+            "blind_reflected": 98.992609791332,
+            "table_residual": 0.5946491645641643,
+            "unshaded_path_SHGC_gain": 586.5769623326446,
+            "unshaded_path_SHGC_secondary": 83.55564003840276
+          },
+          "phases": {
+            "initialization": {
+              "incident": 102.07187214069575,
+              "transmitted": 17.23944858053502,
+              "glass_reflected": 11.857316753365284,
+              "outer_absorbed": 4.36437312788641,
+              "inner_absorbed": 3.8710306087352633,
+              "blind_absorbed": 20.710443732061364,
+              "blind_reflected": 44.009692930630415,
+              "table_residual": 0.019566407481945457,
+              "unshaded_path_SHGC_gain": 19.932074542564475,
+              "unshaded_path_SHGC_secondary": 2.69262596202946
+            },
+            "constant_30": {
+              "incident": 218.1402148776335,
+              "transmitted": 95.75986739236149,
+              "glass_reflected": 72.75005837118225,
+              "outer_absorbed": 26.089561912722196,
+              "inner_absorbed": 23.440401772445462,
+              "blind_absorbed": 0.0,
+              "blind_reflected": 0.0,
+              "table_residual": 0.10032542892216675,
+              "unshaded_path_SHGC_gain": 112.03596346705766,
+              "unshaded_path_SHGC_secondary": 16.27609607469633
+            },
+            "ROLBS": {
+              "incident": 540.5851990884483,
+              "transmitted": 238.91629510789437,
+              "glass_reflected": 178.43193348835777,
+              "outer_absorbed": 64.87877827679961,
+              "inner_absorbed": 58.08491655752631,
+              "blind_absorbed": 0.0,
+              "blind_reflected": 0.0,
+              "table_residual": 0.2732756578707283,
+              "unshaded_path_SHGC_gain": 279.26968062958247,
+              "unshaded_path_SHGC_secondary": 40.35338552168846
+            },
+            "reinitialization": {
+              "incident": 127.13744988935844,
+              "transmitted": 21.080487585144244,
+              "glass_reflected": 14.928813229919209,
+              "outer_absorbed": 5.432873461297691,
+              "inner_absorbed": 4.813455704324584,
+              "blind_absorbed": 25.87431381680081,
+              "blind_reflected": 54.98291686070171,
+              "table_residual": 0.024589231170438593,
+              "unshaded_path_SHGC_gain": 24.427500633637933,
+              "unshaded_path_SHGC_secondary": 3.347013048493718
+            },
+            "free_float_to_logged_end": {
+              "incident": 251.9172692864786,
+              "transmitted": 115.46436445988425,
+              "glass_reflected": 79.59592249752595,
+              "outer_absorbed": 30.00167828961056,
+              "inner_absorbed": 26.696506024358325,
+              "blind_absorbed": 0.0,
+              "blind_reflected": 0.0,
+              "table_residual": 0.1587980150994547,
+              "unshaded_path_SHGC_gain": 134.02644375087394,
+              "unshaded_path_SHGC_secondary": 18.56207929098991
+            },
+            "post_logged_end": {
+              "incident": 32.040417081271364,
+              "transmitted": 14.560859168425125,
+              "glass_reflected": 10.354347461998564,
+              "outer_absorbed": 3.7646240187367135,
+              "inner_absorbed": 3.342492008091629,
+              "blind_absorbed": 0.0,
+              "blind_reflected": 0.0,
+              "table_residual": 0.018094424019432922,
+              "unshaded_path_SHGC_gain": 16.885299308929536,
+              "unshaded_path_SHGC_secondary": 2.324440140504402
+            }
+          },
+          "south": {
+            "incident": 870.2149954436646,
+            "transmitted": 317.2291197176886,
+            "glass_reflected": 240.5164216344793,
+            "outer_absorbed": 87.67600023152296,
+            "inner_absorbed": 78.83047108313274,
+            "blind_absorbed": 46.58475754886217,
+            "blind_reflected": 98.992609791332,
+            "table_residual": 0.385615436646698,
+            "unshaded_path_SHGC_gain": 371.9760149568655,
+            "unshaded_path_SHGC_secondary": 54.74689523917832
+          }
+        }
+      }
+    }
+  },
+  "thermal_sensitivity": [
+    {
+      "room_flux_W_m2": 16.464,
+      "outside_flux_into_system_W_m2": -81.536,
+      "node_temperatures_C": [
+        3.2614400000000003,
+        22.13818181818182
+      ],
+      "balance_W_m2": 0.0,
+      "U_dark_W_m2K": 1.1,
+      "closed": false,
+      "h_cavity": 2.0,
+      "transmitted_W_m2": 256.0,
+      "solar_induced_room_flux_W_m2": 38.464,
+      "total_solar_gain_W_m2": 294.464
+    },
+    {
+      "room_flux_W_m2": -9.65161290322581,
+      "outside_flux_into_system_W_m2": -169.6516129032258,
+      "node_temperatures_C": [
+        6.7860645161290325,
+        11.611870967741938,
+        18.74654377880185
+      ],
+      "balance_W_m2": 0.0,
+      "U_dark_W_m2K": 0.7096774193548386,
+      "closed": true,
+      "h_cavity": 2.0,
+      "transmitted_W_m2": 0.0,
+      "solar_induced_room_flux_W_m2": 4.541935483870963,
+      "total_solar_gain_W_m2": 4.541935483870963
+    },
+    {
+      "room_flux_W_m2": 16.464,
+      "outside_flux_into_system_W_m2": -81.536,
+      "node_temperatures_C": [
+        3.2614400000000003,
+        22.13818181818182
+      ],
+      "balance_W_m2": 0.0,
+      "U_dark_W_m2K": 1.1,
+      "closed": false,
+      "h_cavity": 5.0,
+      "transmitted_W_m2": 256.0,
+      "solar_induced_room_flux_W_m2": 38.464,
+      "total_solar_gain_W_m2": 294.464
+    },
+    {
+      "room_flux_W_m2": -12.26229508196721,
+      "outside_flux_into_system_W_m2": -172.2622950819672,
+      "node_temperatures_C": [
+        6.890491803278689,
+        9.342950819672131,
+        18.40749414519906
+      ],
+      "balance_W_m2": 0.0,
+      "U_dark_W_m2K": 0.9016393442622951,
+      "closed": true,
+      "h_cavity": 5.0,
+      "transmitted_W_m2": 0.0,
+      "solar_induced_room_flux_W_m2": 5.770491803278691,
+      "total_solar_gain_W_m2": 5.770491803278691
+    },
+    {
+      "room_flux_W_m2": 16.464,
+      "outside_flux_into_system_W_m2": -81.536,
+      "node_temperatures_C": [
+        3.2614400000000003,
+        22.13818181818182
+      ],
+      "balance_W_m2": 0.0,
+      "U_dark_W_m2K": 1.1,
+      "closed": false,
+      "h_cavity": 10.0,
+      "transmitted_W_m2": 256.0,
+      "solar_induced_room_flux_W_m2": 38.464,
+      "total_solar_gain_W_m2": 294.464
+    },
+    {
+      "room_flux_W_m2": -13.477477477477493,
+      "outside_flux_into_system_W_m2": -173.4774774774775,
+      "node_temperatures_C": [
+        6.9390990990991,
+        8.28684684684685,
+        18.24967824967826
+      ],
+      "balance_W_m2": 0.0,
+      "U_dark_W_m2K": 0.9909909909909911,
+      "closed": true,
+      "h_cavity": 10.0,
+      "transmitted_W_m2": 0.0,
+      "solar_induced_room_flux_W_m2": 6.342342342342327,
+      "total_solar_gain_W_m2": 6.342342342342327
+    }
+  ]
+}

@@ -1,0 +1,2345 @@
+{
+  "status": "PASS_equivalent_network_contract_not_EnergyPlus_validation",
+  "input_sha256": {
+    "bim": "eae806f3cdd47c014f434bae4565694321acc9740ba998b6759c82b48b5b2f5a",
+    "net": "996775ae62a5b8af401801d3984021ee3b04fc45d9169ed4d0e30b7ff6ca953a",
+    "transmission": "bb6df4bd2ce8ca123f5bfee2029cbe364b4a2732681ff989294bfe51a70f7b6b",
+    "materials": "bfb87d1189853fac5902fabe573ea7a4a002b4828b086c6633c0c072046077eb",
+    "coupled": "b3fe57c69ee347734b1cf5d7877b3363807f232e450e88c51afb56bc179eb7dd"
+  },
+  "source_ifc_sha256": "70cc8ff245fc0894201d96496c031005a5cbd7a96b22d8a1b87c5a883fb77994",
+  "source_code_sha256": {
+    "benchmark_fzk_transmission.py": "4c7599cba417feb7282e81c590edd7b339e1e93bed8c64d9023f59cbfbdfad06",
+    "benchmark_fzk_coupled_fvm.py": "ec052a6ef67951bbe621b1dec9f42545a760b07b4686411163604bddfa1e6e49",
+    "benchmark_fzk_fabric_rc.py": "d5f6cedcdbb8b3ce73da85774f2cd340f18734e9952bf78d65e58e255ddd7944",
+    "benchmark_fzk_zone_rc.py": "63cb1e9fb1be6da86afc891f3a7add33913ae55d36355b2ed62b80d4e6f75e10",
+    "benchmark_building_slab_fvm.py": "2825b1e5599ddf29f6f7b0d51127bbb9908dca61ddca3436128c52afa8b5826c"
+  },
+  "zones": [
+    {
+      "id": "347jFE2yX7IhCEIALmupEH",
+      "name": "Schlafzimmer",
+      "volume_m3": 55.18125,
+      "air_capacity_J_K": 66548.5875
+    },
+    {
+      "id": "0e_hbkIQ5DMQlIJ$2V3j_m",
+      "name": "Bad",
+      "volume_m3": 31.25675,
+      "air_capacity_J_K": 37695.6405
+    },
+    {
+      "id": "2RSCzLOBz4FAK$_wE8VckM",
+      "name": "Buero",
+      "volume_m3": 32.4625,
+      "air_capacity_J_K": 39149.775
+    },
+    {
+      "id": "0Lt8gR_E9ESeGH5uY_g9e9",
+      "name": "Wohnen",
+      "volume_m3": 64.9713749999,
+      "air_capacity_J_K": 78355.47824987938
+    },
+    {
+      "id": "3$f2p7VyLB7eox67SA_zKE",
+      "name": "Flur",
+      "volume_m3": 28.65522,
+      "air_capacity_J_K": 34558.19532
+    },
+    {
+      "id": "17JZcMFrf5tOftUTidA0d3",
+      "name": "Küche",
+      "volume_m3": 40.7636250001,
+      "air_capacity_J_K": 49160.931750120595
+    },
+    {
+      "id": "2dQFggKBb1fOc1CqZDIDlx",
+      "name": "Galerie",
+      "volume_m3": 217.532465343,
+      "air_capacity_J_K": 262344.153203658
+    }
+  ],
+  "paths": [
+    {
+      "id": "P001",
+      "boundary_ids": [
+        76685
+      ],
+      "kind": "outdoor",
+      "category": "outdoor_wall_candidate",
+      "zone_a": "347jFE2yX7IhCEIALmupEH",
+      "zone_b": null,
+      "reservoir": "outdoor",
+      "element_id": "1bzfVsJqn8De5PukCrqylz",
+      "element_name": "Wand-Ext-ERDG-2",
+      "ifc_class": "IfcWallStandardCase",
+      "area_m2": 7.724999838186001,
+      "U_W_m2K": 0.4,
+      "H_W_K": 3.0899999352744008,
+      "storage_mode": "distributed_wall",
+      "storage_cells": 16,
+      "storage_capacity_J_K": 2780999.9417469604,
+      "material_candidates": [
+        {
+          "candidate": "lightweight_cast",
+          "thickness_m": 0.3,
+          "density_kg_m3": 1200.0,
+          "cp_J_kgK": 1000.0
+        }
+      ],
+      "effective_k_W_mK": 0.12,
+      "series_resistances_K_W": [
+        0.010113268820254817,
+        0.020226537640509634,
+        0.020226537640509634,
+        0.020226537640509634,
+        0.020226537640509634,
+        0.020226537640509634,
+        0.020226537640509634,
+        0.020226537640509634,
+        0.020226537640509634,
+        0.020226537640509634,
+        0.020226537640509634,
+        0.020226537640509634,
+        0.020226537640509634,
+        0.020226537640509634,
+        0.020226537640509634,
+        0.020226537640509634,
+        0.010113268820254817
+      ]
+    },
+    {
+      "id": "P002",
+      "boundary_ids": [
+        76714
+      ],
+      "kind": "outdoor",
+      "category": "outdoor_wall_candidate",
+      "zone_a": "347jFE2yX7IhCEIALmupEH",
+      "zone_b": null,
+      "reservoir": "outdoor",
+      "element_id": "25fsbPyk15VvuXI$yNKenK",
+      "element_name": "Wand-Ext-ERDG-3",
+      "ifc_class": "IfcWallStandardCase",
+      "area_m2": 11.225000082720001,
+      "U_W_m2K": 0.4,
+      "H_W_K": 4.490000033088001,
+      "storage_mode": "distributed_wall",
+      "storage_cells": 16,
+      "storage_capacity_J_K": 4041000.0297792004,
+      "material_candidates": [
+        {
+          "candidate": "lightweight_cast",
+          "thickness_m": 0.3,
+          "density_kg_m3": 1200.0,
+          "cp_J_kgK": 1000.0
+        }
+      ],
+      "effective_k_W_mK": 0.12,
+      "series_resistances_K_W": [
+        0.006959910861850883,
+        0.013919821723701766,
+        0.013919821723701766,
+        0.013919821723701766,
+        0.013919821723701766,
+        0.013919821723701766,
+        0.013919821723701766,
+        0.013919821723701766,
+        0.013919821723701766,
+        0.013919821723701766,
+        0.013919821723701766,
+        0.013919821723701766,
+        0.013919821723701766,
+        0.013919821723701766,
+        0.013919821723701766,
+        0.013919821723701766,
+        0.006959910861850883
+      ]
+    },
+    {
+      "id": "P003",
+      "boundary_ids": [
+        76743
+      ],
+      "kind": "outdoor",
+      "category": "outdoor_window_candidate",
+      "zone_a": "347jFE2yX7IhCEIALmupEH",
+      "zone_b": null,
+      "reservoir": "outdoor",
+      "element_id": "1DiYqhfzH9xxuJdVHwXCNa",
+      "element_name": "EG-Fenster-3",
+      "ifc_class": "IfcWindow",
+      "area_m2": 2.4,
+      "U_W_m2K": 1.4,
+      "H_W_K": 3.36,
+      "storage_mode": "resistance_only",
+      "storage_cells": 0,
+      "storage_capacity_J_K": 0.0,
+      "material_candidates": [],
+      "effective_k_W_mK": null,
+      "series_resistances_K_W": [
+        0.2976190476190476
+      ]
+    },
+    {
+      "id": "P004",
+      "boundary_ids": [
+        76772
+      ],
+      "kind": "outdoor",
+      "category": "outdoor_window_candidate",
+      "zone_a": "347jFE2yX7IhCEIALmupEH",
+      "zone_b": null,
+      "reservoir": "outdoor",
+      "element_id": "13aSY79zb8fP4HApEJ0z_e",
+      "element_name": "EG-Fenster-8",
+      "ifc_class": "IfcWindow",
+      "area_m2": 2.4,
+      "U_W_m2K": 1.4,
+      "H_W_K": 3.36,
+      "storage_mode": "resistance_only",
+      "storage_cells": 0,
+      "storage_capacity_J_K": 0.0,
+      "material_candidates": [],
+      "effective_k_W_mK": null,
+      "series_resistances_K_W": [
+        0.2976190476190476
+      ]
+    },
+    {
+      "id": "P005",
+      "boundary_ids": [
+        76973
+      ],
+      "kind": "outdoor",
+      "category": "outdoor_wall_candidate",
+      "zone_a": "0e_hbkIQ5DMQlIJ$2V3j_m",
+      "zone_b": null,
+      "reservoir": "outdoor",
+      "element_id": "1bzfVsJqn8De5PukCrqylz",
+      "element_name": "Wand-Ext-ERDG-2",
+      "ifc_class": "IfcWallStandardCase",
+      "area_m2": 6.0249998726944,
+      "U_W_m2K": 0.4,
+      "H_W_K": 2.40999994907776,
+      "storage_mode": "distributed_wall",
+      "storage_cells": 16,
+      "storage_capacity_J_K": 2168999.954169984,
+      "material_candidates": [
+        {
+          "candidate": "lightweight_cast",
+          "thickness_m": 0.3,
+          "density_kg_m3": 1200.0,
+          "cp_J_kgK": 1000.0
+        }
+      ],
+      "effective_k_W_mK": 0.12,
+      "series_resistances_K_W": [
+        0.012966805253236005,
+        0.02593361050647201,
+        0.02593361050647201,
+        0.02593361050647201,
+        0.02593361050647201,
+        0.02593361050647201,
+        0.02593361050647201,
+        0.02593361050647201,
+        0.02593361050647201,
+        0.02593361050647201,
+        0.02593361050647201,
+        0.02593361050647201,
+        0.02593361050647201,
+        0.02593361050647201,
+        0.02593361050647201,
+        0.02593361050647201,
+        0.012966805253236005
+      ]
+    },
+    {
+      "id": "P006",
+      "boundary_ids": [
+        77001
+      ],
+      "kind": "outdoor",
+      "category": "outdoor_window_candidate",
+      "zone_a": "0e_hbkIQ5DMQlIJ$2V3j_m",
+      "zone_b": null,
+      "reservoir": "outdoor",
+      "element_id": "2Q9w7oRXP249jBobEMVqlZ",
+      "element_name": "EG-Fenster-2",
+      "ifc_class": "IfcWindow",
+      "area_m2": 2.4,
+      "U_W_m2K": 1.4,
+      "H_W_K": 3.36,
+      "storage_mode": "resistance_only",
+      "storage_cells": 0,
+      "storage_capacity_J_K": 0.0,
+      "material_candidates": [],
+      "effective_k_W_mK": null,
+      "series_resistances_K_W": [
+        0.2976190476190476
+      ]
+    },
+    {
+      "id": "P007",
+      "boundary_ids": [
+        77172
+      ],
+      "kind": "outdoor",
+      "category": "outdoor_wall_candidate",
+      "zone_a": "2RSCzLOBz4FAK$_wE8VckM",
+      "zone_b": null,
+      "reservoir": "outdoor",
+      "element_id": "1bzfVsJqn8De5PukCrqylz",
+      "element_name": "Wand-Ext-ERDG-2",
+      "ifc_class": "IfcWallStandardCase",
+      "area_m2": 6.349999959769999,
+      "U_W_m2K": 0.4,
+      "H_W_K": 2.539999983908,
+      "storage_mode": "distributed_wall",
+      "storage_cells": 16,
+      "storage_capacity_J_K": 2285999.9855171996,
+      "material_candidates": [
+        {
+          "candidate": "lightweight_cast",
+          "thickness_m": 0.3,
+          "density_kg_m3": 1200.0,
+          "cp_J_kgK": 1000.0
+        }
+      ],
+      "effective_k_W_mK": 0.12,
+      "series_resistances_K_W": [
+        0.012303149684244995,
+        0.02460629936848999,
+        0.02460629936848999,
+        0.02460629936848999,
+        0.02460629936848999,
+        0.02460629936848999,
+        0.02460629936848999,
+        0.02460629936848999,
+        0.02460629936848999,
+        0.02460629936848999,
+        0.02460629936848999,
+        0.02460629936848999,
+        0.02460629936848999,
+        0.02460629936848999,
+        0.02460629936848999,
+        0.02460629936848999,
+        0.012303149684244995
+      ]
+    },
+    {
+      "id": "P008",
+      "boundary_ids": [
+        77200
+      ],
+      "kind": "outdoor",
+      "category": "outdoor_wall_candidate",
+      "zone_a": "2RSCzLOBz4FAK$_wE8VckM",
+      "zone_b": null,
+      "reservoir": "outdoor",
+      "element_id": "3rPX_Juz59peXXY6wDJl18",
+      "element_name": "Wand-Ext-ERDG-1",
+      "ifc_class": "IfcWallStandardCase",
+      "area_m2": 6.874999840421001,
+      "U_W_m2K": 0.4,
+      "H_W_K": 2.7499999361684004,
+      "storage_mode": "distributed_wall",
+      "storage_cells": 16,
+      "storage_capacity_J_K": 2474999.9425515602,
+      "material_candidates": [
+        {
+          "candidate": "lightweight_cast",
+          "thickness_m": 0.3,
+          "density_kg_m3": 1200.0,
+          "cp_J_kgK": 1000.0
+        }
+      ],
+      "effective_k_W_mK": 0.12,
+      "series_resistances_K_W": [
+        0.01136363662740331,
+        0.02272727325480662,
+        0.02272727325480662,
+        0.02272727325480662,
+        0.02272727325480662,
+        0.02272727325480662,
+        0.02272727325480662,
+        0.02272727325480662,
+        0.02272727325480662,
+        0.02272727325480662,
+        0.02272727325480662,
+        0.02272727325480662,
+        0.02272727325480662,
+        0.02272727325480662,
+        0.02272727325480662,
+        0.02272727325480662,
+        0.01136363662740331
+      ]
+    },
+    {
+      "id": "P009",
+      "boundary_ids": [
+        77229
+      ],
+      "kind": "outdoor",
+      "category": "outdoor_window_candidate",
+      "zone_a": "2RSCzLOBz4FAK$_wE8VckM",
+      "zone_b": null,
+      "reservoir": "outdoor",
+      "element_id": "1TAI4ouKX4Xx4lBDZIu5qM",
+      "element_name": "EG-Fenster-1",
+      "ifc_class": "IfcWindow",
+      "area_m2": 2.4,
+      "U_W_m2K": 1.4,
+      "H_W_K": 3.36,
+      "storage_mode": "resistance_only",
+      "storage_cells": 0,
+      "storage_capacity_J_K": 0.0,
+      "material_candidates": [],
+      "effective_k_W_mK": null,
+      "series_resistances_K_W": [
+        0.2976190476190476
+      ]
+    },
+    {
+      "id": "P010",
+      "boundary_ids": [
+        77258
+      ],
+      "kind": "outdoor",
+      "category": "outdoor_window_candidate",
+      "zone_a": "2RSCzLOBz4FAK$_wE8VckM",
+      "zone_b": null,
+      "reservoir": "outdoor",
+      "element_id": "1srAI$R4T8ihLXSNHmUSET",
+      "element_name": "EG-Fenster-6",
+      "ifc_class": "IfcWindow",
+      "area_m2": 2.4,
+      "U_W_m2K": 1.4,
+      "H_W_K": 3.36,
+      "storage_mode": "resistance_only",
+      "storage_cells": 0,
+      "storage_capacity_J_K": 0.0,
+      "material_candidates": [],
+      "effective_k_W_mK": null,
+      "series_resistances_K_W": [
+        0.2976190476190476
+      ]
+    },
+    {
+      "id": "P011",
+      "boundary_ids": [
+        77484
+      ],
+      "kind": "outdoor",
+      "category": "outdoor_wall_candidate",
+      "zone_a": "0Lt8gR_E9ESeGH5uY_g9e9",
+      "zone_b": null,
+      "reservoir": "outdoor",
+      "element_id": "16DNNqzfP2thtfaOflvsKA",
+      "element_name": "Wand-Ext-ERDG-4",
+      "ifc_class": "IfcWallStandardCase",
+      "area_m2": 10.338750057993098,
+      "U_W_m2K": 0.4,
+      "H_W_K": 4.135500023197239,
+      "storage_mode": "distributed_wall",
+      "storage_cells": 16,
+      "storage_capacity_J_K": 3721950.020877515,
+      "material_candidates": [
+        {
+          "candidate": "lightweight_cast",
+          "thickness_m": 0.3,
+          "density_kg_m3": 1200.0,
+          "cp_J_kgK": 1000.0
+        }
+      ],
+      "effective_k_W_mK": 0.12,
+      "series_resistances_K_W": [
+        0.007556522748085971,
+        0.015113045496171942,
+        0.015113045496171942,
+        0.015113045496171942,
+        0.015113045496171942,
+        0.015113045496171942,
+        0.015113045496171942,
+        0.015113045496171942,
+        0.015113045496171942,
+        0.015113045496171942,
+        0.015113045496171942,
+        0.015113045496171942,
+        0.015113045496171942,
+        0.015113045496171942,
+        0.015113045496171942,
+        0.015113045496171942,
+        0.007556522748085971
+      ]
+    },
+    {
+      "id": "P012",
+      "boundary_ids": [
+        77513
+      ],
+      "kind": "outdoor",
+      "category": "outdoor_wall_candidate",
+      "zone_a": "0Lt8gR_E9ESeGH5uY_g9e9",
+      "zone_b": null,
+      "reservoir": "outdoor",
+      "element_id": "25fsbPyk15VvuXI$yNKenK",
+      "element_name": "Wand-Ext-ERDG-3",
+      "ifc_class": "IfcWallStandardCase",
+      "area_m2": 6.874999840421001,
+      "U_W_m2K": 0.4,
+      "H_W_K": 2.7499999361684004,
+      "storage_mode": "distributed_wall",
+      "storage_cells": 16,
+      "storage_capacity_J_K": 2474999.9425515602,
+      "material_candidates": [
+        {
+          "candidate": "lightweight_cast",
+          "thickness_m": 0.3,
+          "density_kg_m3": 1200.0,
+          "cp_J_kgK": 1000.0
+        }
+      ],
+      "effective_k_W_mK": 0.12,
+      "series_resistances_K_W": [
+        0.01136363662740331,
+        0.02272727325480662,
+        0.02272727325480662,
+        0.02272727325480662,
+        0.02272727325480662,
+        0.02272727325480662,
+        0.02272727325480662,
+        0.02272727325480662,
+        0.02272727325480662,
+        0.02272727325480662,
+        0.02272727325480662,
+        0.02272727325480662,
+        0.02272727325480662,
+        0.02272727325480662,
+        0.02272727325480662,
+        0.02272727325480662,
+        0.01136363662740331
+      ]
+    },
+    {
+      "id": "P013",
+      "boundary_ids": [
+        77541
+      ],
+      "kind": "outdoor",
+      "category": "outdoor_door_candidate",
+      "zone_a": "0Lt8gR_E9ESeGH5uY_g9e9",
+      "zone_b": null,
+      "reservoir": "outdoor",
+      "element_id": "1M$gxUrX1Fiwe3P64ww7U5",
+      "element_name": "Terrassentuer",
+      "ifc_class": "IfcDoor",
+      "area_m2": 4.7737499955825005,
+      "U_W_m2K": 1.4,
+      "H_W_K": 6.6832499938155,
+      "storage_mode": "resistance_only",
+      "storage_cells": 0,
+      "storage_capacity_J_K": 0.0,
+      "material_candidates": [],
+      "effective_k_W_mK": null,
+      "series_resistances_K_W": [
+        0.1496278009838586
+      ]
+    },
+    {
+      "id": "P014",
+      "boundary_ids": [
+        77570
+      ],
+      "kind": "outdoor",
+      "category": "outdoor_window_candidate",
+      "zone_a": "0Lt8gR_E9ESeGH5uY_g9e9",
+      "zone_b": null,
+      "reservoir": "outdoor",
+      "element_id": "3BFcylCsX74PQAoRAe5fNv",
+      "element_name": "EG-Fenster-5",
+      "ifc_class": "IfcWindow",
+      "area_m2": 2.4,
+      "U_W_m2K": 1.4,
+      "H_W_K": 3.36,
+      "storage_mode": "resistance_only",
+      "storage_cells": 0,
+      "storage_capacity_J_K": 0.0,
+      "material_candidates": [],
+      "effective_k_W_mK": null,
+      "series_resistances_K_W": [
+        0.2976190476190476
+      ]
+    },
+    {
+      "id": "P015",
+      "boundary_ids": [
+        77599
+      ],
+      "kind": "outdoor",
+      "category": "outdoor_window_candidate",
+      "zone_a": "0Lt8gR_E9ESeGH5uY_g9e9",
+      "zone_b": null,
+      "reservoir": "outdoor",
+      "element_id": "2EQh_jhP1B_A_AMuSJc5E0",
+      "element_name": "EG-Fenster-9",
+      "ifc_class": "IfcWindow",
+      "area_m2": 2.4,
+      "U_W_m2K": 1.4,
+      "H_W_K": 3.36,
+      "storage_mode": "resistance_only",
+      "storage_cells": 0,
+      "storage_capacity_J_K": 0.0,
+      "material_candidates": [],
+      "effective_k_W_mK": null,
+      "series_resistances_K_W": [
+        0.2976190476190476
+      ]
+    },
+    {
+      "id": "P016",
+      "boundary_ids": [
+        78069
+      ],
+      "kind": "outdoor",
+      "category": "outdoor_wall_candidate",
+      "zone_a": "3$f2p7VyLB7eox67SA_zKE",
+      "zone_b": null,
+      "reservoir": "outdoor",
+      "element_id": "3rPX_Juz59peXXY6wDJl18",
+      "element_name": "Wand-Ext-ERDG-1",
+      "ifc_class": "IfcWallStandardCase",
+      "area_m2": 1.7199003243488984,
+      "U_W_m2K": 0.4,
+      "H_W_K": 0.6879601297395594,
+      "storage_mode": "distributed_wall",
+      "storage_cells": 16,
+      "storage_capacity_J_K": 619164.1167656033,
+      "material_candidates": [
+        {
+          "candidate": "lightweight_cast",
+          "thickness_m": 0.3,
+          "density_kg_m3": 1200.0,
+          "cp_J_kgK": 1000.0
+        }
+      ],
+      "effective_k_W_mK": 0.12,
+      "series_resistances_K_W": [
+        0.04542414400065639,
+        0.09084828800131278,
+        0.09084828800131278,
+        0.09084828800131278,
+        0.09084828800131278,
+        0.09084828800131278,
+        0.09084828800131278,
+        0.09084828800131278,
+        0.09084828800131278,
+        0.09084828800131278,
+        0.09084828800131278,
+        0.09084828800131278,
+        0.09084828800131278,
+        0.09084828800131278,
+        0.09084828800131278,
+        0.09084828800131278,
+        0.04542414400065639
+      ]
+    },
+    {
+      "id": "P017",
+      "boundary_ids": [
+        78097
+      ],
+      "kind": "outdoor",
+      "category": "outdoor_door_candidate",
+      "zone_a": "3$f2p7VyLB7eox67SA_zKE",
+      "zone_b": null,
+      "reservoir": "outdoor",
+      "element_id": "2jTRqchjf7oB0yhQ6462T0",
+      "element_name": "Haustuer",
+      "ifc_class": "IfcDoor",
+      "area_m2": 2.0300999811261,
+      "U_W_m2K": 1.4,
+      "H_W_K": 2.8421399735765394,
+      "storage_mode": "resistance_only",
+      "storage_cells": 0,
+      "storage_capacity_J_K": 0.0,
+      "material_candidates": [],
+      "effective_k_W_mK": null,
+      "series_resistances_K_W": [
+        0.3518475547640264
+      ]
+    },
+    {
+      "id": "P018",
+      "boundary_ids": [
+        78271
+      ],
+      "kind": "outdoor",
+      "category": "outdoor_wall_candidate",
+      "zone_a": "17JZcMFrf5tOftUTidA0d3",
+      "zone_b": null,
+      "reservoir": "outdoor",
+      "element_id": "16DNNqzfP2thtfaOflvsKA",
+      "element_name": "Wand-Ext-ERDG-4",
+      "ifc_class": "IfcWallStandardCase",
+      "area_m2": 8.5874997425924,
+      "U_W_m2K": 0.4,
+      "H_W_K": 3.4349998970369597,
+      "storage_mode": "distributed_wall",
+      "storage_cells": 16,
+      "storage_capacity_J_K": 3091499.9073332637,
+      "material_candidates": [
+        {
+          "candidate": "lightweight_cast",
+          "thickness_m": 0.3,
+          "density_kg_m3": 1200.0,
+          "cp_J_kgK": 1000.0
+        }
+      ],
+      "effective_k_W_mK": 0.12,
+      "series_resistances_K_W": [
+        0.009097525745766786,
+        0.01819505149153357,
+        0.01819505149153357,
+        0.01819505149153357,
+        0.01819505149153357,
+        0.01819505149153357,
+        0.01819505149153357,
+        0.01819505149153357,
+        0.01819505149153357,
+        0.01819505149153357,
+        0.01819505149153357,
+        0.01819505149153357,
+        0.01819505149153357,
+        0.01819505149153357,
+        0.01819505149153357,
+        0.01819505149153357,
+        0.009097525745766786
+      ]
+    },
+    {
+      "id": "P019",
+      "boundary_ids": [
+        78299
+      ],
+      "kind": "outdoor",
+      "category": "outdoor_wall_candidate",
+      "zone_a": "17JZcMFrf5tOftUTidA0d3",
+      "zone_b": null,
+      "reservoir": "outdoor",
+      "element_id": "3rPX_Juz59peXXY6wDJl18",
+      "element_name": "Wand-Ext-ERDG-1",
+      "ifc_class": "IfcWallStandardCase",
+      "area_m2": 6.874999840421001,
+      "U_W_m2K": 0.4,
+      "H_W_K": 2.7499999361684004,
+      "storage_mode": "distributed_wall",
+      "storage_cells": 16,
+      "storage_capacity_J_K": 2474999.9425515602,
+      "material_candidates": [
+        {
+          "candidate": "lightweight_cast",
+          "thickness_m": 0.3,
+          "density_kg_m3": 1200.0,
+          "cp_J_kgK": 1000.0
+        }
+      ],
+      "effective_k_W_mK": 0.12,
+      "series_resistances_K_W": [
+        0.01136363662740331,
+        0.02272727325480662,
+        0.02272727325480662,
+        0.02272727325480662,
+        0.02272727325480662,
+        0.02272727325480662,
+        0.02272727325480662,
+        0.02272727325480662,
+        0.02272727325480662,
+        0.02272727325480662,
+        0.02272727325480662,
+        0.02272727325480662,
+        0.02272727325480662,
+        0.02272727325480662,
+        0.02272727325480662,
+        0.02272727325480662,
+        0.01136363662740331
+      ]
+    },
+    {
+      "id": "P020",
+      "boundary_ids": [
+        78327
+      ],
+      "kind": "outdoor",
+      "category": "outdoor_window_candidate",
+      "zone_a": "17JZcMFrf5tOftUTidA0d3",
+      "zone_b": null,
+      "reservoir": "outdoor",
+      "element_id": "25nJxEpYf8LRDJNkMUVO0m",
+      "element_name": "EG-Fenster-4",
+      "ifc_class": "IfcWindow",
+      "area_m2": 2.4,
+      "U_W_m2K": 1.4,
+      "H_W_K": 3.36,
+      "storage_mode": "resistance_only",
+      "storage_cells": 0,
+      "storage_capacity_J_K": 0.0,
+      "material_candidates": [],
+      "effective_k_W_mK": null,
+      "series_resistances_K_W": [
+        0.2976190476190476
+      ]
+    },
+    {
+      "id": "P021",
+      "boundary_ids": [
+        78356
+      ],
+      "kind": "outdoor",
+      "category": "outdoor_window_candidate",
+      "zone_a": "17JZcMFrf5tOftUTidA0d3",
+      "zone_b": null,
+      "reservoir": "outdoor",
+      "element_id": "0B1RwEzzP3CfME5NR$Vqh5",
+      "element_name": "EG-Fenster-7",
+      "ifc_class": "IfcWindow",
+      "area_m2": 2.4,
+      "U_W_m2K": 1.4,
+      "H_W_K": 3.36,
+      "storage_mode": "resistance_only",
+      "storage_cells": 0,
+      "storage_capacity_J_K": 0.0,
+      "material_candidates": [],
+      "effective_k_W_mK": null,
+      "series_resistances_K_W": [
+        0.2976190476190476
+      ]
+    },
+    {
+      "id": "P022",
+      "boundary_ids": [
+        78740
+      ],
+      "kind": "outdoor",
+      "category": "outdoor_window_candidate",
+      "zone_a": "2dQFggKBb1fOc1CqZDIDlx",
+      "zone_b": null,
+      "reservoir": "outdoor",
+      "element_id": "1zOBw0Gej5Wf0QAJfHnOc0",
+      "element_name": "OG-Fenster-2",
+      "ifc_class": "IfcWindow",
+      "area_m2": 0.784137124935133,
+      "U_W_m2K": 1.4,
+      "H_W_K": 1.097791974909186,
+      "storage_mode": "resistance_only",
+      "storage_cells": 0,
+      "storage_capacity_J_K": 0.0,
+      "material_candidates": [],
+      "effective_k_W_mK": null,
+      "series_resistances_K_W": [
+        0.9109193935241914
+      ]
+    },
+    {
+      "id": "P023",
+      "boundary_ids": [
+        78769
+      ],
+      "kind": "outdoor",
+      "category": "outdoor_roof_candidate",
+      "zone_a": "2dQFggKBb1fOc1CqZDIDlx",
+      "zone_b": null,
+      "reservoir": "outdoor",
+      "element_id": "2IxUUNUVPB6Ob$eicCfP2N",
+      "element_name": "Dach-2",
+      "ifc_class": "IfcSlab",
+      "area_m2": 61.868856478087444,
+      "U_W_m2K": 0.3,
+      "H_W_K": 18.56065694342623,
+      "storage_mode": "resistance_only",
+      "storage_cells": 0,
+      "storage_capacity_J_K": 0.0,
+      "material_candidates": [],
+      "effective_k_W_mK": null,
+      "series_resistances_K_W": [
+        0.05387740331864587
+      ]
+    },
+    {
+      "id": "P024",
+      "boundary_ids": [
+        78798
+      ],
+      "kind": "outdoor",
+      "category": "outdoor_roof_candidate",
+      "zone_a": "2dQFggKBb1fOc1CqZDIDlx",
+      "zone_b": null,
+      "reservoir": "outdoor",
+      "element_id": "07Enbsqm9C7AQC9iyBwfSD",
+      "element_name": "Dach-1",
+      "ifc_class": "IfcSlab",
+      "area_m2": 61.868856478087444,
+      "U_W_m2K": 0.3,
+      "H_W_K": 18.56065694342623,
+      "storage_mode": "resistance_only",
+      "storage_cells": 0,
+      "storage_capacity_J_K": 0.0,
+      "material_candidates": [],
+      "effective_k_W_mK": null,
+      "series_resistances_K_W": [
+        0.05387740331864587
+      ]
+    },
+    {
+      "id": "P025",
+      "boundary_ids": [
+        78987
+      ],
+      "kind": "outdoor",
+      "category": "outdoor_window_candidate",
+      "zone_a": "2dQFggKBb1fOc1CqZDIDlx",
+      "zone_b": null,
+      "reservoir": "outdoor",
+      "element_id": "2ACmFFQhT1Ouf0x4YRUh9m",
+      "element_name": "OG-Fenster-1",
+      "ifc_class": "IfcWindow",
+      "area_m2": 0.7841371249351334,
+      "U_W_m2K": 1.4,
+      "H_W_K": 1.0977919749091867,
+      "storage_mode": "resistance_only",
+      "storage_cells": 0,
+      "storage_capacity_J_K": 0.0,
+      "material_candidates": [],
+      "effective_k_W_mK": null,
+      "series_resistances_K_W": [
+        0.9109193935241908
+      ]
+    },
+    {
+      "id": "P026",
+      "boundary_ids": [
+        79018
+      ],
+      "kind": "outdoor",
+      "category": "outdoor_wall_candidate",
+      "zone_a": "2dQFggKBb1fOc1CqZDIDlx",
+      "zone_b": null,
+      "reservoir": "outdoor",
+      "element_id": "3VCarUKgH1buLo22Ozxe6J",
+      "element_name": "Wand-Ext-OG-3",
+      "ifc_class": "IfcWallStandardCase",
+      "area_m2": 18.29765808057367,
+      "U_W_m2K": 0.4,
+      "H_W_K": 7.3190632322294675,
+      "storage_mode": "distributed_wall",
+      "storage_cells": 16,
+      "storage_capacity_J_K": 6587156.90900652,
+      "material_candidates": [
+        {
+          "candidate": "lightweight_cast",
+          "thickness_m": 0.3,
+          "density_kg_m3": 1200.0,
+          "cp_J_kgK": 1000.0
+        }
+      ],
+      "effective_k_W_mK": 0.12,
+      "series_resistances_K_W": [
+        0.004269672088962252,
+        0.008539344177924504,
+        0.008539344177924504,
+        0.008539344177924504,
+        0.008539344177924504,
+        0.008539344177924504,
+        0.008539344177924504,
+        0.008539344177924504,
+        0.008539344177924504,
+        0.008539344177924504,
+        0.008539344177924504,
+        0.008539344177924504,
+        0.008539344177924504,
+        0.008539344177924504,
+        0.008539344177924504,
+        0.008539344177924504,
+        0.004269672088962252
+      ]
+    },
+    {
+      "id": "P027",
+      "boundary_ids": [
+        79047
+      ],
+      "kind": "outdoor",
+      "category": "outdoor_wall_candidate",
+      "zone_a": "2dQFggKBb1fOc1CqZDIDlx",
+      "zone_b": null,
+      "reservoir": "outdoor",
+      "element_id": "3Ttjr$59XEWfWN1WUHjelZ",
+      "element_name": "Wand-Ext-OG-4",
+      "ifc_class": "IfcWallStandardCase",
+      "area_m2": 7.674537920629801,
+      "U_W_m2K": 0.4,
+      "H_W_K": 3.0698151682519206,
+      "storage_mode": "distributed_wall",
+      "storage_cells": 16,
+      "storage_capacity_J_K": 2762833.6514267283,
+      "material_candidates": [
+        {
+          "candidate": "lightweight_cast",
+          "thickness_m": 0.3,
+          "density_kg_m3": 1200.0,
+          "cp_J_kgK": 1000.0
+        }
+      ],
+      "effective_k_W_mK": 0.12,
+      "series_resistances_K_W": [
+        0.010179765975224834,
+        0.020359531950449667,
+        0.020359531950449667,
+        0.020359531950449667,
+        0.020359531950449667,
+        0.020359531950449667,
+        0.020359531950449667,
+        0.020359531950449667,
+        0.020359531950449667,
+        0.020359531950449667,
+        0.020359531950449667,
+        0.020359531950449667,
+        0.020359531950449667,
+        0.020359531950449667,
+        0.020359531950449667,
+        0.020359531950449667,
+        0.010179765975224834
+      ]
+    },
+    {
+      "id": "P028",
+      "boundary_ids": [
+        79078
+      ],
+      "kind": "outdoor",
+      "category": "outdoor_wall_candidate",
+      "zone_a": "2dQFggKBb1fOc1CqZDIDlx",
+      "zone_b": null,
+      "reservoir": "outdoor",
+      "element_id": "0knNIAVBPBFvBy_m5QVHsU",
+      "element_name": "Wand-Ext-OG-1",
+      "ifc_class": "IfcWallStandardCase",
+      "area_m2": 18.297658080567498,
+      "U_W_m2K": 0.4,
+      "H_W_K": 7.319063232226999,
+      "storage_mode": "distributed_wall",
+      "storage_cells": 16,
+      "storage_capacity_J_K": 6587156.909004299,
+      "material_candidates": [
+        {
+          "candidate": "lightweight_cast",
+          "thickness_m": 0.3,
+          "density_kg_m3": 1200.0,
+          "cp_J_kgK": 1000.0
+        }
+      ],
+      "effective_k_W_mK": 0.12,
+      "series_resistances_K_W": [
+        0.004269672088963692,
+        0.008539344177927384,
+        0.008539344177927384,
+        0.008539344177927384,
+        0.008539344177927384,
+        0.008539344177927384,
+        0.008539344177927384,
+        0.008539344177927384,
+        0.008539344177927384,
+        0.008539344177927384,
+        0.008539344177927384,
+        0.008539344177927384,
+        0.008539344177927384,
+        0.008539344177927384,
+        0.008539344177927384,
+        0.008539344177927384,
+        0.004269672088963692
+      ]
+    },
+    {
+      "id": "P029",
+      "boundary_ids": [
+        79107
+      ],
+      "kind": "outdoor",
+      "category": "outdoor_wall_candidate",
+      "zone_a": "2dQFggKBb1fOc1CqZDIDlx",
+      "zone_b": null,
+      "reservoir": "outdoor",
+      "element_id": "25OWQvmXj5BPgyergP43tY",
+      "element_name": "Wand-Ext-OG-2",
+      "ifc_class": "IfcWallStandardCase",
+      "area_m2": 7.674537920629801,
+      "U_W_m2K": 0.4,
+      "H_W_K": 3.0698151682519206,
+      "storage_mode": "distributed_wall",
+      "storage_cells": 16,
+      "storage_capacity_J_K": 2762833.6514267283,
+      "material_candidates": [
+        {
+          "candidate": "lightweight_cast",
+          "thickness_m": 0.3,
+          "density_kg_m3": 1200.0,
+          "cp_J_kgK": 1000.0
+        }
+      ],
+      "effective_k_W_mK": 0.12,
+      "series_resistances_K_W": [
+        0.010179765975224834,
+        0.020359531950449667,
+        0.020359531950449667,
+        0.020359531950449667,
+        0.020359531950449667,
+        0.020359531950449667,
+        0.020359531950449667,
+        0.020359531950449667,
+        0.020359531950449667,
+        0.020359531950449667,
+        0.020359531950449667,
+        0.020359531950449667,
+        0.020359531950449667,
+        0.020359531950449667,
+        0.020359531950449667,
+        0.020359531950449667,
+        0.010179765975224834
+      ]
+    },
+    {
+      "id": "P030",
+      "boundary_ids": [
+        76656
+      ],
+      "kind": "ground",
+      "category": "ground_candidate",
+      "zone_a": "347jFE2yX7IhCEIALmupEH",
+      "zone_b": null,
+      "reservoir": "ground",
+      "element_id": "1pPHnf7cXCpPsNEnQf8_6B",
+      "element_name": "Bodenplatte",
+      "ifc_class": "IfcSlab",
+      "area_m2": 22.072499999999998,
+      "U_W_m2K": 0.4,
+      "H_W_K": 8.828999999999999,
+      "storage_mode": "lumped_ground_proxy",
+      "storage_cells": 1,
+      "storage_capacity_J_K": 9270449.999999998,
+      "material_candidates": [
+        {
+          "candidate": "reinforced_reference",
+          "thickness_m": 0.2,
+          "density_kg_m3": 2500.0,
+          "cp_J_kgK": 840.0
+        }
+      ],
+      "effective_k_W_mK": null,
+      "series_resistances_K_W": [
+        0.056631555102503124,
+        0.056631555102503124
+      ]
+    },
+    {
+      "id": "P031",
+      "boundary_ids": [
+        76945
+      ],
+      "kind": "ground",
+      "category": "ground_candidate",
+      "zone_a": "0e_hbkIQ5DMQlIJ$2V3j_m",
+      "zone_b": null,
+      "reservoir": "ground",
+      "element_id": "1pPHnf7cXCpPsNEnQf8_6B",
+      "element_name": "Bodenplatte",
+      "ifc_class": "IfcSlab",
+      "area_m2": 12.5027,
+      "U_W_m2K": 0.4,
+      "H_W_K": 5.001080000000001,
+      "storage_mode": "lumped_ground_proxy",
+      "storage_cells": 1,
+      "storage_capacity_J_K": 5251134.000000001,
+      "material_candidates": [
+        {
+          "candidate": "reinforced_reference",
+          "thickness_m": 0.2,
+          "density_kg_m3": 2500.0,
+          "cp_J_kgK": 840.0
+        }
+      ],
+      "effective_k_W_mK": null,
+      "series_resistances_K_W": [
+        0.09997840466459243,
+        0.09997840466459243
+      ]
+    },
+    {
+      "id": "P032",
+      "boundary_ids": [
+        77144
+      ],
+      "kind": "ground",
+      "category": "ground_candidate",
+      "zone_a": "2RSCzLOBz4FAK$_wE8VckM",
+      "zone_b": null,
+      "reservoir": "ground",
+      "element_id": "1pPHnf7cXCpPsNEnQf8_6B",
+      "element_name": "Bodenplatte",
+      "ifc_class": "IfcSlab",
+      "area_m2": 12.985,
+      "U_W_m2K": 0.4,
+      "H_W_K": 5.194,
+      "storage_mode": "lumped_ground_proxy",
+      "storage_cells": 1,
+      "storage_capacity_J_K": 5453700.0,
+      "material_candidates": [
+        {
+          "candidate": "reinforced_reference",
+          "thickness_m": 0.2,
+          "density_kg_m3": 2500.0,
+          "cp_J_kgK": 840.0
+        }
+      ],
+      "effective_k_W_mK": null,
+      "series_resistances_K_W": [
+        0.09626492106276473,
+        0.09626492106276473
+      ]
+    },
+    {
+      "id": "P033",
+      "boundary_ids": [
+        77456
+      ],
+      "kind": "ground",
+      "category": "ground_candidate",
+      "zone_a": "0Lt8gR_E9ESeGH5uY_g9e9",
+      "zone_b": null,
+      "reservoir": "ground",
+      "element_id": "1pPHnf7cXCpPsNEnQf8_6B",
+      "element_name": "Bodenplatte",
+      "ifc_class": "IfcSlab",
+      "area_m2": 25.9885499999629,
+      "U_W_m2K": 0.4,
+      "H_W_K": 10.39541999998516,
+      "storage_mode": "lumped_ground_proxy",
+      "storage_cells": 1,
+      "storage_capacity_J_K": 10915190.999984417,
+      "material_candidates": [
+        {
+          "candidate": "reinforced_reference",
+          "thickness_m": 0.2,
+          "density_kg_m3": 2500.0,
+          "cp_J_kgK": 840.0
+        }
+      ],
+      "effective_k_W_mK": null,
+      "series_resistances_K_W": [
+        0.0480981047423494,
+        0.0480981047423494
+      ]
+    },
+    {
+      "id": "P034",
+      "boundary_ids": [
+        78041
+      ],
+      "kind": "ground",
+      "category": "ground_candidate",
+      "zone_a": "3$f2p7VyLB7eox67SA_zKE",
+      "zone_b": null,
+      "reservoir": "ground",
+      "element_id": "1pPHnf7cXCpPsNEnQf8_6B",
+      "element_name": "Bodenplatte",
+      "ifc_class": "IfcSlab",
+      "area_m2": 11.5314,
+      "U_W_m2K": 0.4,
+      "H_W_K": 4.61256,
+      "storage_mode": "lumped_ground_proxy",
+      "storage_cells": 1,
+      "storage_capacity_J_K": 4843188.0,
+      "material_candidates": [
+        {
+          "candidate": "reinforced_reference",
+          "thickness_m": 0.2,
+          "density_kg_m3": 2500.0,
+          "cp_J_kgK": 840.0
+        }
+      ],
+      "effective_k_W_mK": null,
+      "series_resistances_K_W": [
+        0.1083996739337808,
+        0.1083996739337808
+      ]
+    },
+    {
+      "id": "P035",
+      "boundary_ids": [
+        78243
+      ],
+      "kind": "ground",
+      "category": "ground_candidate",
+      "zone_a": "17JZcMFrf5tOftUTidA0d3",
+      "zone_b": null,
+      "reservoir": "ground",
+      "element_id": "1pPHnf7cXCpPsNEnQf8_6B",
+      "element_name": "Bodenplatte",
+      "ifc_class": "IfcSlab",
+      "area_m2": 16.305450000037098,
+      "U_W_m2K": 0.4,
+      "H_W_K": 6.522180000014839,
+      "storage_mode": "lumped_ground_proxy",
+      "storage_cells": 1,
+      "storage_capacity_J_K": 6848289.000015582,
+      "material_candidates": [
+        {
+          "candidate": "reinforced_reference",
+          "thickness_m": 0.2,
+          "density_kg_m3": 2500.0,
+          "cp_J_kgK": 840.0
+        }
+      ],
+      "effective_k_W_mK": null,
+      "series_resistances_K_W": [
+        0.07666148435015016,
+        0.07666148435015016
+      ]
+    },
+    {
+      "id": "P036",
+      "boundary_ids": [
+        76511,
+        77287
+      ],
+      "kind": "internal",
+      "category": "internal",
+      "zone_a": "347jFE2yX7IhCEIALmupEH",
+      "zone_b": "0Lt8gR_E9ESeGH5uY_g9e9",
+      "reservoir": null,
+      "element_id": "2XPyKWY018sA1ygZKgQPtU",
+      "element_name": "Wand-Int-ERDG-4",
+      "ifc_class": "IfcWallStandardCase",
+      "area_m2": 10.125,
+      "U_W_m2K": 1.5,
+      "H_W_K": 15.1875,
+      "storage_mode": "distributed_wall",
+      "storage_cells": 16,
+      "storage_capacity_J_K": 2915999.9999999995,
+      "material_candidates": [
+        {
+          "candidate": "lightweight_cast",
+          "thickness_m": 0.24,
+          "density_kg_m3": 1200.0,
+          "cp_J_kgK": 1000.0
+        }
+      ],
+      "effective_k_W_mK": 0.36,
+      "series_resistances_K_W": [
+        0.00205761316872428,
+        0.00411522633744856,
+        0.00411522633744856,
+        0.00411522633744856,
+        0.00411522633744856,
+        0.00411522633744856,
+        0.00411522633744856,
+        0.00411522633744856,
+        0.00411522633744856,
+        0.00411522633744856,
+        0.00411522633744856,
+        0.00411522633744856,
+        0.00411522633744856,
+        0.00411522633744856,
+        0.00411522633744856,
+        0.00411522633744856,
+        0.00205761316872428
+      ]
+    },
+    {
+      "id": "P037",
+      "boundary_ids": [
+        76541,
+        76801
+      ],
+      "kind": "internal",
+      "category": "internal",
+      "zone_a": "347jFE2yX7IhCEIALmupEH",
+      "zone_b": "0e_hbkIQ5DMQlIJ$2V3j_m",
+      "reservoir": null,
+      "element_id": "3PfS__Y_DBAfq5naM6zD2Z",
+      "element_name": "Wand-Int-ERDG-2",
+      "ifc_class": "IfcWallStandardCase",
+      "area_m2": 9.275,
+      "U_W_m2K": 1.5,
+      "H_W_K": 13.912500000000001,
+      "storage_mode": "distributed_wall",
+      "storage_cells": 16,
+      "storage_capacity_J_K": 2671200.0,
+      "material_candidates": [
+        {
+          "candidate": "lightweight_cast",
+          "thickness_m": 0.24,
+          "density_kg_m3": 1200.0,
+          "cp_J_kgK": 1000.0
+        }
+      ],
+      "effective_k_W_mK": 0.36,
+      "series_resistances_K_W": [
+        0.00224618149146451,
+        0.00449236298292902,
+        0.00449236298292902,
+        0.00449236298292902,
+        0.00449236298292902,
+        0.00449236298292902,
+        0.00449236298292902,
+        0.00449236298292902,
+        0.00449236298292902,
+        0.00449236298292902,
+        0.00449236298292902,
+        0.00449236298292902,
+        0.00449236298292902,
+        0.00449236298292902,
+        0.00449236298292902,
+        0.00449236298292902,
+        0.00224618149146451
+      ]
+    },
+    {
+      "id": "P038",
+      "boundary_ids": [
+        76570,
+        77837
+      ],
+      "kind": "internal",
+      "category": "internal",
+      "zone_a": "347jFE2yX7IhCEIALmupEH",
+      "zone_b": "3$f2p7VyLB7eox67SA_zKE",
+      "reservoir": null,
+      "element_id": "3PfS__Y_DBAfq5naM6zD2Z",
+      "element_name": "Wand-Int-ERDG-2",
+      "ifc_class": "IfcWallStandardCase",
+      "area_m2": 1.9711500000000006,
+      "U_W_m2K": 1.5,
+      "H_W_K": 2.956725000000001,
+      "storage_mode": "distributed_wall",
+      "storage_cells": 16,
+      "storage_capacity_J_K": 567691.2000000001,
+      "material_candidates": [
+        {
+          "candidate": "lightweight_cast",
+          "thickness_m": 0.24,
+          "density_kg_m3": 1200.0,
+          "cp_J_kgK": 1000.0
+        }
+      ],
+      "effective_k_W_mK": 0.36,
+      "series_resistances_K_W": [
+        0.010569126313742398,
+        0.021138252627484796,
+        0.021138252627484796,
+        0.021138252627484796,
+        0.021138252627484796,
+        0.021138252627484796,
+        0.021138252627484796,
+        0.021138252627484796,
+        0.021138252627484796,
+        0.021138252627484796,
+        0.021138252627484796,
+        0.021138252627484796,
+        0.021138252627484796,
+        0.021138252627484796,
+        0.021138252627484796,
+        0.021138252627484796,
+        0.010569126313742398
+      ]
+    },
+    {
+      "id": "P039",
+      "boundary_ids": [
+        76598,
+        77865
+      ],
+      "kind": "internal",
+      "category": "internal",
+      "zone_a": "347jFE2yX7IhCEIALmupEH",
+      "zone_b": "3$f2p7VyLB7eox67SA_zKE",
+      "reservoir": null,
+      "element_id": "1Oms875aH3Wg$9l65H2ZGw",
+      "element_name": "Innentuer-1",
+      "ifc_class": "IfcDoor",
+      "area_m2": 1.7788499999999998,
+      "U_W_m2K": 2.0,
+      "H_W_K": 3.5576999999999996,
+      "storage_mode": "resistance_only",
+      "storage_cells": 0,
+      "storage_capacity_J_K": 0.0,
+      "material_candidates": [],
+      "effective_k_W_mK": null,
+      "series_resistances_K_W": [
+        0.28108047333951713
+      ]
+    },
+    {
+      "id": "P040",
+      "boundary_ids": [
+        76627,
+        78418
+      ],
+      "kind": "internal",
+      "category": "internal",
+      "zone_a": "347jFE2yX7IhCEIALmupEH",
+      "zone_b": "2dQFggKBb1fOc1CqZDIDlx",
+      "reservoir": null,
+      "element_id": "2RGlQk4xH47RHK93zcTzUL",
+      "element_name": "Slab-033",
+      "ifc_class": "IfcSlab",
+      "area_m2": 22.0724996543445,
+      "U_W_m2K": 0.5,
+      "H_W_K": 11.03624982717225,
+      "storage_mode": "resistance_only",
+      "storage_cells": 0,
+      "storage_capacity_J_K": 0.0,
+      "material_candidates": [],
+      "effective_k_W_mK": null,
+      "series_resistances_K_W": [
+        0.09061048958296586
+      ]
+    },
+    {
+      "id": "P041",
+      "boundary_ids": [
+        76830,
+        78504
+      ],
+      "kind": "internal",
+      "category": "internal",
+      "zone_a": "0e_hbkIQ5DMQlIJ$2V3j_m",
+      "zone_b": "2dQFggKBb1fOc1CqZDIDlx",
+      "reservoir": null,
+      "element_id": "2RGlQk4xH47RHK93zcTzUL",
+      "element_name": "Slab-033",
+      "ifc_class": "IfcSlab",
+      "area_m2": 12.502699731059801,
+      "U_W_m2K": 0.5,
+      "H_W_K": 6.2513498655299005,
+      "storage_mode": "resistance_only",
+      "storage_cells": 0,
+      "storage_capacity_J_K": 0.0,
+      "material_candidates": [],
+      "effective_k_W_mK": null,
+      "series_resistances_K_W": [
+        0.1599654509042959
+      ]
+    },
+    {
+      "id": "P042",
+      "boundary_ids": [
+        76858,
+        77781
+      ],
+      "kind": "internal",
+      "category": "internal",
+      "zone_a": "0e_hbkIQ5DMQlIJ$2V3j_m",
+      "zone_b": "3$f2p7VyLB7eox67SA_zKE",
+      "reservoir": null,
+      "element_id": "3jjW3rL656ex34Gws22EfM",
+      "element_name": "Wand-Int-ERDG-3",
+      "ifc_class": "IfcWallStandardCase",
+      "area_m2": 6.6461500000000004,
+      "U_W_m2K": 1.5,
+      "H_W_K": 9.969225000000002,
+      "storage_mode": "distributed_wall",
+      "storage_cells": 16,
+      "storage_capacity_J_K": 1914091.2,
+      "material_candidates": [
+        {
+          "candidate": "lightweight_cast",
+          "thickness_m": 0.24,
+          "density_kg_m3": 1200.0,
+          "cp_J_kgK": 1000.0
+        }
+      ],
+      "effective_k_W_mK": 0.36,
+      "series_resistances_K_W": [
+        0.0031346468757601515,
+        0.006269293751520303,
+        0.006269293751520303,
+        0.006269293751520303,
+        0.006269293751520303,
+        0.006269293751520303,
+        0.006269293751520303,
+        0.006269293751520303,
+        0.006269293751520303,
+        0.006269293751520303,
+        0.006269293751520303,
+        0.006269293751520303,
+        0.006269293751520303,
+        0.006269293751520303,
+        0.006269293751520303,
+        0.006269293751520303,
+        0.0031346468757601515
+      ]
+    },
+    {
+      "id": "P043",
+      "boundary_ids": [
+        76887,
+        77809
+      ],
+      "kind": "internal",
+      "category": "internal",
+      "zone_a": "0e_hbkIQ5DMQlIJ$2V3j_m",
+      "zone_b": "3$f2p7VyLB7eox67SA_zKE",
+      "reservoir": null,
+      "element_id": "0pGAjlJMP3ifYPATVF5xAR",
+      "element_name": "Innentuer-2",
+      "ifc_class": "IfcDoor",
+      "area_m2": 1.7788499999999998,
+      "U_W_m2K": 2.0,
+      "H_W_K": 3.5576999999999996,
+      "storage_mode": "resistance_only",
+      "storage_cells": 0,
+      "storage_capacity_J_K": 0.0,
+      "material_candidates": [],
+      "effective_k_W_mK": null,
+      "series_resistances_K_W": [
+        0.28108047333951713
+      ]
+    },
+    {
+      "id": "P044",
+      "boundary_ids": [
+        76916,
+        77030
+      ],
+      "kind": "internal",
+      "category": "internal",
+      "zone_a": "0e_hbkIQ5DMQlIJ$2V3j_m",
+      "zone_b": "2RSCzLOBz4FAK$_wE8VckM",
+      "reservoir": null,
+      "element_id": "2ptk1k7qn8_Qk22vjh$0DE",
+      "element_name": "Wand-Int-ERDG-1",
+      "ifc_class": "IfcWallStandardCase",
+      "area_m2": 9.275,
+      "U_W_m2K": 1.5,
+      "H_W_K": 13.912500000000001,
+      "storage_mode": "distributed_wall",
+      "storage_cells": 16,
+      "storage_capacity_J_K": 2671200.0,
+      "material_candidates": [
+        {
+          "candidate": "lightweight_cast",
+          "thickness_m": 0.24,
+          "density_kg_m3": 1200.0,
+          "cp_J_kgK": 1000.0
+        }
+      ],
+      "effective_k_W_mK": 0.36,
+      "series_resistances_K_W": [
+        0.00224618149146451,
+        0.00449236298292902,
+        0.00449236298292902,
+        0.00449236298292902,
+        0.00449236298292902,
+        0.00449236298292902,
+        0.00449236298292902,
+        0.00449236298292902,
+        0.00449236298292902,
+        0.00449236298292902,
+        0.00449236298292902,
+        0.00449236298292902,
+        0.00449236298292902,
+        0.00449236298292902,
+        0.00449236298292902,
+        0.00449236298292902,
+        0.00224618149146451
+      ]
+    },
+    {
+      "id": "P045",
+      "boundary_ids": [
+        77059,
+        78476
+      ],
+      "kind": "internal",
+      "category": "internal",
+      "zone_a": "2RSCzLOBz4FAK$_wE8VckM",
+      "zone_b": "2dQFggKBb1fOc1CqZDIDlx",
+      "reservoir": null,
+      "element_id": "2RGlQk4xH47RHK93zcTzUL",
+      "element_name": "Slab-033",
+      "ifc_class": "IfcSlab",
+      "area_m2": 12.984999857210498,
+      "U_W_m2K": 0.5,
+      "H_W_K": 6.492499928605249,
+      "storage_mode": "resistance_only",
+      "storage_cells": 0,
+      "storage_capacity_J_K": 0.0,
+      "material_candidates": [],
+      "effective_k_W_mK": null,
+      "series_resistances_K_W": [
+        0.1540238753941465
+      ]
+    },
+    {
+      "id": "P046",
+      "boundary_ids": [
+        77087,
+        77725
+      ],
+      "kind": "internal",
+      "category": "internal",
+      "zone_a": "2RSCzLOBz4FAK$_wE8VckM",
+      "zone_b": "3$f2p7VyLB7eox67SA_zKE",
+      "reservoir": null,
+      "element_id": "3jjW3rL656ex34Gws22EfM",
+      "element_name": "Wand-Int-ERDG-3",
+      "ifc_class": "IfcWallStandardCase",
+      "area_m2": 6.97115,
+      "U_W_m2K": 1.5,
+      "H_W_K": 10.456724999999999,
+      "storage_mode": "distributed_wall",
+      "storage_cells": 16,
+      "storage_capacity_J_K": 2007691.1999999997,
+      "material_candidates": [
+        {
+          "candidate": "lightweight_cast",
+          "thickness_m": 0.24,
+          "density_kg_m3": 1200.0,
+          "cp_J_kgK": 1000.0
+        }
+      ],
+      "effective_k_W_mK": 0.36,
+      "series_resistances_K_W": [
+        0.002988507395958104,
+        0.005977014791916208,
+        0.005977014791916208,
+        0.005977014791916208,
+        0.005977014791916208,
+        0.005977014791916208,
+        0.005977014791916208,
+        0.005977014791916208,
+        0.005977014791916208,
+        0.005977014791916208,
+        0.005977014791916208,
+        0.005977014791916208,
+        0.005977014791916208,
+        0.005977014791916208,
+        0.005977014791916208,
+        0.005977014791916208,
+        0.002988507395958104
+      ]
+    },
+    {
+      "id": "P047",
+      "boundary_ids": [
+        77115,
+        77753
+      ],
+      "kind": "internal",
+      "category": "internal",
+      "zone_a": "2RSCzLOBz4FAK$_wE8VckM",
+      "zone_b": "3$f2p7VyLB7eox67SA_zKE",
+      "reservoir": null,
+      "element_id": "2qiPPF3FrF8OIqfrKiSUqm",
+      "element_name": "Innentuer-3",
+      "ifc_class": "IfcDoor",
+      "area_m2": 1.7788499999999998,
+      "U_W_m2K": 2.0,
+      "H_W_K": 3.5576999999999996,
+      "storage_mode": "resistance_only",
+      "storage_cells": 0,
+      "storage_capacity_J_K": 0.0,
+      "material_candidates": [],
+      "effective_k_W_mK": null,
+      "series_resistances_K_W": [
+        0.28108047333951713
+      ]
+    },
+    {
+      "id": "P048",
+      "boundary_ids": [
+        77359,
+        78389
+      ],
+      "kind": "internal",
+      "category": "internal",
+      "zone_a": "0Lt8gR_E9ESeGH5uY_g9e9",
+      "zone_b": "2dQFggKBb1fOc1CqZDIDlx",
+      "reservoir": null,
+      "element_id": "2RGlQk4xH47RHK93zcTzUL",
+      "element_name": "Slab-033",
+      "ifc_class": "IfcSlab",
+      "area_m2": 10.184324313329215,
+      "U_W_m2K": 0.5,
+      "H_W_K": 5.092162156664608,
+      "storage_mode": "resistance_only",
+      "storage_cells": 0,
+      "storage_capacity_J_K": 0.0,
+      "material_candidates": [],
+      "effective_k_W_mK": null,
+      "series_resistances_K_W": [
+        0.19638023480678102
+      ]
+    },
+    {
+      "id": "P049",
+      "boundary_ids": [
+        77668,
+        78183
+      ],
+      "kind": "internal",
+      "category": "internal",
+      "zone_a": "3$f2p7VyLB7eox67SA_zKE",
+      "zone_b": "17JZcMFrf5tOftUTidA0d3",
+      "reservoir": null,
+      "element_id": "1$wmdwWPjDYuku_ghVkynE",
+      "element_name": "Wand-Int-ERDG-5",
+      "ifc_class": "IfcWallStandardCase",
+      "area_m2": 8.75,
+      "U_W_m2K": 1.5,
+      "H_W_K": 13.125,
+      "storage_mode": "distributed_wall",
+      "storage_cells": 16,
+      "storage_capacity_J_K": 2520000.0,
+      "material_candidates": [
+        {
+          "candidate": "lightweight_cast",
+          "thickness_m": 0.24,
+          "density_kg_m3": 1200.0,
+          "cp_J_kgK": 1000.0
+        }
+      ],
+      "effective_k_W_mK": 0.36,
+      "series_resistances_K_W": [
+        0.002380952380952381,
+        0.004761904761904762,
+        0.004761904761904762,
+        0.004761904761904762,
+        0.004761904761904762,
+        0.004761904761904762,
+        0.004761904761904762,
+        0.004761904761904762,
+        0.004761904761904762,
+        0.004761904761904762,
+        0.004761904761904762,
+        0.004761904761904762,
+        0.004761904761904762,
+        0.004761904761904762,
+        0.004761904761904762,
+        0.004761904761904762,
+        0.002380952380952381
+      ]
+    },
+    {
+      "id": "P050",
+      "boundary_ids": [
+        77897,
+        78536
+      ],
+      "kind": "internal",
+      "category": "internal",
+      "zone_a": "3$f2p7VyLB7eox67SA_zKE",
+      "zone_b": "2dQFggKBb1fOc1CqZDIDlx",
+      "reservoir": null,
+      "element_id": "2RGlQk4xH47RHK93zcTzUL",
+      "element_name": "Slab-033",
+      "ifc_class": "IfcSlab",
+      "area_m2": 10.737200047823348,
+      "U_W_m2K": 0.5,
+      "H_W_K": 5.368600023911674,
+      "storage_mode": "resistance_only",
+      "storage_cells": 0,
+      "storage_capacity_J_K": 0.0,
+      "material_candidates": [],
+      "effective_k_W_mK": null,
+      "series_resistances_K_W": [
+        0.18626830003092298
+      ]
+    },
+    {
+      "id": "P051",
+      "boundary_ids": [
+        77925,
+        78564
+      ],
+      "kind": "internal",
+      "category": "internal",
+      "zone_a": "3$f2p7VyLB7eox67SA_zKE",
+      "zone_b": "2dQFggKBb1fOc1CqZDIDlx",
+      "reservoir": null,
+      "element_id": "2RGlQk4xH47RHK93zcTzUL",
+      "element_name": "Slab-033",
+      "ifc_class": "IfcSlab",
+      "area_m2": 0.0722,
+      "U_W_m2K": 0.5,
+      "H_W_K": 0.0361,
+      "storage_mode": "resistance_only",
+      "storage_cells": 0,
+      "storage_capacity_J_K": 0.0,
+      "material_candidates": [],
+      "effective_k_W_mK": null,
+      "series_resistances_K_W": [
+        27.700831024930746
+      ]
+    },
+    {
+      "id": "P052",
+      "boundary_ids": [
+        78213,
+        78448
+      ],
+      "kind": "internal",
+      "category": "internal",
+      "zone_a": "17JZcMFrf5tOftUTidA0d3",
+      "zone_b": "2dQFggKBb1fOc1CqZDIDlx",
+      "reservoir": null,
+      "element_id": "2RGlQk4xH47RHK93zcTzUL",
+      "element_name": "Slab-033",
+      "ifc_class": "IfcSlab",
+      "area_m2": 16.305450260268298,
+      "U_W_m2K": 0.5,
+      "H_W_K": 8.152725130134149,
+      "storage_mode": "resistance_only",
+      "storage_cells": 0,
+      "storage_capacity_J_K": 0.0,
+      "material_candidates": [],
+      "effective_k_W_mK": null,
+      "series_resistances_K_W": [
+        0.12265837300264108
+      ]
+    }
+  ],
+  "excluded_records": [
+    {
+      "id": 77326,
+      "zone": "0Lt8gR_E9ESeGH5uY_g9e9",
+      "category": "virtual_unresolved",
+      "raw_area_m2": 6.787500005197699,
+      "candidate_net_area_m2": null
+    },
+    {
+      "id": 77397,
+      "zone": "0Lt8gR_E9ESeGH5uY_g9e9",
+      "category": "virtual_unresolved",
+      "raw_area_m2": 9.275,
+      "candidate_net_area_m2": null
+    },
+    {
+      "id": 77426,
+      "zone": "0Lt8gR_E9ESeGH5uY_g9e9",
+      "category": "virtual_unresolved",
+      "raw_area_m2": 15.804226072516812,
+      "candidate_net_area_m2": null
+    },
+    {
+      "id": 77638,
+      "zone": "3$f2p7VyLB7eox67SA_zKE",
+      "category": "virtual_unresolved",
+      "raw_area_m2": 2.2374999506931004,
+      "candidate_net_area_m2": null
+    },
+    {
+      "id": 77697,
+      "zone": "3$f2p7VyLB7eox67SA_zKE",
+      "category": "virtual_unresolved",
+      "raw_area_m2": 6.787500005197699,
+      "candidate_net_area_m2": null
+    },
+    {
+      "id": 77953,
+      "zone": "3$f2p7VyLB7eox67SA_zKE",
+      "category": "virtual_unresolved",
+      "raw_area_m2": 0.8664,
+      "candidate_net_area_m2": null
+    },
+    {
+      "id": 77981,
+      "zone": "3$f2p7VyLB7eox67SA_zKE",
+      "category": "virtual_unresolved",
+      "raw_area_m2": 0.722,
+      "candidate_net_area_m2": null
+    },
+    {
+      "id": 78009,
+      "zone": "3$f2p7VyLB7eox67SA_zKE",
+      "category": "virtual_unresolved",
+      "raw_area_m2": 0.8664,
+      "candidate_net_area_m2": null
+    },
+    {
+      "id": 78126,
+      "zone": "17JZcMFrf5tOftUTidA0d3",
+      "category": "virtual_unresolved",
+      "raw_area_m2": 9.275,
+      "candidate_net_area_m2": null
+    },
+    {
+      "id": 78155,
+      "zone": "17JZcMFrf5tOftUTidA0d3",
+      "category": "virtual_unresolved",
+      "raw_area_m2": 2.2374999506931004,
+      "candidate_net_area_m2": null
+    },
+    {
+      "id": 78592,
+      "zone": "2dQFggKBb1fOc1CqZDIDlx",
+      "category": "virtual_unresolved",
+      "raw_area_m2": 15.804226072503145,
+      "candidate_net_area_m2": null
+    },
+    {
+      "id": 78839,
+      "zone": "2dQFggKBb1fOc1CqZDIDlx",
+      "category": "external_slab_unresolved",
+      "raw_area_m2": 0.815991798901376,
+      "candidate_net_area_m2": 0.815991798901376
+    }
+  ],
+  "storage_path_counts": {
+    "distributed_wall": 21,
+    "resistance_only": 25,
+    "lumped_ground_proxy": 6
+  },
+  "states": 349,
+  "air_capacity_J_K": 567812.761523658,
+  "fabric_capacity_J_K": 102684420.50470868,
+  "total_volume_m3": 470.823185343,
+  "outdoor_H_W_K": 128.8985043648503,
+  "ground_H_W_K": 40.55424,
+  "internal_H_W_K_once": 132.62296193201783,
+  "reduced_K_W_K": [
+    [
+      69.77967479553465,
+      -13.912500000000001,
+      0.0,
+      -15.1875,
+      -6.514425000000001,
+      0.0,
+      -11.03624982717225
+    ],
+    [
+      -13.912500000000001,
+      58.37435481460766,
+      -13.912500000000001,
+      0.0,
+      -13.526925000000002,
+      0.0,
+      -6.2513498655299005
+    ],
+    [
+      0.0,
+      -13.912500000000001,
+      51.623424848681644,
+      0.0,
+      -14.014425,
+      0.0,
+      -6.492499928605249
+    ],
+    [
+      -15.1875,
+      0.0,
+      0.0,
+      50.9638321098309,
+      0.0,
+      0.0,
+      -5.092162156664608
+    ],
+    [
+      -6.514425000000001,
+      -13.526925000000002,
+      -14.014425,
+      0.0,
+      60.72813512722777,
+      -13.125,
+      -5.4047000239116745
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      -13.125,
+      40.704904963354345,
+      -8.152725130134149
+    ],
+    [
+      -11.03624982717225,
+      -6.2513498655299005,
+      -6.492499928605249,
+      -5.092162156664608,
+      -5.4047000239116745,
+      -8.152725130134149,
+      102.52434156964898
+    ]
+  ],
+  "outdoor_vector_W_K": [
+    14.299999968362402,
+    5.76999994907776,
+    12.0099999200764,
+    20.28874995318114,
+    3.530100103316099,
+    12.904999833205359,
+    60.094654637631145
+  ],
+  "ground_vector_W_K": [
+    8.828999999999999,
+    5.001080000000001,
+    5.194,
+    10.39541999998516,
+    4.61256,
+    6.522180000014839,
+    0.0
+  ],
+  "matrix_max_absolute_differences": {
+    "reduced_K_W_K": 2.3447910280083306e-13,
+    "reduced_outdoor_W_K": 7.105427357601002e-15,
+    "reduced_ground_W_K": 0.0,
+    "FVM_C_J_K": 5.820766091346741e-11,
+    "FVM_K_W_K": 2.2737367544323206e-13,
+    "FVM_O_W_K": 5.684341886080802e-14,
+    "FVM_G_W_K": 0.0
+  },
+  "steady_cases": {
+    "reference_20_0_10": {
+      "outdoor_C": 0.0,
+      "ground_reference_C": 10.0,
+      "zone_temperature_C": {
+        "347jFE2yX7IhCEIALmupEH": 20.0,
+        "0e_hbkIQ5DMQlIJ$2V3j_m": 20.0,
+        "2RSCzLOBz4FAK$_wE8VckM": 20.0,
+        "0Lt8gR_E9ESeGH5uY_g9e9": 20.0,
+        "3$f2p7VyLB7eox67SA_zKE": 20.0,
+        "17JZcMFrf5tOftUTidA0d3": 20.0,
+        "2dQFggKBb1fOc1CqZDIDlx": 20.0
+      },
+      "zone_net_heat_out_W": {
+        "347jFE2yX7IhCEIALmupEH": 374.289999367248,
+        "0e_hbkIQ5DMQlIJ$2V3j_m": 165.4107989815551,
+        "2RSCzLOBz4FAK$_wE8VckM": 292.1399984015279,
+        "0Lt8gR_E9ESeGH5uY_g9e9": 509.72919906347425,
+        "3$f2p7VyLB7eox67SA_zKE": 116.72760206632184,
+        "17JZcMFrf5tOftUTidA0d3": 323.32179666425554,
+        "2dQFggKBb1fOc1CqZDIDlx": 1201.893092752623
+      },
+      "total_net_heat_out_W": 2983.5124872970055,
+      "path_heat_out_W": {
+        "P001": 61.799998705488015,
+        "P002": 89.80000066176002,
+        "P003": 67.2,
+        "P004": 67.2,
+        "P005": 48.1999989815552,
+        "P006": 67.2,
+        "P007": 50.79999967816,
+        "P008": 54.99999872336801,
+        "P009": 67.2,
+        "P010": 67.2,
+        "P011": 82.71000046394478,
+        "P012": 54.99999872336801,
+        "P013": 133.66499987631,
+        "P014": 67.2,
+        "P015": 67.2,
+        "P016": 13.759202594791189,
+        "P017": 56.84279947153079,
+        "P018": 68.6999979407392,
+        "P019": 54.99999872336801,
+        "P020": 67.2,
+        "P021": 67.2,
+        "P022": 21.95583949818372,
+        "P023": 371.21313886852465,
+        "P024": 371.21313886852465,
+        "P025": 21.955839498183735,
+        "P026": 146.38126464458935,
+        "P027": 61.39630336503841,
+        "P028": 146.38126464453998,
+        "P029": 61.39630336503841,
+        "P030": 88.28999999999999,
+        "P031": 50.01080000000001,
+        "P032": 51.94,
+        "P033": 103.9541999998516,
+        "P034": 46.125600000000006,
+        "P035": 65.22180000014839,
+        "P036": 0.0,
+        "P037": 0.0,
+        "P038": 0.0,
+        "P039": 0.0,
+        "P040": 0.0,
+        "P041": 0.0,
+        "P042": 0.0,
+        "P043": 0.0,
+        "P044": 0.0,
+        "P045": 0.0,
+        "P046": 0.0,
+        "P047": 0.0,
+        "P048": 0.0,
+        "P049": 0.0,
+        "P050": 0.0,
+        "P051": 0.0,
+        "P052": 0.0
+      },
+      "max_reference_error_W": 2.2737367544323206e-13
+    },
+    "colder_20_minus10_5": {
+      "outdoor_C": -10.0,
+      "ground_reference_C": 5.0,
+      "zone_temperature_C": {
+        "347jFE2yX7IhCEIALmupEH": 20.0,
+        "0e_hbkIQ5DMQlIJ$2V3j_m": 20.0,
+        "2RSCzLOBz4FAK$_wE8VckM": 20.0,
+        "0Lt8gR_E9ESeGH5uY_g9e9": 20.0,
+        "3$f2p7VyLB7eox67SA_zKE": 20.0,
+        "17JZcMFrf5tOftUTidA0d3": 20.0,
+        "2dQFggKBb1fOc1CqZDIDlx": 20.0
+      },
+      "zone_net_heat_out_W": {
+        "347jFE2yX7IhCEIALmupEH": 561.434999050872,
+        "0e_hbkIQ5DMQlIJ$2V3j_m": 248.1161984723327,
+        "2RSCzLOBz4FAK$_wE8VckM": 438.2099976022919,
+        "0Lt8gR_E9ESeGH5uY_g9e9": 764.5937985952114,
+        "3$f2p7VyLB7eox67SA_zKE": 175.09140309948282,
+        "17JZcMFrf5tOftUTidA0d3": 484.9826949963834,
+        "2dQFggKBb1fOc1CqZDIDlx": 1802.8396391289343
+      },
+      "total_net_heat_out_W": 4475.268730945509,
+      "path_heat_out_W": {
+        "P001": 92.69999805823203,
+        "P002": 134.70000099264004,
+        "P003": 100.8,
+        "P004": 100.8,
+        "P005": 72.2999984723328,
+        "P006": 100.8,
+        "P007": 76.19999951724,
+        "P008": 82.49999808505201,
+        "P009": 100.8,
+        "P010": 100.8,
+        "P011": 124.06500069591718,
+        "P012": 82.49999808505201,
+        "P013": 200.49749981446502,
+        "P014": 100.8,
+        "P015": 100.8,
+        "P016": 20.638803892186782,
+        "P017": 85.26419920729619,
+        "P018": 103.04999691110879,
+        "P019": 82.49999808505201,
+        "P020": 100.8,
+        "P021": 100.8,
+        "P022": 32.93375924727558,
+        "P023": 556.8197083027869,
+        "P024": 556.8197083027869,
+        "P025": 32.9337592472756,
+        "P026": 219.57189696688403,
+        "P027": 92.09445504755762,
+        "P028": 219.57189696681,
+        "P029": 92.09445504755762,
+        "P030": 132.43499999999997,
+        "P031": 75.01620000000001,
+        "P032": 77.91,
+        "P033": 155.9312999997774,
+        "P034": 69.1884,
+        "P035": 97.83270000022259,
+        "P036": 0.0,
+        "P037": 0.0,
+        "P038": 0.0,
+        "P039": 0.0,
+        "P040": 0.0,
+        "P041": 0.0,
+        "P042": 0.0,
+        "P043": 0.0,
+        "P044": 0.0,
+        "P045": 0.0,
+        "P046": 0.0,
+        "P047": 0.0,
+        "P048": 0.0,
+        "P049": 0.0,
+        "P050": 0.0,
+        "P051": 0.0,
+        "P052": 0.0
+      },
+      "max_reference_error_W": 2.2737367544323206e-13
+    },
+    "mixed_zone_setpoints": {
+      "outdoor_C": 0.0,
+      "ground_reference_C": 10.0,
+      "zone_temperature_C": {
+        "347jFE2yX7IhCEIALmupEH": 18.0,
+        "0e_hbkIQ5DMQlIJ$2V3j_m": 22.0,
+        "2RSCzLOBz4FAK$_wE8VckM": 20.0,
+        "0Lt8gR_E9ESeGH5uY_g9e9": 20.0,
+        "3$f2p7VyLB7eox67SA_zKE": 20.0,
+        "17JZcMFrf5tOftUTidA0d3": 20.0,
+        "2dQFggKBb1fOc1CqZDIDlx": 18.0
+      },
+      "zone_net_heat_out_W": {
+        "347jFE2yX7IhCEIALmupEH": 228.97814943052313,
+        "0e_hbkIQ5DMQlIJ$2V3j_m": 322.4872083418304,
+        "2RSCzLOBz4FAK$_wE8VckM": 277.29999825873836,
+        "0Lt8gR_E9ESeGH5uY_g9e9": 550.2885233768034,
+        "3$f2p7VyLB7eox67SA_zKE": 113.51200211414523,
+        "17JZcMFrf5tOftUTidA0d3": 339.62724692452383,
+        "2dQFggKBb1fOc1CqZDIDlx": 1006.4142095366096
+      },
+      "total_net_heat_out_W": 2838.607337983174,
+      "path_heat_out_W": {
+        "P001": 55.61999883493921,
+        "P002": 80.82000059558402,
+        "P003": 60.48,
+        "P004": 60.48,
+        "P005": 53.01999887971072,
+        "P006": 73.92,
+        "P007": 50.79999967816,
+        "P008": 54.99999872336801,
+        "P009": 67.2,
+        "P010": 67.2,
+        "P011": 82.71000046394478,
+        "P012": 54.99999872336801,
+        "P013": 133.66499987631,
+        "P014": 67.2,
+        "P015": 67.2,
+        "P016": 13.759202594791189,
+        "P017": 56.84279947153079,
+        "P018": 68.6999979407392,
+        "P019": 54.99999872336801,
+        "P020": 67.2,
+        "P021": 67.2,
+        "P022": 19.760255548365347,
+        "P023": 334.0918249816722,
+        "P024": 334.0918249816722,
+        "P025": 19.76025554836536,
+        "P026": 131.74313818013042,
+        "P027": 55.25667302853457,
+        "P028": 131.743138180086,
+        "P029": 55.25667302853457,
+        "P030": 70.63199999999999,
+        "P031": 60.01296000000001,
+        "P032": 51.94,
+        "P033": 103.9541999998516,
+        "P034": 46.125600000000006,
+        "P035": 65.22180000014839,
+        "P036": -30.375,
+        "P037": -55.650000000000006,
+        "P038": -5.913450000000002,
+        "P039": -7.115399999999999,
+        "P040": 0.0,
+        "P041": 25.005399462119602,
+        "P042": 19.938450000000003,
+        "P043": 7.115399999999999,
+        "P044": 27.825000000000003,
+        "P045": 12.984999857210498,
+        "P046": 0.0,
+        "P047": 0.0,
+        "P048": 10.184324313329215,
+        "P049": 0.0,
+        "P050": 10.737200047823348,
+        "P051": 0.0722,
+        "P052": 16.305450260268298
+      },
+      "max_reference_error_W": 2.2737367544323206e-13
+    }
+  },
+  "invalid_input_tests_passed": 3,
+  "limitations": [
+    "Network equivalence only; no EnergyPlus executable invoked.",
+    "Matched-U wall conductivity is effective with zero explicit films; any EnergyPlus finite-film mapping must preserve total resistance and independently assess transient equivalence.",
+    "Ground proxy is lumped; resistance-only paths are not physical glazing/roof constructions.",
+    "Excluded boundaries remain excluded. No closed geometric model, ventilation, gains, HVAC or experimental validation in this stage."
+  ]
+}

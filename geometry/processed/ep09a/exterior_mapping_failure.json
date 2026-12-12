@@ -1,0 +1,16 @@
+{
+  "status": "FAIL_EP09A_exterior_mapping",
+  "surface_id": "proxy-exterior-78740",
+  "element_guid": "1zOBw0Gej5Wf0QAJfHnOc0",
+  "error_type": "ValueError",
+  "error": "Exterior emitted triangle area mismatch proxy-exterior-78740",
+  "shapely_version": "2.1.2",
+  "geos_version": "3.13.1",
+  "provenance": {
+    "network_sha256": "56def23c2bed91b2227787b4f888b94a788480210ca078c9a565865965939b8d",
+    "ifc_sha256": "70cc8ff245fc0894201d96496c031005a5cbd7a96b22d8a1b87c5a883fb77994",
+    "refinement_report_sha256": "df762e39bc1c4cfafeae7ce6b7d0d50a2db0267f39b15e634421da3c3c963e4f",
+    "n32_csv_sha256": "bdc871b73ad930eefcc0098b91dbfaf0823e01678dbbcf1a68748e36fcc38ebb"
+  },
+  "ifc_mesh_sha256": "83830c276a9ca13e43437470eabdf5f81c2cc248dc0324368dad9f09856ab485"
+}

@@ -1,0 +1,177 @@
+{
+  "status": "PASS_EP09A_room_field_export_not_render_mesh_validation",
+  "provenance": {
+    "network_sha256": "56def23c2bed91b2227787b4f888b94a788480210ca078c9a565865965939b8d",
+    "ifc_sha256": "70cc8ff245fc0894201d96496c031005a5cbd7a96b22d8a1b87c5a883fb77994",
+    "refinement_report_sha256": "df762e39bc1c4cfafeae7ce6b7d0d50a2db0267f39b15e634421da3c3c963e4f",
+    "n32_csv_sha256": "bdc871b73ad930eefcc0098b91dbfaf0823e01678dbbcf1a68748e36fcc38ebb",
+    "ifc_mesh_sha256": null,
+    "mapping_script_sha256": "bd02932d799cf083f23e47aba8cf5b73216748050b2d53797faae742eaaa3bb5"
+  },
+  "summary": {
+    "surface_temperature_channels": 104,
+    "time_samples": 144,
+    "room_boundary_patches": 69,
+    "room_boundary_triangles": 492,
+    "room_boundary_area_m2": 666.0547263127831,
+    "max_room_geometry_vs_thermal_area_delta_m2": 1.4802381542722287e-11,
+    "outdoor_candidate_patches": 0,
+    "outdoor_coverage_pass": 0,
+    "outdoor_coverage_area_fraction": 0.0,
+    "unresolved_surface_entries": 35,
+    "temperature_range_C": [
+      1.59693586377864,
+      37.08991449985348
+    ]
+  },
+  "unresolved": [
+    {
+      "surface_id": "proxy-exterior-76656",
+      "reason": "ground_proxy_not_rendered"
+    },
+    {
+      "surface_id": "proxy-exterior-76685",
+      "reason": "source_solid_not_available"
+    },
+    {
+      "surface_id": "proxy-exterior-76714",
+      "reason": "source_solid_not_available"
+    },
+    {
+      "surface_id": "proxy-exterior-76743",
+      "reason": "source_solid_not_available"
+    },
+    {
+      "surface_id": "proxy-exterior-76772",
+      "reason": "source_solid_not_available"
+    },
+    {
+      "surface_id": "proxy-exterior-76945",
+      "reason": "ground_proxy_not_rendered"
+    },
+    {
+      "surface_id": "proxy-exterior-76973",
+      "reason": "source_solid_not_available"
+    },
+    {
+      "surface_id": "proxy-exterior-77001",
+      "reason": "source_solid_not_available"
+    },
+    {
+      "surface_id": "proxy-exterior-77144",
+      "reason": "ground_proxy_not_rendered"
+    },
+    {
+      "surface_id": "proxy-exterior-77172",
+      "reason": "source_solid_not_available"
+    },
+    {
+      "surface_id": "proxy-exterior-77200",
+      "reason": "source_solid_not_available"
+    },
+    {
+      "surface_id": "proxy-exterior-77229",
+      "reason": "source_solid_not_available"
+    },
+    {
+      "surface_id": "proxy-exterior-77258",
+      "reason": "source_solid_not_available"
+    },
+    {
+      "surface_id": "proxy-exterior-77456",
+      "reason": "ground_proxy_not_rendered"
+    },
+    {
+      "surface_id": "proxy-exterior-77484",
+      "reason": "source_solid_not_available"
+    },
+    {
+      "surface_id": "proxy-exterior-77513",
+      "reason": "source_solid_not_available"
+    },
+    {
+      "surface_id": "proxy-exterior-77541",
+      "reason": "source_solid_not_available"
+    },
+    {
+      "surface_id": "proxy-exterior-77570",
+      "reason": "source_solid_not_available"
+    },
+    {
+      "surface_id": "proxy-exterior-77599",
+      "reason": "source_solid_not_available"
+    },
+    {
+      "surface_id": "proxy-exterior-78041",
+      "reason": "ground_proxy_not_rendered"
+    },
+    {
+      "surface_id": "proxy-exterior-78069",
+      "reason": "source_solid_not_available"
+    },
+    {
+      "surface_id": "proxy-exterior-78097",
+      "reason": "source_solid_not_available"
+    },
+    {
+      "surface_id": "proxy-exterior-78243",
+      "reason": "ground_proxy_not_rendered"
+    },
+    {
+      "surface_id": "proxy-exterior-78271",
+      "reason": "source_solid_not_available"
+    },
+    {
+      "surface_id": "proxy-exterior-78299",
+      "reason": "source_solid_not_available"
+    },
+    {
+      "surface_id": "proxy-exterior-78327",
+      "reason": "source_solid_not_available"
+    },
+    {
+      "surface_id": "proxy-exterior-78356",
+      "reason": "source_solid_not_available"
+    },
+    {
+      "surface_id": "proxy-exterior-78740",
+      "reason": "source_solid_not_available"
+    },
+    {
+      "surface_id": "proxy-exterior-78769",
+      "reason": "source_solid_not_available"
+    },
+    {
+      "surface_id": "proxy-exterior-78798",
+      "reason": "source_solid_not_available"
+    },
+    {
+      "surface_id": "proxy-exterior-78987",
+      "reason": "source_solid_not_available"
+    },
+    {
+      "surface_id": "proxy-exterior-79018",
+      "reason": "source_solid_not_available"
+    },
+    {
+      "surface_id": "proxy-exterior-79047",
+      "reason": "source_solid_not_available"
+    },
+    {
+      "surface_id": "proxy-exterior-79078",
+      "reason": "source_solid_not_available"
+    },
+    {
+      "surface_id": "proxy-exterior-79107",
+      "reason": "source_solid_not_available"
+    }
+  ],
+  "outdoor_diagnostics": [],
+  "output_sha256": {
+    "room_43200s.ply": "8cc10447d0bcf92e4a245f40a44f03f7cb3dcaac83123f9e26ea7beec0f320f7",
+    "room_600s.ply": "dd420cb02dfe96bbd99b20d2925f8b99a24b3ebeccdb22f656ad35bb44e18c8c",
+    "room_86400s.ply": "8ceab8c617c37beac772a55b9a483704d11d55f2fb1486243ab3d906bf85d3ce",
+    "surface_geometry.json": "139acd5b6cab9f6eaf70edfe39b12ceae53e5ca244beb77f944e6854cefb3bd0",
+    "temperature_field.json": "6b1ac9c41d99d2870388202a70e39b2d51b0bc8eeb60f069611f55f38e3c7ca7"
+  }
+}

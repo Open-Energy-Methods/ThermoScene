@@ -1,0 +1,54 @@
+{
+  "status": "PASS_G4_development_checkpoint_reproduction",
+  "source": "Regenerated actual Annex 58 inputs with development-only E3A provenance fixture; not user cache. Fourth case has deliberately modified blind schedule and open optics.",
+  "tests": {
+    "N2_60min_n16": {
+      "original_sha256": "2452bda921b4c685c4fd28f321d4e70aa4ff089e2ba14e0b99f30cb5278cc0e1",
+      "resumed_sha256": "2452bda921b4c685c4fd28f321d4e70aa4ff089e2ba14e0b99f30cb5278cc0e1",
+      "identical_report": true,
+      "intervals": 2,
+      "blind_switches": 0,
+      "energy_residual_J": 9.328126907348633e-06,
+      "wall_residual_J_m2": 5.081383278593421e-07,
+      "window_residual_W": 2.2737367544323206e-12
+    },
+    "O5_10min_n16": {
+      "original_sha256": "012664fb0d6536622ef6441c1531088ed006c99d35b255b4741836971b7e17c2",
+      "resumed_sha256": "012664fb0d6536622ef6441c1531088ed006c99d35b255b4741836971b7e17c2",
+      "identical_report": true,
+      "intervals": 12,
+      "blind_switches": 0,
+      "energy_residual_J": 1.0810792446136475e-05,
+      "wall_residual_J_m2": 6.946811481611803e-08,
+      "window_residual_W": 2.0463630789890885e-12
+    },
+    "N2_60min_n32": {
+      "original_sha256": "f08aad2fa3a72291629c692765cb532ab6e8794a00bd5cb522ec3f4e03651b42",
+      "resumed_sha256": "f08aad2fa3a72291629c692765cb532ab6e8794a00bd5cb522ec3f4e03651b42",
+      "identical_report": true,
+      "intervals": 2,
+      "blind_switches": 0,
+      "energy_residual_J": 4.016607999801636e-05,
+      "wall_residual_J_m2": 7.053531589917839e-07,
+      "window_residual_W": 2.0463630789890885e-12
+    },
+    "O5_60min_n16_tight_switch": {
+      "original_sha256": "7e97765baa68da65e0b394232328207e87424ec59d6cb4c79fb699b1fa21f0b6",
+      "resumed_sha256": "7e97765baa68da65e0b394232328207e87424ec59d6cb4c79fb699b1fa21f0b6",
+      "identical_report": true,
+      "intervals": 3,
+      "blind_switches": 2,
+      "energy_residual_J": 2.3849308490753174e-05,
+      "wall_residual_J_m2": 2.7280475478619337e-07,
+      "window_residual_W": 2.2737367544323206e-12
+    }
+  },
+  "qualification_script_sha256": "a1e8fa63d71f10408ef57921c1c6d2e4250fd8d92b25b68781d722960aef11e0",
+  "synthetic_full_schema_consolidation": {
+    "status": "PASS",
+    "known_temperature_error_K": 0.5,
+    "known_heating_relative_error_pct": 0.0,
+    "note": "Synthetic predictions used only to test complete report schema, not empirical model results."
+  },
+  "atomic_completed_case_reuse": "PASS_short_development_case"
+}
