@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased — v0.2.0 research candidate
+
+- Reorganize the project overview around civilian building thermodynamics and experimental thermography.
+- Document EP07–EP11 development-workspace evidence, remaining empirical errors and release gates.
+- Preserve the original public baseline. Later source import and fresh-clone verification are pending; no new version or tag is released.
+
 ## 0.1.3-rc1
 
 - Add P1 civilian observation record-quality checker and nine tests.
