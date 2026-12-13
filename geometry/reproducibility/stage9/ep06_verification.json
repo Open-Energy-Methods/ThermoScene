@@ -1,0 +1,1205 @@
+{
+  "audit_status": "PASS",
+  "scope": "Archived EP06 report consistency; no simulation rerun",
+  "archive_sha256": "05830a60b5a090ad1654df2a10851b04e82d2134196b4876de48a684a85f7375",
+  "external_hash_checked": true,
+  "contract_sha256": "dc1794251e38859e831b968b2d24eaad0f4c131a22967927a71eb09a76b4919a",
+  "weather_epw_sha256": "2f78dc3aa8fe41a35d618fffb22a953013bb0e04da299d855da28e2bdb541e2d",
+  "energyplus_version": "EnergyPlus, Version 26.2.0-4bd7a1f26f",
+  "payload_count": 26,
+  "report_count": 12,
+  "scalar_checks_recomputed": 164,
+  "recorded_only_boolean_checks": 10,
+  "reports": {
+    "B": {
+      "status": "PASS",
+      "report": "validation/energyplus/EP06_steady/20261207T212419483499Z/ep06b_report.json",
+      "cases": [
+        {
+          "case": "reference_20_0_10",
+          "numeric_checks": [
+            {
+              "metric": "air_K",
+              "value": 3.552713678800501e-15,
+              "upper_limit": 0.05,
+              "passed": true
+            },
+            {
+              "metric": "cool_W",
+              "value": 0.0,
+              "upper_limit": 0.1,
+              "passed": true
+            },
+            {
+              "metric": "filler_flux_W_m2",
+              "value": 7.680574709220678e-12,
+              "upper_limit": 0.15,
+              "passed": true
+            },
+            {
+              "metric": "film_W_m2K",
+              "value": 0.0,
+              "upper_limit": 0.001,
+              "passed": true
+            },
+            {
+              "metric": "interface_K",
+              "value": 0.0,
+              "upper_limit": 0.05,
+              "passed": true
+            },
+            {
+              "metric": "internal_pair_W",
+              "value": 2.55505704715818e-10,
+              "upper_limit": 2.0,
+              "passed": true
+            },
+            {
+              "metric": "path_flux_W_m2",
+              "value": 0.0005323928758365071,
+              "upper_limit": 0.15,
+              "passed": true
+            },
+            {
+              "metric": "radiation_W_m2",
+              "value": 0.007605612492485993,
+              "upper_limit": 0.15,
+              "passed": true
+            },
+            {
+              "metric": "whole_balance_W",
+              "value": 8.707047527423128e-09,
+              "upper_limit": 10.0,
+              "passed": true
+            },
+            {
+              "metric": "whole_heat_W",
+              "value": 0.022901479977917916,
+              "upper_limit": 10.0,
+              "passed": true
+            },
+            {
+              "metric": "zone_balance_W",
+              "value": 8.390088623855263e-11,
+              "upper_limit": 5.0,
+              "passed": true
+            },
+            {
+              "metric": "zone_heat_W",
+              "value": 0.005462438136135006,
+              "upper_limit": 5.0,
+              "passed": true
+            }
+          ],
+          "recorded_only_checks": {
+            "nonnegative_heating": true
+          },
+          "passed": true
+        },
+        {
+          "case": "colder_20_minus10_5",
+          "numeric_checks": [
+            {
+              "metric": "air_K",
+              "value": 3.552713678800501e-15,
+              "upper_limit": 0.05,
+              "passed": true
+            },
+            {
+              "metric": "cool_W",
+              "value": 0.0,
+              "upper_limit": 0.1,
+              "passed": true
+            },
+            {
+              "metric": "filler_flux_W_m2",
+              "value": 7.93093043495452e-12,
+              "upper_limit": 0.15,
+              "passed": true
+            },
+            {
+              "metric": "film_W_m2K",
+              "value": 0.0,
+              "upper_limit": 0.001,
+              "passed": true
+            },
+            {
+              "metric": "interface_K",
+              "value": 0.0,
+              "upper_limit": 0.05,
+              "passed": true
+            },
+            {
+              "metric": "internal_pair_W",
+              "value": 2.570862581783626e-10,
+              "upper_limit": 2.0,
+              "passed": true
+            },
+            {
+              "metric": "path_flux_W_m2",
+              "value": 0.0007956794868846373,
+              "upper_limit": 0.15,
+              "passed": true
+            },
+            {
+              "metric": "radiation_W_m2",
+              "value": 0.011366849800285492,
+              "upper_limit": 0.15,
+              "passed": true
+            },
+            {
+              "metric": "whole_balance_W",
+              "value": 8.592905942350626e-09,
+              "upper_limit": 10.0,
+              "passed": true
+            },
+            {
+              "metric": "whole_heat_W",
+              "value": 0.03426015401146287,
+              "upper_limit": 10.0,
+              "passed": true
+            },
+            {
+              "metric": "zone_balance_W",
+              "value": 2.1373125491663814e-11,
+              "upper_limit": 5.0,
+              "passed": true
+            },
+            {
+              "metric": "zone_heat_W",
+              "value": 0.00816777011641534,
+              "upper_limit": 5.0,
+              "passed": true
+            }
+          ],
+          "recorded_only_checks": {
+            "nonnegative_heating": true
+          },
+          "passed": true
+        },
+        {
+          "case": "mixed_zone_setpoints",
+          "numeric_checks": [
+            {
+              "metric": "air_K",
+              "value": 3.552713678800501e-15,
+              "upper_limit": 0.05,
+              "passed": true
+            },
+            {
+              "metric": "cool_W",
+              "value": 0.0,
+              "upper_limit": 0.1,
+              "passed": true
+            },
+            {
+              "metric": "filler_flux_W_m2",
+              "value": 7.877596036424961e-12,
+              "upper_limit": 0.15,
+              "passed": true
+            },
+            {
+              "metric": "film_W_m2K",
+              "value": 0.0,
+              "upper_limit": 0.001,
+              "passed": true
+            },
+            {
+              "metric": "interface_K",
+              "value": 0.0,
+              "upper_limit": 0.05,
+              "passed": true
+            },
+            {
+              "metric": "internal_pair_W",
+              "value": 1.6748935803173477e-10,
+              "upper_limit": 2.0,
+              "passed": true
+            },
+            {
+              "metric": "path_flux_W_m2",
+              "value": 0.0005740207118130058,
+              "upper_limit": 0.15,
+              "passed": true
+            },
+            {
+              "metric": "radiation_W_m2",
+              "value": 0.0082002958611939,
+              "upper_limit": 0.15,
+              "passed": true
+            },
+            {
+              "metric": "whole_balance_W",
+              "value": 8.303231879835948e-09,
+              "upper_limit": 10.0,
+              "passed": true
+            },
+            {
+              "metric": "whole_heat_W",
+              "value": 0.022162521394420764,
+              "upper_limit": 10.0,
+              "passed": true
+            },
+            {
+              "metric": "zone_balance_W",
+              "value": 7.207745511550456e-11,
+              "upper_limit": 5.0,
+              "passed": true
+            },
+            {
+              "metric": "zone_heat_W",
+              "value": 0.006591809432961782,
+              "upper_limit": 5.0,
+              "passed": true
+            }
+          ],
+          "recorded_only_checks": {
+            "nonnegative_heating": true
+          },
+          "passed": true
+        }
+      ]
+    },
+    "C1": {
+      "status": "PASS",
+      "report": "validation/energyplus/EP06_periodic/20261207T213907412076Z/ep06c_periodic_report.json",
+      "cases": [
+        {
+          "case": "reference_20_0_10",
+          "numeric_checks": [
+            {
+              "metric": "air_K",
+              "value": 3.552713678800501e-15,
+              "upper_limit": 0.05,
+              "passed": true
+            },
+            {
+              "metric": "cool_W",
+              "value": 0.0,
+              "upper_limit": 0.1,
+              "passed": true
+            },
+            {
+              "metric": "daily_envelope_energy_relative",
+              "value": 7.536241474828745e-07,
+              "upper_limit": 0.005,
+              "passed": true
+            },
+            {
+              "metric": "mapped_building_hourly_heat_W",
+              "value": 1.6416828208994048,
+              "upper_limit": 80.0,
+              "passed": true
+            },
+            {
+              "metric": "mapped_daily_heat_relative",
+              "value": 7.797206150184952e-06,
+              "upper_limit": 0.005,
+              "passed": true
+            },
+            {
+              "metric": "mapped_path_inside_W_m2",
+              "value": 0.011389216678800551,
+              "upper_limit": 0.3,
+              "passed": true
+            },
+            {
+              "metric": "mapped_path_outside_W_m2",
+              "value": 0.02840917683643518,
+              "upper_limit": 0.5,
+              "passed": true
+            },
+            {
+              "metric": "mapped_zone_hourly_heat_W",
+              "value": 1.4021850017036286,
+              "upper_limit": 30.0,
+              "passed": true
+            },
+            {
+              "metric": "radiation_W_m2",
+              "value": 0.00951603254710387,
+              "upper_limit": 0.15,
+              "passed": true
+            },
+            {
+              "metric": "schedule_K",
+              "value": 0.0,
+              "upper_limit": 1e-05,
+              "passed": true
+            },
+            {
+              "metric": "zone_balance_W",
+              "value": 4.5702108764089644e-11,
+              "upper_limit": 5.0,
+              "passed": true
+            }
+          ],
+          "recorded_only_checks": {
+            "nonnegative_heat": true
+          },
+          "passed": true
+        },
+        {
+          "case": "mixed_zone_setpoints",
+          "numeric_checks": [
+            {
+              "metric": "air_K",
+              "value": 3.552713678800501e-15,
+              "upper_limit": 0.05,
+              "passed": true
+            },
+            {
+              "metric": "cool_W",
+              "value": 0.0,
+              "upper_limit": 0.1,
+              "passed": true
+            },
+            {
+              "metric": "daily_envelope_energy_relative",
+              "value": 9.146968049157366e-07,
+              "upper_limit": 0.005,
+              "passed": true
+            },
+            {
+              "metric": "mapped_building_hourly_heat_W",
+              "value": 1.6414620594500775,
+              "upper_limit": 80.0,
+              "passed": true
+            },
+            {
+              "metric": "mapped_daily_heat_relative",
+              "value": 7.971262439255967e-06,
+              "upper_limit": 0.005,
+              "passed": true
+            },
+            {
+              "metric": "mapped_path_inside_W_m2",
+              "value": 0.011387970171706563,
+              "upper_limit": 0.3,
+              "passed": true
+            },
+            {
+              "metric": "mapped_path_outside_W_m2",
+              "value": 0.028459556364129668,
+              "upper_limit": 0.5,
+              "passed": true
+            },
+            {
+              "metric": "mapped_zone_hourly_heat_W",
+              "value": 1.4014076771120472,
+              "upper_limit": 30.0,
+              "passed": true
+            },
+            {
+              "metric": "radiation_W_m2",
+              "value": 0.010151876489015938,
+              "upper_limit": 0.15,
+              "passed": true
+            },
+            {
+              "metric": "schedule_K",
+              "value": 0.0,
+              "upper_limit": 1e-05,
+              "passed": true
+            },
+            {
+              "metric": "zone_balance_W",
+              "value": 4.638422979041934e-11,
+              "upper_limit": 5.0,
+              "passed": true
+            }
+          ],
+          "recorded_only_checks": {
+            "nonnegative_heat": true
+          },
+          "passed": true
+        }
+      ]
+    },
+    "C2": {
+      "status": "FAIL",
+      "report": "validation/energyplus/EP06_setback/20261207T215537221792Z/ep06c_setback_report.json",
+      "cases": [
+        {
+          "case": "constant_20",
+          "numeric_checks": [
+            {
+              "metric": "air_hourly_K",
+              "value": 1.9852046126089817e-05,
+              "upper_limit": 0.3,
+              "passed": true
+            },
+            {
+              "metric": "building_hourly_heat_W",
+              "value": 2.1161339850968943,
+              "upper_limit": 500.0,
+              "passed": true
+            },
+            {
+              "metric": "cooling_W",
+              "value": 0.0,
+              "upper_limit": 0.1,
+              "passed": true
+            },
+            {
+              "metric": "daily_balance_relative",
+              "value": 7.536245062736085e-07,
+              "upper_limit": 0.01,
+              "passed": true
+            },
+            {
+              "metric": "daily_heat_relative",
+              "value": 7.796403691306963e-06,
+              "upper_limit": 0.02,
+              "passed": true
+            },
+            {
+              "metric": "path_flux_W_m2",
+              "value": 0.10714261539325065,
+              "upper_limit": 4.0,
+              "passed": true
+            },
+            {
+              "metric": "radiation_W_m2",
+              "value": 0.009516032135709,
+              "upper_limit": 0.15,
+              "passed": true
+            },
+            {
+              "metric": "schedule_K",
+              "value": 0.0,
+              "upper_limit": 1e-05,
+              "passed": true
+            },
+            {
+              "metric": "zone_hourly_heat_W",
+              "value": 1.6036062184198272,
+              "upper_limit": 150.0,
+              "passed": true
+            }
+          ],
+          "recorded_only_checks": {
+            "nonnegative_heat": true
+          },
+          "passed": true
+        },
+        {
+          "case": "night_setback_17",
+          "numeric_checks": [
+            {
+              "metric": "air_hourly_K",
+              "value": 0.7533045480118865,
+              "upper_limit": 0.3,
+              "passed": false
+            },
+            {
+              "metric": "building_hourly_heat_W",
+              "value": 1336.813515065316,
+              "upper_limit": 500.0,
+              "passed": false
+            },
+            {
+              "metric": "cooling_W",
+              "value": 0.0,
+              "upper_limit": 0.1,
+              "passed": true
+            },
+            {
+              "metric": "daily_balance_relative",
+              "value": 0.002595935438959923,
+              "upper_limit": 0.01,
+              "passed": true
+            },
+            {
+              "metric": "daily_heat_relative",
+              "value": 0.0047457892464732865,
+              "upper_limit": 0.02,
+              "passed": true
+            },
+            {
+              "metric": "path_flux_W_m2",
+              "value": 3.92206027484436,
+              "upper_limit": 4.0,
+              "passed": true
+            },
+            {
+              "metric": "radiation_W_m2",
+              "value": 0.00931195805493394,
+              "upper_limit": 0.15,
+              "passed": true
+            },
+            {
+              "metric": "schedule_K",
+              "value": 0.0,
+              "upper_limit": 1e-05,
+              "passed": true
+            },
+            {
+              "metric": "zone_hourly_heat_W",
+              "value": 578.5303556315453,
+              "upper_limit": 150.0,
+              "passed": false
+            }
+          ],
+          "recorded_only_checks": {
+            "nonnegative_heat": true
+          },
+          "passed": false
+        }
+      ]
+    },
+    "C2-diagnostics": {
+      "status": "DIAGNOSTIC",
+      "report": "validation/energyplus/EP06_setback_diagnostics/20261207T220746479211Z/diagnostics_report.json",
+      "cases": [
+        {
+          "case": "baseline",
+          "numeric_checks": [
+            {
+              "metric": "air_hourly_K",
+              "value": 0.7533045480118865,
+              "upper_limit": 0.3,
+              "passed": false
+            },
+            {
+              "metric": "building_hourly_heat_W",
+              "value": 1336.813515065316,
+              "upper_limit": 500.0,
+              "passed": false
+            },
+            {
+              "metric": "cooling_W",
+              "value": 0.0,
+              "upper_limit": 0.1,
+              "passed": true
+            },
+            {
+              "metric": "daily_balance_relative",
+              "value": 0.002595935438959923,
+              "upper_limit": 0.01,
+              "passed": true
+            },
+            {
+              "metric": "daily_heat_relative",
+              "value": 0.0047457892464732865,
+              "upper_limit": 0.02,
+              "passed": true
+            },
+            {
+              "metric": "path_flux_W_m2",
+              "value": 3.92206027484436,
+              "upper_limit": 4.0,
+              "passed": true
+            },
+            {
+              "metric": "radiation_W_m2",
+              "value": 0.00931195805493394,
+              "upper_limit": 0.15,
+              "passed": true
+            },
+            {
+              "metric": "schedule_K",
+              "value": 0.0,
+              "upper_limit": 1e-05,
+              "passed": true
+            },
+            {
+              "metric": "zone_hourly_heat_W",
+              "value": 578.5303556315453,
+              "upper_limit": 150.0,
+              "passed": false
+            }
+          ],
+          "recorded_only_checks": {
+            "nonnegative_heat": true
+          },
+          "passed": false
+        },
+        {
+          "case": "analytical_air",
+          "numeric_checks": [
+            {
+              "metric": "air_hourly_K",
+              "value": 0.5186065458451772,
+              "upper_limit": 0.3,
+              "passed": false
+            },
+            {
+              "metric": "building_hourly_heat_W",
+              "value": 932.0213721027903,
+              "upper_limit": 500.0,
+              "passed": false
+            },
+            {
+              "metric": "cooling_W",
+              "value": 0.0,
+              "upper_limit": 0.1,
+              "passed": true
+            },
+            {
+              "metric": "daily_balance_relative",
+              "value": 0.0015476958880343934,
+              "upper_limit": 0.01,
+              "passed": true
+            },
+            {
+              "metric": "daily_heat_relative",
+              "value": 0.0031007354921370744,
+              "upper_limit": 0.02,
+              "passed": true
+            },
+            {
+              "metric": "path_flux_W_m2",
+              "value": 2.5392746511403304,
+              "upper_limit": 4.0,
+              "passed": true
+            },
+            {
+              "metric": "radiation_W_m2",
+              "value": 0.009307785194395806,
+              "upper_limit": 0.15,
+              "passed": true
+            },
+            {
+              "metric": "schedule_K",
+              "value": 0.0,
+              "upper_limit": 1e-05,
+              "passed": true
+            },
+            {
+              "metric": "zone_hourly_heat_W",
+              "value": 376.5559427364328,
+              "upper_limit": 150.0,
+              "passed": false
+            }
+          ],
+          "recorded_only_checks": {
+            "nonnegative_heat": true
+          },
+          "passed": false
+        },
+        {
+          "case": "fine_condfd",
+          "numeric_checks": [
+            {
+              "metric": "air_hourly_K",
+              "value": 0.7427744277723463,
+              "upper_limit": 0.3,
+              "passed": false
+            },
+            {
+              "metric": "building_hourly_heat_W",
+              "value": 1282.6482306614798,
+              "upper_limit": 500.0,
+              "passed": false
+            },
+            {
+              "metric": "cooling_W",
+              "value": 0.0,
+              "upper_limit": 0.1,
+              "passed": true
+            },
+            {
+              "metric": "daily_balance_relative",
+              "value": 0.018120957947834707,
+              "upper_limit": 0.01,
+              "passed": false
+            },
+            {
+              "metric": "daily_heat_relative",
+              "value": 0.013076620293534624,
+              "upper_limit": 0.02,
+              "passed": true
+            },
+            {
+              "metric": "path_flux_W_m2",
+              "value": 3.9365067335523194,
+              "upper_limit": 4.0,
+              "passed": true
+            },
+            {
+              "metric": "radiation_W_m2",
+              "value": 0.009312950433504243,
+              "upper_limit": 0.15,
+              "passed": true
+            },
+            {
+              "metric": "schedule_K",
+              "value": 0.0,
+              "upper_limit": 1e-05,
+              "passed": true
+            },
+            {
+              "metric": "zone_hourly_heat_W",
+              "value": 579.127979985928,
+              "upper_limit": 150.0,
+              "passed": false
+            }
+          ],
+          "recorded_only_checks": {
+            "nonnegative_heat": true
+          },
+          "passed": false
+        }
+      ]
+    },
+    "C2-replay": {
+      "status": "DIAGNOSTIC",
+      "report": "validation/energyplus/EP06_surface_replay/20261207T221913091701Z/surface_replay_report.json",
+      "cases": []
+    },
+    "C2-lag": {
+      "status": "DIAGNOSTIC",
+      "report": "validation/energyplus/EP06_surface_lag/20261207T222408127634Z/surface_lag_report.json",
+      "cases": []
+    },
+    "C2-closeout": {
+      "status": "DIAGNOSTIC",
+      "report": "validation/energyplus/EP06_lag_closeout/20261207T222748508954Z/lag_closeout_report.json",
+      "cases": []
+    },
+    "D1": {
+      "status": "PASS",
+      "report": "validation/energyplus/EP06_annual_fixed/20261207T224600273223Z/ep06d1_report.json",
+      "cases": [
+        {
+          "case": "annual",
+          "numeric_checks": [
+            {
+              "metric": "air_K",
+              "value": 3.552713678800501e-15,
+              "upper_limit": 0.05,
+              "passed": true
+            },
+            {
+              "metric": "annual_boundary_balance_relative_to_gross",
+              "value": 6.975082411159177e-05,
+              "upper_limit": 0.01,
+              "passed": true
+            },
+            {
+              "metric": "annual_net_relative_to_gross",
+              "value": 0.001199996397926247,
+              "upper_limit": 0.01,
+              "passed": true
+            },
+            {
+              "metric": "hourly_building_RMSE_W",
+              "value": 6.453798050121337,
+              "upper_limit": 80.0,
+              "passed": true
+            },
+            {
+              "metric": "monthly_net_relative_to_gross_with_10kWh_floor",
+              "value": 0.0029106989266812775,
+              "upper_limit": 0.02,
+              "passed": true
+            },
+            {
+              "metric": "schedule_K",
+              "value": 4.263256414560601e-14,
+              "upper_limit": 1e-05,
+              "passed": true
+            },
+            {
+              "metric": "zone_annual_net_relative_to_gross",
+              "value": 0.0014884887126336446,
+              "upper_limit": 0.02,
+              "passed": true
+            }
+          ],
+          "recorded_only_checks": {},
+          "passed": true
+        }
+      ]
+    },
+    "D2A": {
+      "status": "PASS",
+      "report": "validation/energyplus/EP06_annual_heating_only/20261207T230713373302Z/ep06d2a_report.json",
+      "cases": [
+        {
+          "case": "annual",
+          "numeric_checks": [
+            {
+              "metric": "annual_boundary_balance_relative",
+              "value": 7.525047015308351e-05,
+              "upper_limit": 0.01,
+              "passed": true
+            },
+            {
+              "metric": "annual_heat_relative",
+              "value": 0.0010296892907105646,
+              "upper_limit": 0.02,
+              "passed": true
+            },
+            {
+              "metric": "cooling_max_W",
+              "value": 0.0,
+              "upper_limit": 0.1,
+              "passed": true
+            },
+            {
+              "metric": "hourly_air_RMSE_K",
+              "value": 0.017217821674210983,
+              "upper_limit": 0.3,
+              "passed": true
+            },
+            {
+              "metric": "hourly_air_max_K",
+              "value": 0.2901531036666256,
+              "upper_limit": 1.0,
+              "passed": true
+            },
+            {
+              "metric": "hourly_building_RMSE_W",
+              "value": 7.1807767735494314,
+              "upper_limit": 100.0,
+              "passed": true
+            },
+            {
+              "metric": "monthly_heat_relative_with_10kWh_floor",
+              "value": 0.002589212958644837,
+              "upper_limit": 0.05,
+              "passed": true
+            },
+            {
+              "metric": "schedule_K",
+              "value": 4.263256414560601e-14,
+              "upper_limit": 1e-05,
+              "passed": true
+            },
+            {
+              "metric": "zone_annual_heat_relative",
+              "value": 0.0016272835059774145,
+              "upper_limit": 0.03,
+              "passed": true
+            }
+          ],
+          "recorded_only_checks": {},
+          "passed": true
+        }
+      ]
+    },
+    "D2B": {
+      "status": "PASS",
+      "report": "validation/energyplus/EP06_annual_ventilation/20261207T232112230514Z/ep06d2b_report.json",
+      "cases": [
+        {
+          "case": "annual",
+          "numeric_checks": [
+            {
+              "metric": "annual_boundary_balance_relative",
+              "value": 5.065607956603544e-05,
+              "upper_limit": 0.01,
+              "passed": true
+            },
+            {
+              "metric": "annual_heat_relative",
+              "value": 4.1258943159588885e-05,
+              "upper_limit": 0.02,
+              "passed": true
+            },
+            {
+              "metric": "cooling_max_W",
+              "value": 0.0,
+              "upper_limit": 0.1,
+              "passed": true
+            },
+            {
+              "metric": "flow_relative",
+              "value": 9.992007221626409e-16,
+              "upper_limit": 0.001,
+              "passed": true
+            },
+            {
+              "metric": "hourly_air_RMSE_K",
+              "value": 0.027776810525934295,
+              "upper_limit": 0.3,
+              "passed": true
+            },
+            {
+              "metric": "hourly_air_max_K",
+              "value": 0.4193601831415279,
+              "upper_limit": 1.0,
+              "passed": true
+            },
+            {
+              "metric": "hourly_building_RMSE_W",
+              "value": 9.87164714411059,
+              "upper_limit": 100.0,
+              "passed": true
+            },
+            {
+              "metric": "mass_relative",
+              "value": 0.009899856878653801,
+              "upper_limit": 0.03,
+              "passed": true
+            },
+            {
+              "metric": "monthly_heat_relative_with_10kWh_floor",
+              "value": 0.0015110286177381948,
+              "upper_limit": 0.05,
+              "passed": true
+            },
+            {
+              "metric": "schedule_K",
+              "value": 4.263256414560601e-14,
+              "upper_limit": 1e-05,
+              "passed": true
+            },
+            {
+              "metric": "ventilation_net_relative",
+              "value": 0.0016769091403765325,
+              "upper_limit": 0.03,
+              "passed": true
+            },
+            {
+              "metric": "weather_hourly_rmse_K",
+              "value": 4.471191856970349e-15,
+              "upper_limit": 0.1,
+              "passed": true
+            },
+            {
+              "metric": "zone_annual_heat_relative",
+              "value": 0.0007799969652448856,
+              "upper_limit": 0.03,
+              "passed": true
+            }
+          ],
+          "recorded_only_checks": {},
+          "passed": true
+        }
+      ]
+    },
+    "D3A": {
+      "status": "PASS",
+      "report": "validation/energyplus/EP06_annual_internal_gains/20261207T234607182377Z/ep06d3a_report.json",
+      "cases": [
+        {
+          "case": "annual",
+          "numeric_checks": [
+            {
+              "metric": "annual_boundary_balance_relative",
+              "value": 6.145370945883986e-05,
+              "upper_limit": 0.01,
+              "passed": true
+            },
+            {
+              "metric": "annual_heat_relative",
+              "value": 4.494220819147466e-05,
+              "upper_limit": 0.02,
+              "passed": true
+            },
+            {
+              "metric": "cooling_max_W",
+              "value": 0.0,
+              "upper_limit": 0.1,
+              "passed": true
+            },
+            {
+              "metric": "flow_relative",
+              "value": 9.992007221626409e-16,
+              "upper_limit": 0.001,
+              "passed": true
+            },
+            {
+              "metric": "gain_max_W",
+              "value": 1.1368683772161603e-13,
+              "upper_limit": 0.01,
+              "passed": true
+            },
+            {
+              "metric": "hourly_air_RMSE_K",
+              "value": 0.0336106329499341,
+              "upper_limit": 0.3,
+              "passed": true
+            },
+            {
+              "metric": "hourly_air_max_K",
+              "value": 0.43109169846617235,
+              "upper_limit": 1.0,
+              "passed": true
+            },
+            {
+              "metric": "hourly_building_RMSE_W",
+              "value": 9.819835939798772,
+              "upper_limit": 100.0,
+              "passed": true
+            },
+            {
+              "metric": "mass_relative",
+              "value": 0.009899856878653801,
+              "upper_limit": 0.03,
+              "passed": true
+            },
+            {
+              "metric": "monthly_heat_relative_with_10kWh_floor",
+              "value": 0.0021685126224198635,
+              "upper_limit": 0.05,
+              "passed": true
+            },
+            {
+              "metric": "schedule_K",
+              "value": 4.263256414560601e-14,
+              "upper_limit": 1e-05,
+              "passed": true
+            },
+            {
+              "metric": "ventilation_net_relative",
+              "value": 0.0016483072278597405,
+              "upper_limit": 0.03,
+              "passed": true
+            },
+            {
+              "metric": "weather_hourly_rmse_K",
+              "value": 4.471191856970349e-15,
+              "upper_limit": 0.1,
+              "passed": true
+            },
+            {
+              "metric": "zone_annual_heat_relative",
+              "value": 0.00099412203438006,
+              "upper_limit": 0.03,
+              "passed": true
+            }
+          ],
+          "recorded_only_checks": {},
+          "passed": true
+        }
+      ]
+    },
+    "D3B": {
+      "status": "FAIL",
+      "report": "validation/energyplus/EP06_annual_setback/20261208T000448061949Z/ep06d3b_report.json",
+      "cases": [
+        {
+          "case": "annual",
+          "numeric_checks": [
+            {
+              "metric": "annual_boundary_balance_relative",
+              "value": 0.0028005313864339874,
+              "upper_limit": 0.01,
+              "passed": true
+            },
+            {
+              "metric": "annual_heat_relative",
+              "value": 0.007600278435668769,
+              "upper_limit": 0.02,
+              "passed": true
+            },
+            {
+              "metric": "cooling_max_W",
+              "value": 0.0,
+              "upper_limit": 0.1,
+              "passed": true
+            },
+            {
+              "metric": "flow_relative",
+              "value": 9.992007221626409e-16,
+              "upper_limit": 0.001,
+              "passed": true
+            },
+            {
+              "metric": "gain_max_W",
+              "value": 1.1368683772161603e-13,
+              "upper_limit": 0.01,
+              "passed": true
+            },
+            {
+              "metric": "hourly_air_RMSE_K",
+              "value": 0.07561608265672837,
+              "upper_limit": 0.3,
+              "passed": true
+            },
+            {
+              "metric": "hourly_air_max_K",
+              "value": 0.7428661938815182,
+              "upper_limit": 1.0,
+              "passed": true
+            },
+            {
+              "metric": "hourly_building_RMSE_W",
+              "value": 215.0691282595116,
+              "upper_limit": 100.0,
+              "passed": false
+            },
+            {
+              "metric": "mass_relative",
+              "value": 0.009899856878653801,
+              "upper_limit": 0.03,
+              "passed": true
+            },
+            {
+              "metric": "monthly_heat_relative_with_10kWh_floor",
+              "value": 0.02003765021879815,
+              "upper_limit": 0.05,
+              "passed": true
+            },
+            {
+              "metric": "schedule_K",
+              "value": 4.263256414560601e-14,
+              "upper_limit": 1e-05,
+              "passed": true
+            },
+            {
+              "metric": "thermostat_schedule_K",
+              "value": 0.0,
+              "upper_limit": 1e-05,
+              "passed": true
+            },
+            {
+              "metric": "ventilation_net_relative",
+              "value": 0.0025776495444647116,
+              "upper_limit": 0.03,
+              "passed": true
+            },
+            {
+              "metric": "weather_hourly_rmse_K",
+              "value": 4.471191856970349e-15,
+              "upper_limit": 0.1,
+              "passed": true
+            },
+            {
+              "metric": "zone_annual_heat_relative",
+              "value": 0.009755946095942722,
+              "upper_limit": 0.03,
+              "passed": true
+            }
+          ],
+          "recorded_only_checks": {},
+          "transient_checks": [
+            {
+              "metric": "air_hourly_K",
+              "value": 0.7428661938815182,
+              "upper_limit": 0.3,
+              "passed": false
+            },
+            {
+              "metric": "building_hourly_heat_W",
+              "value": 1531.3081550231464,
+              "upper_limit": 500.0,
+              "passed": false
+            },
+            {
+              "metric": "zone_hourly_heat_W",
+              "value": 591.3545632956957,
+              "upper_limit": 150.0,
+              "passed": false
+            }
+          ],
+          "annual_energy_passed": true,
+          "annual_metrics_passed": false,
+          "transient_passed": false,
+          "reference_refinement_recorded": true,
+          "passed": false
+        }
+      ]
+    }
+  },
+  "limitations": [
+    "Stored metrics and thresholds, not recomputation from raw simulation outputs.",
+    "Nonnegative heating flags and D3B refinement flag are recorded only.",
+    "Diagnostics do not qualify failed comparisons.",
+    "Equivalent-network comparison is not measured building validation."
+  ]
+}

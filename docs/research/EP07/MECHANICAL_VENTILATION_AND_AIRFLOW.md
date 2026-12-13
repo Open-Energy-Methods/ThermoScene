@@ -1,0 +1,27 @@
+# EP07-E2 — Mechanical ventilation, interzonal exchange and duct diagnostics
+
+Status: `PASS_conservative_airflow_and_duct_diagnostics_not_building_validation`.
+
+## Provenance
+Paul Strachan and Ingo Heusler, *Empirical Whole Model Validation: Test Case Twin_House_1*, v6, 20 May 2014, sections 3.8, 3.10, Figure 6, Table 2 note 1. University of Strathclyde, Twin Houses Experiment 1, DOI 10.15129/8a86bbbb-7be8-4a87-be76-0372985ea228, CC BY 4.0 as declared by publisher. This work derives airflow pathways and diagnostics from EP07-B1 geometry and EP07-C input tables. No observations are consumed. The source archive is unchanged. The geometry provenance field and prepared manifest archive identity are checked; prepared input CSV checksums are checked individually. The actual geometry file hash is recorded (not an independent authenticity guarantee).
+
+## Mechanical flow and mass balance
+Nominal supply is 120 m3/h to living; exhaust split equally between bath and child; inferred net transfer from living to corridor then the two exhaust rooms. Preserve measured total supply S and exhaust E. If E>S, introduce E-S ambient makeup into living; otherwise introduce S-E exfiltration from living. The main transfer is E, each branch E/2. This is a closure hypothesis, not a measured infiltration distribution. Sensitivity alternative scales total exhaust to S. Sealed doors are assigned zero airflow; kitchen, lobby and bedroom are disconnected from mechanical network. Constant density 1.2 kg/m3, cp 1005 J/kg/K; volume closure is equivalent to mass closure only under this approximation. Use directed enthalpy flux rho cp V T, subtract at donor and add at receiver, using the same reference temperature. The alternative expression rho cp V (T_donor-T_receiver) applies to incoming terms when total flow into each zone equals total outflow. Do not separately subtract exhaust in that alternative formulation.
+
+## Doorway buoyancy
+The open doorway dimensions are inferred from B1 plan opening area 1.82325 m2 and height 1.95 m, width 0.935 m. The neutral-plane, Boussinesq, hydrostatic orifice approximation gives volumetric flow in each direction Cd W H^(3/2)/3 * sqrt(g |Ti-Tj| / Tmean_K) in m3/s. Net mass transfer is zero; net sensible transfer into j is rho cp V (Ti-Tj). Cd=0, 0.325, 0.65 are sensitivity choices, not measured discharge coefficients. Superpose symmetric exchange on the mechanical transfer only as an approximation; actual pressure-driven neutral plane, wind, stack and opening interference are not represented. Blower door n50 measurements are not operating ACH and are not used as such. Independent reference is numerical quadrature of the hydrostatic velocity profile.
+
+## Duct alternatives
+The specification describes a 2.8 m insulated cellar duct and 4.75 m uninsulated kitchen duct (0.10 m diameter). For a well-mixed surrounding temperature, steady plug-flow stage Tout=Troom+(Tin-Troom)*exp(-UA/(rho cp V)). Signed heat into surroundings = -rho cp V (Tout-Tin). The controlled raw-supply benchmark chooses UA=1 and 6 W/K for cellar and kitchen, respectively; neither is calibrated nor a derived material property. The corrected replay uses supplied corrected temperature and signed kitchen heat only, never raw model and replay together. Replay data depend partly on measured kitchen temperatures. The reported implied cellar-to-duct energy is rho cp V (Tcorrected-Traw)+Qkitchen; this is an algebraic diagnostic under assumed air properties, not a measurement or an independently validated duct coefficient. Do not apply cellar gain again to corrected replay. Zero flow has zero advective heat; stagnant duct heat not represented.
+
+## Controlled benchmark
+Air-only seven-zone benchmark, initial 20 C, three one-hour periods, prescribed supply/exhaust/raw supply/cellar/outdoor/living heater: (118,120,15,17,10,500), (122,120,12,16,8,0), (120,120,18,18,12,300), units m3/h, C, W. No building fabric, solar, infiltration beyond closure, moisture or radiative heating; all heater power convective for this benchmark. Independent matrix exponential for linear fixed-flow limit; DOP853 versus Radau for nonlinear door exchange and raw duct coupling. Tests include zero/equal/reversed imbalance, isothermal invariance, doorway dissipation, duct conservation, zero flow/UA, nonfinite and negative flow rejection. Temporal endpoint tolerance 2e-5 K, energy residual tolerance 1e-3 J, flow closure tolerance 1e-10 m3/h. These are engineering verification criteria, not empirical accuracy thresholds.
+
+## Reproduction
+From repository root, with NumPy and SciPy installed:
+
+```
+python geometry/scripts/benchmark_ep07e2_airflow.py --geometry validation/annex58/experiment1/audit/Annex58_EP07B1_geometry.json --prepared validation/annex58/experiment1/prepared --output-dir validation/annex58/experiment1/airflow
+```
+
+Four CSV files and one manifest generated. The archived reference manifest comes from the development run using FreeXL-derived EP07-C input tables. Cross-platform floating point and input serialization hashes may differ; compare numerical diagnostics, not byte identity across platforms. Within the development environment two runs were byte-identical. Inputs are never changed. No production solver modifications or full regression run performed. E3 must resolve surface-area allocations, glazing and door thermal coupling, shortwave distribution, bridge conductances, convection, infiltration and initialization before full empirical scoring.

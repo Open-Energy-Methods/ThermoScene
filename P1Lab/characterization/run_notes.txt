@@ -1,0 +1,13 @@
+Run ID: warmup01
+Date and local time:
+Cold start or warm start:
+Camera disconnected duration (estimated):
+Target material and description:
+Camera-to-target distance (m):
+ROI xywh (default 60,40,40,40):
+Ambient temperature (if independently measured):
+Reference instrument (if any):
+Drafts/sun/heating/movement:
+Stable focused PIE interval local start/end:
+Stale indication after producer stops:
+Other observations:

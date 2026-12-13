@@ -1,0 +1,23 @@
+# EP07-F2A — Conditional west-south wall conduction assessment
+
+## Scope and provenance
+
+IEA EBC Annex 58 Twin Houses Experiment 1, DOI 10.15129/8a86bbbb-7be8-4a87-be76-0372985ea228, CC BY 4.0 as declared by publisher. Source: Empirical Modelling Specification v6 (20 May 2014), Table 2 p. 9 and sections 6–7; instrument register `2013_09_20_Measurement_uncertainty_of_sensors.xlsx`, N2 and O5 sheets. The original source archive and instrument register hashes are checked. The corrected EP07-C observation tables are checked against their manifest, including full timestamp and outage alignment. EP07-B2 assembly `extwall_Ws` is reused; if the full hourly mesh summary is present, its construction hash must agree. Reference run uses the packaged B2 construction register and regenerated observation tables, not the user's Windows full-run cache.
+
+## Measurement mapping
+
+From outdoors to room: 10 mm exterior plaster, 80 mm EPS, 30 mm former exterior plaster, 300 mm honeycomb brick, 10 mm interior plaster. The BL1 temperature sensor description is west facade southern part, between insulation and brick wall rendering. Candidate interface is therefore 90 mm from outside (EPS/former exterior plaster). The inner and outer surface temperature channels are used as imposed Dirichlet boundaries. They cannot be scored as predictions in this experiment. BL1 temperature is a conditional prediction target. The BL1 heat-flux channel is named `westfacade_S_BL1_HF` but the register description says northern part. The IS flux channel description also calls it a boundary-layer measurement despite its IS name. Both flux comparisons remain provisional, with both sign conventions reported. The solver uses positive flux directed outdoors to room. During constant 30 C the observed mean flux is negative, consistent with outward heat flow, but this does not prove sensor orientation. Sensor nominal flux uncertainty is 5%; no complete uncertainty propagation or calibration is attempted.
+
+## Numerical method
+
+A unit-area 1D cell-centred finite-volume conduction model uses layer-specific density, conductivity and heat capacity. Adjacent half-cell thermal resistances sum in series. The boundary surface temperatures are piecewise constant over each measured interval, using measured interval means. Solve `C dT/dt = K T + B Tb` by symmetric eigendecomposition of `C^-1/2 K C^-1/2`. With steady solution `Ts` for that interval, propagate the transient exactly in time via `exp(lambda dt)` and evaluate the exact mean via `expm1(lambda dt)/(lambda dt)`. The interface temperature follows continuity of conduction flux, with the half-cell resistance on each side. All fluxes are interval means. The storage change is compared with integrated exterior minus interior inward flux. Steady analytical and independent augmented matrix exponential checks precede the experimental runs.
+
+Cases: 16, 32, 64 cells per layer with a first-boundary steady initial profile; 16 cells with uniform 20 and 25 C profiles. No BL1 observation is consumed by the integration. No resetting at phase boundaries. Both houses at both measurement resolutions, all 888 primary hours; outage intervals remain in forcing but excluded from metrics, final 96 hours omitted. Initial/reinitialization results are diagnostic. Flux endpoint sensitivity from abrupt prescribed surface steps is recorded, not silently ignored. Primary CSV exports the 16-cell first-boundary steady case; JSON includes all case metrics and 32-to-64 mesh differences. No empirical acceptance gates. PASS means computation and integrity checks succeeded.
+
+## Limitations and next work
+
+Conditional conduction agreement cannot qualify the whole-building surface predictions: measured boundaries bypass external convection, solar radiation, interior radiation, and air-temperature prediction. One wall construction and local sensor locations cannot establish envelope-wide performance. No moisture, sensor contact resistance, thermal bridges or within-interval boundary reconstruction. Need separate whole-building interval-average surface and conductive flux exports, with matched sensor position, for F2B. Keep previous prediction files and script hashes unchanged. The source register ambiguity must be resolved before claiming heat-flux validation.
+
+## Run
+
+From repo root: `python geometry/scripts/assess_ep07f2a_wall.py --root validation/annex58/experiment1 --archive validation/annex58/experiment1/source/Supplementary_files.zip`. Output: `audit/Annex58_EP07F2A_wall_assessment.json`, four CSVs in `wall_conditional/`. Exclude generated CSV directory from Git; retain the compact assessment JSON if desired. The existing F1 script and upstream E3C dependencies must remain available.

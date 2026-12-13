@@ -1,0 +1,1675 @@
+{
+  "status": "PASS_construction_register_consistency_not_solver_ready",
+  "source": {
+    "doi": "10.15129/8a86bbbb-7be8-4a87-be76-0372985ea228",
+    "attribution": "Paul Strachan and Ingo Heusler, Annex 58 Twin_House_1 modelling specification v6 (2014); Fraunhofer IBP drawings, University of Strathclyde dataset (2015), CC BY 4.0 as declared by publisher; third-party items may differ.",
+    "archive_sha256": "0e5759ef7cfe59f7b93b89321c10864886187bf62de95c9c1a76f432e5049f50",
+    "source_file_sha256": {
+      "Supplementary_files/Empirical_Modelling_Specification_200514.pdf": "f9a9bd5dd6dc447562f909ec3bc53d5b489d1f5c71b5da90e541883ef9161e6e",
+      "Supplementary_files/Specification_files/Construction_details/Window6.3_glazing_props_EN410.txt": "be79398187bd252fc2fab3f072cd38a8d535625cf1b1a3934d23f683fc91d5e8",
+      "Supplementary_files/Specification_files/Construction_details/Window6.3_glazing_props_NFRC.txt": "804f99b2321faf519701c36f0b6b22948b76bd094b1cd9eaad5c4f5773f3f937",
+      "Supplementary_files/Specification_files/Thermal_bridge_calcs/THERM_PSI_tab.ods": "cfb48a5507e809d8b7f49fdcdf47a99efc49bf13e94cb0f9ccfa68b354f45613",
+      "Supplementary_files/Specification_files/Thermal_bridge_calcs/thermal_bridge_drawings.pdf": "9c8eb946b81be617ca1627a5faefadfc780f04c627286d1724d3d2c0583a9f1b",
+      "Supplementary_files/Specification_files/Images/Livingroom_under_window_construction.pdf": "db58a8369ecd6139056224710c65536eb230cd0bdf9ebc1e254f236ed8cabb82"
+    },
+    "geometry_file_sha256": "ee0548a36e64deb15fc9d8b4b77607a700f20bc7de943fdec4ff336f26172280"
+  },
+  "assemblies": {
+    "extwall_S_N": {
+      "layers": [
+        {
+          "name": "exterior plaster",
+          "thickness_m": 0.01,
+          "conductivity_W_mK": 0.8,
+          "density_kg_m3": 1200,
+          "specific_heat_J_kgK": 1000,
+          "provenance": {
+            "thickness": "measured (Table 2 black)",
+            "conductivity": "estimated/assumed (Table 2 blue)",
+            "density": "estimated/assumed",
+            "specific_heat": "estimated/assumed"
+          },
+          "surface": {
+            "shortwave_absorptance": 0.23,
+            "longwave_emissivity": 0.9,
+            "provenance": "absorptance measured; emissivity estimated/assumed (Table 2 colour key)"
+          }
+        },
+        {
+          "name": "PU",
+          "thickness_m": 0.12,
+          "conductivity_W_mK": 0.035,
+          "density_kg_m3": 80,
+          "specific_heat_J_kgK": 840,
+          "provenance": {
+            "thickness": "measured (Table 2 black)",
+            "conductivity": "manufacturer (Table 2 green)",
+            "density": "estimated/assumed",
+            "specific_heat": "estimated/assumed"
+          }
+        },
+        {
+          "name": "former external plaster",
+          "thickness_m": 0.03,
+          "conductivity_W_mK": 1,
+          "density_kg_m3": 1200,
+          "specific_heat_J_kgK": 1000,
+          "provenance": {
+            "thickness": "measured (Table 2 black)",
+            "conductivity": "estimated/assumed (Table 2 blue)",
+            "density": "estimated/assumed",
+            "specific_heat": "estimated/assumed"
+          }
+        },
+        {
+          "name": "honeycomb brick",
+          "thickness_m": 0.3,
+          "conductivity_W_mK": 0.22,
+          "density_kg_m3": 800,
+          "specific_heat_J_kgK": 1000,
+          "provenance": {
+            "thickness": "measured (Table 2 black)",
+            "conductivity": "estimated/assumed (Table 2 blue)",
+            "density": "estimated/assumed",
+            "specific_heat": "estimated/assumed"
+          }
+        },
+        {
+          "name": "interior plaster",
+          "thickness_m": 0.01,
+          "conductivity_W_mK": 1,
+          "density_kg_m3": 1200,
+          "specific_heat_J_kgK": 1000,
+          "provenance": {
+            "thickness": "measured (Table 2 black)",
+            "conductivity": "estimated/assumed (Table 2 blue)",
+            "density": "estimated/assumed",
+            "specific_heat": "estimated/assumed"
+          },
+          "surface": {
+            "shortwave_absorptance": 0.17,
+            "longwave_emissivity": 0.9,
+            "provenance": "absorptance measured; emissivity estimated/assumed (Table 2 colour key)"
+          }
+        }
+      ],
+      "order": "outdoor to room",
+      "source": "Specification v6, Table 2, p. 9",
+      "thickness_m": 0.47,
+      "material_R_m2K_W": 4.8447077922077915,
+      "areal_heat_capacity_J_m2K": 308064.0,
+      "published_U_W_m2K": 0.2,
+      "diagnostic_film_R_m2K_W": [
+        0.04,
+        0.13
+      ],
+      "diagnostic_U_W_m2K": 0.1994134137893081,
+      "diagnostic_U_minus_published_W_m2K": -0.0005865862106919084
+    },
+    "extwall_S_N_under_type3": {
+      "layers": [
+        {
+          "name": "exterior plaster",
+          "thickness_m": 0.01,
+          "conductivity_W_mK": 0.8,
+          "density_kg_m3": 1200,
+          "specific_heat_J_kgK": 1000,
+          "provenance": {
+            "thickness": "measured (Table 2 black)",
+            "conductivity": "estimated/assumed (Table 2 blue)",
+            "density": "estimated/assumed",
+            "specific_heat": "estimated/assumed"
+          },
+          "surface": {
+            "shortwave_absorptance": 0.23,
+            "longwave_emissivity": 0.9,
+            "provenance": "absorptance measured; emissivity estimated/assumed (Table 2 colour key)"
+          }
+        },
+        {
+          "name": "PU",
+          "thickness_m": 0.12,
+          "conductivity_W_mK": 0.035,
+          "density_kg_m3": 80,
+          "specific_heat_J_kgK": 840,
+          "provenance": {
+            "thickness": "measured (Table 2 black)",
+            "conductivity": "manufacturer (Table 2 green)",
+            "density": "estimated/assumed",
+            "specific_heat": "estimated/assumed"
+          }
+        },
+        {
+          "name": "former external plaster",
+          "thickness_m": 0.03,
+          "conductivity_W_mK": 1,
+          "density_kg_m3": 1200,
+          "specific_heat_J_kgK": 1000,
+          "provenance": {
+            "thickness": "measured (Table 2 black)",
+            "conductivity": "estimated/assumed (Table 2 blue)",
+            "density": "estimated/assumed",
+            "specific_heat": "estimated/assumed"
+          }
+        },
+        {
+          "name": "honeycomb brick",
+          "thickness_m": 0.2,
+          "conductivity_W_mK": 0.22,
+          "density_kg_m3": 800,
+          "specific_heat_J_kgK": 1000,
+          "provenance": {
+            "thickness": "measured (Table 2 black)",
+            "conductivity": "estimated/assumed (Table 2 blue)",
+            "density": "estimated/assumed",
+            "specific_heat": "estimated/assumed"
+          }
+        },
+        {
+          "name": "interior plaster",
+          "thickness_m": 0.01,
+          "conductivity_W_mK": 1,
+          "density_kg_m3": 1200,
+          "specific_heat_J_kgK": 1000,
+          "provenance": {
+            "thickness": "measured (Table 2 black)",
+            "conductivity": "estimated/assumed (Table 2 blue)",
+            "density": "estimated/assumed",
+            "specific_heat": "estimated/assumed"
+          },
+          "surface": {
+            "shortwave_absorptance": 0.17,
+            "longwave_emissivity": 0.9,
+            "provenance": "absorptance measured; emissivity estimated/assumed (Table 2 colour key)"
+          }
+        }
+      ],
+      "order": "outdoor to room",
+      "source": "Specification v6, Table 2, p. 9",
+      "thickness_m": 0.37,
+      "material_R_m2K_W": 4.390162337662337,
+      "areal_heat_capacity_J_m2K": 228064.0,
+      "published_U_W_m2K": 0.22,
+      "diagnostic_film_R_m2K_W": [
+        0.04,
+        0.13
+      ],
+      "diagnostic_U_W_m2K": 0.2192904387944722,
+      "diagnostic_U_minus_published_W_m2K": -0.0007095612055278144
+    },
+    "extwall_E": {
+      "layers": [
+        {
+          "name": "exterior plaster",
+          "thickness_m": 0.01,
+          "conductivity_W_mK": 0.8,
+          "density_kg_m3": 1200,
+          "specific_heat_J_kgK": 1000,
+          "provenance": {
+            "thickness": "measured (Table 2 black)",
+            "conductivity": "estimated/assumed (Table 2 blue)",
+            "density": "estimated/assumed",
+            "specific_heat": "estimated/assumed"
+          },
+          "surface": {
+            "shortwave_absorptance": 0.23,
+            "longwave_emissivity": 0.9,
+            "provenance": "absorptance measured; emissivity estimated/assumed (Table 2 colour key)"
+          }
+        },
+        {
+          "name": "PU",
+          "thickness_m": 0.08,
+          "conductivity_W_mK": 0.022,
+          "density_kg_m3": 80,
+          "specific_heat_J_kgK": 840,
+          "provenance": {
+            "thickness": "measured (Table 2 black)",
+            "conductivity": "manufacturer (Table 2 green)",
+            "density": "estimated/assumed",
+            "specific_heat": "estimated/assumed"
+          }
+        },
+        {
+          "name": "former external plaster",
+          "thickness_m": 0.03,
+          "conductivity_W_mK": 1,
+          "density_kg_m3": 1200,
+          "specific_heat_J_kgK": 1000,
+          "provenance": {
+            "thickness": "measured (Table 2 black)",
+            "conductivity": "estimated/assumed (Table 2 blue)",
+            "density": "estimated/assumed",
+            "specific_heat": "estimated/assumed"
+          }
+        },
+        {
+          "name": "honeycomb brick",
+          "thickness_m": 0.3,
+          "conductivity_W_mK": 0.22,
+          "density_kg_m3": 800,
+          "specific_heat_J_kgK": 1000,
+          "provenance": {
+            "thickness": "measured (Table 2 black)",
+            "conductivity": "estimated/assumed (Table 2 blue)",
+            "density": "estimated/assumed",
+            "specific_heat": "estimated/assumed"
+          }
+        },
+        {
+          "name": "interior plaster",
+          "thickness_m": 0.01,
+          "conductivity_W_mK": 1,
+          "density_kg_m3": 1200,
+          "specific_heat_J_kgK": 1000,
+          "provenance": {
+            "thickness": "measured (Table 2 black)",
+            "conductivity": "estimated/assumed (Table 2 blue)",
+            "density": "estimated/assumed",
+            "specific_heat": "estimated/assumed"
+          },
+          "surface": {
+            "shortwave_absorptance": 0.17,
+            "longwave_emissivity": 0.9,
+            "provenance": "absorptance measured; emissivity estimated/assumed (Table 2 colour key)"
+          }
+        }
+      ],
+      "order": "outdoor to room",
+      "source": "Specification v6, Table 2, p. 9",
+      "thickness_m": 0.43,
+      "material_R_m2K_W": 5.0525,
+      "areal_heat_capacity_J_m2K": 305376.0,
+      "published_U_W_m2K": 0.19,
+      "diagnostic_film_R_m2K_W": [
+        0.04,
+        0.13
+      ],
+      "diagnostic_U_W_m2K": 0.19147917663954045,
+      "diagnostic_U_minus_published_W_m2K": 0.001479176639540447
+    },
+    "extwall_Ws": {
+      "layers": [
+        {
+          "name": "exterior plaster",
+          "thickness_m": 0.01,
+          "conductivity_W_mK": 0.8,
+          "density_kg_m3": 1200,
+          "specific_heat_J_kgK": 1000,
+          "provenance": {
+            "thickness": "measured (Table 2 black)",
+            "conductivity": "estimated/assumed (Table 2 blue)",
+            "density": "estimated/assumed",
+            "specific_heat": "estimated/assumed"
+          },
+          "surface": {
+            "shortwave_absorptance": 0.23,
+            "longwave_emissivity": 0.9,
+            "provenance": "absorptance measured; emissivity estimated/assumed (Table 2 colour key)"
+          }
+        },
+        {
+          "name": "EPS",
+          "thickness_m": 0.08,
+          "conductivity_W_mK": 0.04,
+          "density_kg_m3": 80,
+          "specific_heat_J_kgK": 840,
+          "provenance": {
+            "thickness": "measured (Table 2 black)",
+            "conductivity": "manufacturer (Table 2 green)",
+            "density": "estimated/assumed",
+            "specific_heat": "estimated/assumed"
+          }
+        },
+        {
+          "name": "former external plaster",
+          "thickness_m": 0.03,
+          "conductivity_W_mK": 1,
+          "density_kg_m3": 1200,
+          "specific_heat_J_kgK": 1000,
+          "provenance": {
+            "thickness": "measured (Table 2 black)",
+            "conductivity": "estimated/assumed (Table 2 blue)",
+            "density": "estimated/assumed",
+            "specific_heat": "estimated/assumed"
+          }
+        },
+        {
+          "name": "honeycomb brick",
+          "thickness_m": 0.3,
+          "conductivity_W_mK": 0.22,
+          "density_kg_m3": 800,
+          "specific_heat_J_kgK": 1000,
+          "provenance": {
+            "thickness": "measured (Table 2 black)",
+            "conductivity": "estimated/assumed (Table 2 blue)",
+            "density": "estimated/assumed",
+            "specific_heat": "estimated/assumed"
+          }
+        },
+        {
+          "name": "interior plaster",
+          "thickness_m": 0.01,
+          "conductivity_W_mK": 1,
+          "density_kg_m3": 1200,
+          "specific_heat_J_kgK": 1000,
+          "provenance": {
+            "thickness": "measured (Table 2 black)",
+            "conductivity": "estimated/assumed (Table 2 blue)",
+            "density": "estimated/assumed",
+            "specific_heat": "estimated/assumed"
+          },
+          "surface": {
+            "shortwave_absorptance": 0.17,
+            "longwave_emissivity": 0.9,
+            "provenance": "absorptance measured; emissivity estimated/assumed (Table 2 colour key)"
+          }
+        }
+      ],
+      "order": "outdoor to room",
+      "source": "Specification v6, Table 2, p. 9",
+      "thickness_m": 0.43,
+      "material_R_m2K_W": 3.4161363636363635,
+      "areal_heat_capacity_J_m2K": 305376.0,
+      "published_U_W_m2K": 0.28,
+      "diagnostic_film_R_m2K_W": [
+        0.04,
+        0.13
+      ],
+      "diagnostic_U_W_m2K": 0.2788516382533748,
+      "diagnostic_U_minus_published_W_m2K": -0.0011483617466252483
+    },
+    "extwall_Wn": {
+      "layers": [
+        {
+          "name": "exterior plaster",
+          "thickness_m": 0.01,
+          "conductivity_W_mK": 0.8,
+          "density_kg_m3": 1200,
+          "specific_heat_J_kgK": 1000,
+          "provenance": {
+            "thickness": "measured (Table 2 black)",
+            "conductivity": "estimated/assumed (Table 2 blue)",
+            "density": "estimated/assumed",
+            "specific_heat": "estimated/assumed"
+          },
+          "surface": {
+            "shortwave_absorptance": 0.23,
+            "longwave_emissivity": 0.9,
+            "provenance": "absorptance measured; emissivity estimated/assumed (Table 2 colour key)"
+          }
+        },
+        {
+          "name": "mineral wool",
+          "thickness_m": 0.08,
+          "conductivity_W_mK": 0.036,
+          "density_kg_m3": 80,
+          "specific_heat_J_kgK": 840,
+          "provenance": {
+            "thickness": "measured (Table 2 black)",
+            "conductivity": "manufacturer (Table 2 green)",
+            "density": "estimated/assumed",
+            "specific_heat": "estimated/assumed"
+          }
+        },
+        {
+          "name": "former external plaster",
+          "thickness_m": 0.03,
+          "conductivity_W_mK": 1,
+          "density_kg_m3": 1200,
+          "specific_heat_J_kgK": 1000,
+          "provenance": {
+            "thickness": "measured (Table 2 black)",
+            "conductivity": "estimated/assumed (Table 2 blue)",
+            "density": "estimated/assumed",
+            "specific_heat": "estimated/assumed"
+          }
+        },
+        {
+          "name": "honeycomb brick",
+          "thickness_m": 0.3,
+          "conductivity_W_mK": 0.22,
+          "density_kg_m3": 800,
+          "specific_heat_J_kgK": 1000,
+          "provenance": {
+            "thickness": "measured (Table 2 black)",
+            "conductivity": "estimated/assumed (Table 2 blue)",
+            "density": "estimated/assumed",
+            "specific_heat": "estimated/assumed"
+          }
+        },
+        {
+          "name": "interior plaster",
+          "thickness_m": 0.01,
+          "conductivity_W_mK": 1,
+          "density_kg_m3": 1200,
+          "specific_heat_J_kgK": 1000,
+          "provenance": {
+            "thickness": "measured (Table 2 black)",
+            "conductivity": "estimated/assumed (Table 2 blue)",
+            "density": "estimated/assumed",
+            "specific_heat": "estimated/assumed"
+          },
+          "surface": {
+            "shortwave_absorptance": 0.17,
+            "longwave_emissivity": 0.9,
+            "provenance": "absorptance measured; emissivity estimated/assumed (Table 2 colour key)"
+          }
+        }
+      ],
+      "order": "outdoor to room",
+      "source": "Specification v6, Table 2, p. 9",
+      "thickness_m": 0.43,
+      "material_R_m2K_W": 3.638358585858586,
+      "areal_heat_capacity_J_m2K": 305376.0,
+      "published_U_W_m2K": 0.26,
+      "diagnostic_film_R_m2K_W": [
+        0.04,
+        0.13
+      ],
+      "diagnostic_U_W_m2K": 0.2625803157594605,
+      "diagnostic_U_minus_published_W_m2K": 0.002580315759460494
+    },
+    "intwall_1": {
+      "layers": [
+        {
+          "name": "interior plaster",
+          "thickness_m": 0.01,
+          "conductivity_W_mK": 0.35,
+          "density_kg_m3": 1200,
+          "specific_heat_J_kgK": 1000,
+          "provenance": {
+            "thickness": "measured (Table 2 black)",
+            "conductivity": "estimated/assumed (Table 2 blue)",
+            "density": "estimated/assumed",
+            "specific_heat": "estimated/assumed"
+          },
+          "surface": {
+            "shortwave_absorptance": 0.17,
+            "longwave_emissivity": 0.9,
+            "provenance": "absorptance measured; emissivity estimated/assumed (Table 2 colour key)"
+          }
+        },
+        {
+          "name": "honeycomb brick",
+          "thickness_m": 0.24,
+          "conductivity_W_mK": 0.331,
+          "density_kg_m3": 1000,
+          "specific_heat_J_kgK": 1000,
+          "provenance": {
+            "thickness": "measured (Table 2 black)",
+            "conductivity": "estimated/assumed (Table 2 blue)",
+            "density": "estimated/assumed",
+            "specific_heat": "estimated/assumed"
+          }
+        },
+        {
+          "name": "interior plaster",
+          "thickness_m": 0.01,
+          "conductivity_W_mK": 0.35,
+          "density_kg_m3": 1200,
+          "specific_heat_J_kgK": 1000,
+          "provenance": {
+            "thickness": "measured (Table 2 black)",
+            "conductivity": "estimated/assumed (Table 2 blue)",
+            "density": "estimated/assumed",
+            "specific_heat": "estimated/assumed"
+          },
+          "surface": {
+            "shortwave_absorptance": 0.17,
+            "longwave_emissivity": 0.9,
+            "provenance": "absorptance measured; emissivity estimated/assumed (Table 2 colour key)"
+          }
+        }
+      ],
+      "order": "room to room, symmetric",
+      "source": "Specification v6, Table 2, p. 10",
+      "thickness_m": 0.26,
+      "material_R_m2K_W": 0.7822183858437635,
+      "areal_heat_capacity_J_m2K": 264000.0,
+      "published_U_W_m2K": null,
+      "diagnostic_film_R_m2K_W": [
+        0.13,
+        0.13
+      ],
+      "diagnostic_U_W_m2K": 0.9594918047721983,
+      "diagnostic_U_minus_published_W_m2K": null
+    },
+    "int_wall_2": {
+      "layers": [
+        {
+          "name": "interior plaster",
+          "thickness_m": 0.01,
+          "conductivity_W_mK": 0.35,
+          "density_kg_m3": 1200,
+          "specific_heat_J_kgK": 1000,
+          "provenance": {
+            "thickness": "measured (Table 2 black)",
+            "conductivity": "estimated/assumed (Table 2 blue)",
+            "density": "estimated/assumed",
+            "specific_heat": "estimated/assumed"
+          },
+          "surface": {
+            "shortwave_absorptance": 0.17,
+            "longwave_emissivity": 0.9,
+            "provenance": "absorptance measured; emissivity estimated/assumed (Table 2 colour key)"
+          }
+        },
+        {
+          "name": "honeycomb brick",
+          "thickness_m": 0.115,
+          "conductivity_W_mK": 0.331,
+          "density_kg_m3": 1000,
+          "specific_heat_J_kgK": 1000,
+          "provenance": {
+            "thickness": "measured (Table 2 black)",
+            "conductivity": "estimated/assumed (Table 2 blue)",
+            "density": "estimated/assumed",
+            "specific_heat": "estimated/assumed"
+          }
+        },
+        {
+          "name": "interior plaster",
+          "thickness_m": 0.01,
+          "conductivity_W_mK": 0.35,
+          "density_kg_m3": 1200,
+          "specific_heat_J_kgK": 1000,
+          "provenance": {
+            "thickness": "measured (Table 2 black)",
+            "conductivity": "estimated/assumed (Table 2 blue)",
+            "density": "estimated/assumed",
+            "specific_heat": "estimated/assumed"
+          },
+          "surface": {
+            "shortwave_absorptance": 0.17,
+            "longwave_emissivity": 0.9,
+            "provenance": "absorptance measured; emissivity estimated/assumed (Table 2 colour key)"
+          }
+        }
+      ],
+      "order": "room to room, symmetric",
+      "source": "Specification v6, Table 2, p. 10",
+      "thickness_m": 0.135,
+      "material_R_m2K_W": 0.40457488131204145,
+      "areal_heat_capacity_J_m2K": 139000.0,
+      "published_U_W_m2K": null,
+      "diagnostic_film_R_m2K_W": [
+        0.13,
+        0.13
+      ],
+      "diagnostic_U_W_m2K": 1.5047213310646699,
+      "diagnostic_U_minus_published_W_m2K": null
+    },
+    "ceiling": {
+      "layers": [
+        {
+          "name": "screed",
+          "thickness_m": 0.04,
+          "conductivity_W_mK": 1.4,
+          "density_kg_m3": 2000,
+          "specific_heat_J_kgK": 1000,
+          "provenance": {
+            "thickness": "measured (Table 2 black)",
+            "conductivity": "estimated/assumed (Table 2 blue)",
+            "density": "estimated/assumed",
+            "specific_heat": "estimated/assumed"
+          },
+          "surface": {
+            "shortwave_absorptance": 0.6,
+            "longwave_emissivity": 0.9,
+            "provenance": "absorptance measured; emissivity estimated/assumed (Table 2 colour key)"
+          }
+        },
+        {
+          "name": "insulation",
+          "thickness_m": 0.04,
+          "conductivity_W_mK": 0.04,
+          "density_kg_m3": 80,
+          "specific_heat_J_kgK": 840,
+          "provenance": {
+            "thickness": "measured (Table 2 black)",
+            "conductivity": "estimated/assumed (Table 2 blue)",
+            "density": "estimated/assumed",
+            "specific_heat": "estimated/assumed"
+          }
+        },
+        {
+          "name": "concrete",
+          "thickness_m": 0.22,
+          "conductivity_W_mK": 2,
+          "density_kg_m3": 2400,
+          "specific_heat_J_kgK": 1000,
+          "provenance": {
+            "thickness": "measured (Table 2 black)",
+            "conductivity": "estimated/assumed (Table 2 blue)",
+            "density": "estimated/assumed",
+            "specific_heat": "estimated/assumed"
+          }
+        },
+        {
+          "name": "plaster",
+          "thickness_m": 0.01,
+          "conductivity_W_mK": 1,
+          "density_kg_m3": 1200,
+          "specific_heat_J_kgK": 1000,
+          "provenance": {
+            "thickness": "measured (Table 2 black)",
+            "conductivity": "estimated/assumed (Table 2 blue)",
+            "density": "estimated/assumed",
+            "specific_heat": "estimated/assumed"
+          }
+        },
+        {
+          "name": "under-ceiling insulation",
+          "thickness_m": 0.1,
+          "conductivity_W_mK": 0.035,
+          "density_kg_m3": 80,
+          "specific_heat_J_kgK": 840,
+          "provenance": {
+            "thickness": "measured (Table 2 black)",
+            "conductivity": "estimated/assumed (Table 2 blue)",
+            "density": "estimated/assumed",
+            "specific_heat": "estimated/assumed"
+          },
+          "surface": {
+            "shortwave_absorptance": 0.17,
+            "longwave_emissivity": 0.9,
+            "provenance": "absorptance measured; emissivity estimated/assumed (Table 2 colour key)"
+          }
+        }
+      ],
+      "order": "attic to room",
+      "source": "Specification v6, Table 2, p. 10",
+      "thickness_m": 0.41000000000000003,
+      "material_R_m2K_W": 4.005714285714285,
+      "areal_heat_capacity_J_m2K": 629408.0,
+      "published_U_W_m2K": 0.233,
+      "diagnostic_film_R_m2K_W": [
+        0.1,
+        0.1
+      ],
+      "diagnostic_U_W_m2K": 0.23777173913043478,
+      "diagnostic_U_minus_published_W_m2K": 0.004771739130434771
+    },
+    "Ground": {
+      "layers": [
+        {
+          "name": "concrete",
+          "thickness_m": 0.22,
+          "conductivity_W_mK": 2.1,
+          "density_kg_m3": 2400,
+          "specific_heat_J_kgK": 1000,
+          "provenance": {
+            "thickness": "measured (Table 2 black)",
+            "conductivity": "estimated/assumed (Table 2 blue)",
+            "density": "estimated/assumed",
+            "specific_heat": "estimated/assumed"
+          },
+          "surface": {
+            "shortwave_absorptance": 0.6,
+            "longwave_emissivity": 0.9,
+            "provenance": "absorptance measured; emissivity estimated/assumed (Table 2 colour key)"
+          }
+        },
+        {
+          "name": "levelling fill",
+          "thickness_m": 0.029,
+          "conductivity_W_mK": 0.06,
+          "density_kg_m3": 80,
+          "specific_heat_J_kgK": 840,
+          "provenance": {
+            "thickness": "measured (Table 2 black)",
+            "conductivity": "estimated/assumed (Table 2 blue)",
+            "density": "estimated/assumed",
+            "specific_heat": "estimated/assumed"
+          }
+        },
+        {
+          "name": "PUR Daemmplatte 025",
+          "thickness_m": 0.03,
+          "conductivity_W_mK": 0.025,
+          "density_kg_m3": 80,
+          "specific_heat_J_kgK": 840,
+          "provenance": {
+            "thickness": "measured (Table 2 black)",
+            "conductivity": "estimated/assumed (Table 2 blue)",
+            "density": "estimated/assumed",
+            "specific_heat": "estimated/assumed"
+          }
+        },
+        {
+          "name": "composite PUR panel",
+          "thickness_m": 0.033,
+          "conductivity_W_mK": 0.023,
+          "density_kg_m3": 80,
+          "specific_heat_J_kgK": 840,
+          "provenance": {
+            "thickness": "measured (Table 2 black)",
+            "conductivity": "estimated/assumed (Table 2 blue)",
+            "density": "estimated/assumed",
+            "specific_heat": "estimated/assumed"
+          }
+        },
+        {
+          "name": "screed",
+          "thickness_m": 0.065,
+          "conductivity_W_mK": 1.4,
+          "density_kg_m3": 2000,
+          "specific_heat_J_kgK": 1000,
+          "provenance": {
+            "thickness": "measured (Table 2 black)",
+            "conductivity": "estimated/assumed (Table 2 blue)",
+            "density": "estimated/assumed",
+            "specific_heat": "estimated/assumed"
+          },
+          "surface": {
+            "shortwave_absorptance": 0.6,
+            "longwave_emissivity": 0.9,
+            "provenance": "absorptance measured; emissivity estimated/assumed (Table 2 colour key)"
+          }
+        }
+      ],
+      "order": "cellar to room; not soil",
+      "source": "Specification v6, Table 2, p. 10",
+      "thickness_m": 0.37700000000000006,
+      "material_R_m2K_W": 3.2693064182194616,
+      "areal_heat_capacity_J_m2K": 664182.4,
+      "published_U_W_m2K": 0.29,
+      "diagnostic_film_R_m2K_W": [
+        0.17,
+        0.17
+      ],
+      "diagnostic_U_W_m2K": 0.2770615415061708,
+      "diagnostic_U_minus_published_W_m2K": -0.012938458493829186
+    },
+    "external_door_wood": {
+      "layers": [
+        {
+          "name": "wood",
+          "thickness_m": 0.04,
+          "conductivity_W_mK": 0.131,
+          "density_kg_m3": 600,
+          "specific_heat_J_kgK": 1000,
+          "provenance": {
+            "thickness": "measured (Table 2 black)",
+            "conductivity": "estimated/assumed (Table 2 blue)",
+            "density": "estimated/assumed",
+            "specific_heat": "estimated/assumed"
+          },
+          "surface": {
+            "shortwave_absorptance": 0.6,
+            "longwave_emissivity": 0.9,
+            "provenance": "absorptance measured; emissivity estimated/assumed (Table 2 colour key)"
+          }
+        }
+      ],
+      "order": "outdoor to room",
+      "source": "Specification v6, Table 2, p. 10",
+      "thickness_m": 0.04,
+      "material_R_m2K_W": 0.3053435114503817,
+      "areal_heat_capacity_J_m2K": 24000.0,
+      "published_U_W_m2K": null,
+      "diagnostic_film_R_m2K_W": [
+        0.04,
+        0.13
+      ],
+      "diagnostic_U_W_m2K": 2.103741769712542,
+      "diagnostic_U_minus_published_W_m2K": null
+    },
+    "internal_door_wood": {
+      "layers": [
+        {
+          "name": "wood",
+          "thickness_m": 0.04,
+          "conductivity_W_mK": 0.131,
+          "density_kg_m3": 600,
+          "specific_heat_J_kgK": 1000,
+          "provenance": {
+            "thickness": "measured (Table 2 black)",
+            "conductivity": "estimated/assumed (Table 2 blue)",
+            "density": "estimated/assumed",
+            "specific_heat": "estimated/assumed"
+          },
+          "surface": {
+            "shortwave_absorptance": 0.6,
+            "longwave_emissivity": 0.9,
+            "provenance": "absorptance measured; emissivity estimated/assumed (Table 2 colour key)"
+          }
+        }
+      ],
+      "order": "room to room",
+      "source": "Specification v6, Table 2, p. 10",
+      "thickness_m": 0.04,
+      "material_R_m2K_W": 0.3053435114503817,
+      "areal_heat_capacity_J_m2K": 24000.0,
+      "published_U_W_m2K": null,
+      "diagnostic_film_R_m2K_W": [
+        0.13,
+        0.13
+      ],
+      "diagnostic_U_W_m2K": 1.7688360788549822,
+      "diagnostic_U_minus_published_W_m2K": null
+    },
+    "internal_door_glass": {
+      "layers": [
+        {
+          "name": "single glazing",
+          "thickness_m": 0.004,
+          "conductivity_W_mK": 1,
+          "density_kg_m3": 2500,
+          "specific_heat_J_kgK": 750,
+          "provenance": {
+            "thickness": "measured (Table 2 black)",
+            "conductivity": "estimated/assumed (Table 2 blue)",
+            "density": "estimated/assumed",
+            "specific_heat": "estimated/assumed"
+          }
+        }
+      ],
+      "order": "room to room",
+      "source": "Specification v6, Table 2, p. 10",
+      "thickness_m": 0.004,
+      "material_R_m2K_W": 0.004,
+      "areal_heat_capacity_J_m2K": 7500.0,
+      "published_U_W_m2K": null,
+      "diagnostic_film_R_m2K_W": [
+        0.13,
+        0.13
+      ],
+      "diagnostic_U_W_m2K": 3.7878787878787876,
+      "diagnostic_U_minus_published_W_m2K": null
+    }
+  },
+  "diagnostic_U_errors": {
+    "extwall_S_N": -0.0005865862106919084,
+    "extwall_S_N_under_type3": -0.0007095612055278144,
+    "extwall_E": 0.001479176639540447,
+    "extwall_Ws": -0.0011483617466252483,
+    "extwall_Wn": 0.002580315759460494,
+    "ceiling": 0.004771739130434771,
+    "Ground": -0.012938458493829186
+  },
+  "film_assumptions": "Illustrative constant films, outside/inside 0.04/0.13; internal vertical 0.13 each; ceiling 0.10 each and cellar floor 0.17 each. Not prescribed dynamic film coefficients or a claim of EN ISO compliance.",
+  "geometry_mapping": {
+    "external_faces": [
+      {
+        "room": "kitchen",
+        "facade": "N",
+        "gross_m2": 7.0733250000000005,
+        "opaque_before_housing_m2": 7.0733250000000005,
+        "housing_projected_m2": 0,
+        "assembly": "extwall_S_N"
+      },
+      {
+        "room": "kitchen",
+        "facade": "W",
+        "gross_m2": 6.549375,
+        "opaque_before_housing_m2": 4.659375000000001,
+        "housing_projected_m2": 0.2500000000000002,
+        "assembly": null,
+        "west_gross_N_m2": 6.549375,
+        "west_gross_S_m2": 0.0,
+        "west_opaque_N_bounds_m2": [
+          4.659375000000001,
+          4.659375000000001
+        ],
+        "west_opaque_S_correlated_bounds_m2": [
+          0.0,
+          0.0
+        ],
+        "west_N_assembly": "extwall_Wn",
+        "west_S_assembly": "extwall_Ws"
+      },
+      {
+        "room": "lobby",
+        "facade": "N",
+        "gross_m2": 5.551375,
+        "opaque_before_housing_m2": 3.55675,
+        "housing_projected_m2": 0,
+        "assembly": "extwall_S_N"
+      },
+      {
+        "room": "living",
+        "facade": "S",
+        "gross_m2": 12.986475,
+        "opaque_before_housing_m2": 5.216475000000001,
+        "housing_projected_m2": 0.8900000000000001,
+        "assembly": null,
+        "standard_assembly": "extwall_S_N",
+        "under_type3_area_m2": null,
+        "under_type3_assembly": "extwall_S_N_under_type3",
+        "note": "Do not assign entire opaque face to the standard S/N assembly without under-window geometry."
+      },
+      {
+        "room": "living",
+        "facade": "W",
+        "gross_m2": 16.130175,
+        "opaque_before_housing_m2": 14.240175,
+        "housing_projected_m2": 0.2500000000000002,
+        "assembly": null,
+        "west_gross_N_m2": 4.453575,
+        "west_gross_S_m2": 11.6766,
+        "west_opaque_N_bounds_m2": [
+          2.5635749999999993,
+          4.453575
+        ],
+        "west_opaque_S_correlated_bounds_m2": [
+          9.7866,
+          11.6766
+        ],
+        "west_N_assembly": "extwall_Wn",
+        "west_S_assembly": "extwall_Ws"
+      },
+      {
+        "room": "bedroom",
+        "facade": "N",
+        "gross_m2": 9.693075,
+        "opaque_before_housing_m2": 7.803075000000001,
+        "housing_projected_m2": 0.2500000000000002,
+        "assembly": "extwall_S_N"
+      },
+      {
+        "room": "bedroom",
+        "facade": "E",
+        "gross_m2": 7.1856,
+        "opaque_before_housing_m2": 7.1856,
+        "housing_projected_m2": 0,
+        "assembly": "extwall_E"
+      },
+      {
+        "room": "bath",
+        "facade": "E",
+        "gross_m2": 8.25845,
+        "opaque_before_housing_m2": 6.36845,
+        "housing_projected_m2": 0.2500000000000002,
+        "assembly": "extwall_E"
+      },
+      {
+        "room": "child",
+        "facade": "S",
+        "gross_m2": 9.693075,
+        "opaque_before_housing_m2": 7.803075000000001,
+        "housing_projected_m2": 0.2500000000000002,
+        "assembly": "extwall_S_N"
+      },
+      {
+        "room": "child",
+        "facade": "E",
+        "gross_m2": 7.185599999999998,
+        "opaque_before_housing_m2": 7.185599999999998,
+        "housing_projected_m2": 0,
+        "assembly": "extwall_E"
+      }
+    ],
+    "partitions": [
+      {
+        "rooms": [
+          "kitchen",
+          "lobby"
+        ],
+        "assembly": "int_wall_2",
+        "drawing_gap_m": 0.14500000000000002,
+        "layer_thickness_m": 0.135,
+        "gross_m2": 6.549375,
+        "net_plan_candidate_m2": 6.549375,
+        "opening_kind": "none"
+      },
+      {
+        "rooms": [
+          "kitchen",
+          "living"
+        ],
+        "assembly": "intwall_1",
+        "drawing_gap_m": 0.27,
+        "layer_thickness_m": 0.26,
+        "gross_m2": 7.0733250000000005,
+        "net_plan_candidate_m2": 5.250075000000001,
+        "opening_kind": "sealed_door",
+        "leaf_area_m2": 1.8513000000000002,
+        "glass_area_m2": 0.2432,
+        "wood_area_m2": 1.6081,
+        "net_leaf_candidate_m2": 5.222025,
+        "diagnostic_leaf_H_W_K": 3.765677419618818
+      },
+      {
+        "rooms": [
+          "lobby",
+          "living"
+        ],
+        "assembly": "intwall_1",
+        "drawing_gap_m": 0.27,
+        "layer_thickness_m": 0.26,
+        "gross_m2": 5.551375,
+        "net_plan_candidate_m2": 3.7281250000000004,
+        "opening_kind": "sealed_door",
+        "leaf_area_m2": 1.8513000000000002,
+        "glass_area_m2": 0.2432,
+        "wood_area_m2": 1.6081,
+        "net_leaf_candidate_m2": 3.700075,
+        "diagnostic_leaf_H_W_K": 3.765677419618818
+      },
+      {
+        "rooms": [
+          "lobby",
+          "bedroom"
+        ],
+        "assembly": "intwall_1",
+        "drawing_gap_m": 0.2699999999999996,
+        "layer_thickness_m": 0.26,
+        "gross_m2": 6.549375,
+        "net_plan_candidate_m2": 6.549375,
+        "opening_kind": "none"
+      },
+      {
+        "rooms": [
+          "living",
+          "corridor"
+        ],
+        "assembly": "intwall_1",
+        "drawing_gap_m": 0.2699999999999996,
+        "layer_thickness_m": 0.26,
+        "gross_m2": 8.25845,
+        "net_plan_candidate_m2": 6.4352,
+        "opening_kind": "open_doorway"
+      },
+      {
+        "rooms": [
+          "living",
+          "child"
+        ],
+        "assembly": "intwall_1",
+        "drawing_gap_m": 0.2699999999999996,
+        "layer_thickness_m": 0.26,
+        "gross_m2": 7.185599999999998,
+        "net_plan_candidate_m2": 7.185599999999998,
+        "opening_kind": "none"
+      },
+      {
+        "rooms": [
+          "bedroom",
+          "corridor"
+        ],
+        "assembly": "int_wall_2",
+        "drawing_gap_m": 0.14500000000000002,
+        "layer_thickness_m": 0.135,
+        "gross_m2": 4.1167500000000015,
+        "net_plan_candidate_m2": 2.2935000000000016,
+        "opening_kind": "sealed_door",
+        "leaf_area_m2": 1.8513000000000002,
+        "glass_area_m2": 0.2432,
+        "wood_area_m2": 1.6081,
+        "net_leaf_candidate_m2": 2.2654500000000013,
+        "diagnostic_leaf_H_W_K": 3.765677419618818
+      },
+      {
+        "rooms": [
+          "bedroom",
+          "bath"
+        ],
+        "assembly": "int_wall_2",
+        "drawing_gap_m": 0.14500000000000002,
+        "layer_thickness_m": 0.135,
+        "gross_m2": 5.21455,
+        "net_plan_candidate_m2": 5.21455,
+        "opening_kind": "none"
+      },
+      {
+        "rooms": [
+          "corridor",
+          "bath"
+        ],
+        "assembly": "int_wall_2",
+        "drawing_gap_m": 0.14499999999999957,
+        "layer_thickness_m": 0.135,
+        "gross_m2": 8.25845,
+        "net_plan_candidate_m2": 6.4352,
+        "opening_kind": "open_doorway"
+      },
+      {
+        "rooms": [
+          "corridor",
+          "child"
+        ],
+        "assembly": "int_wall_2",
+        "drawing_gap_m": 0.14500000000000046,
+        "layer_thickness_m": 0.135,
+        "gross_m2": 4.1167500000000015,
+        "net_plan_candidate_m2": 2.2935000000000016,
+        "opening_kind": "open_doorway"
+      },
+      {
+        "rooms": [
+          "bath",
+          "child"
+        ],
+        "assembly": "int_wall_2",
+        "drawing_gap_m": 0.14500000000000046,
+        "layer_thickness_m": 0.135,
+        "gross_m2": 5.21455,
+        "net_plan_candidate_m2": 5.21455,
+        "opening_kind": "none"
+      }
+    ],
+    "horizontal": [
+      {
+        "room": "kitchen",
+        "floor_assembly": "Ground",
+        "floor_area_m2": 7.441875,
+        "floor_boundary": "measured cellar",
+        "ceiling_assembly": "ceiling",
+        "ceiling_area_m2": 7.441875,
+        "ceiling_boundary": "measured attic"
+      },
+      {
+        "room": "lobby",
+        "floor_assembly": "Ground",
+        "floor_area_m2": 5.840625,
+        "floor_boundary": "measured cellar",
+        "ceiling_assembly": "ceiling",
+        "ceiling_area_m2": 5.840625,
+        "ceiling_boundary": "measured attic"
+      },
+      {
+        "room": "living",
+        "floor_assembly": "Ground",
+        "floor_area_m2": 33.650325,
+        "floor_boundary": "measured cellar",
+        "ceiling_assembly": "ceiling",
+        "ceiling_area_m2": 33.650325,
+        "ceiling_boundary": "measured attic"
+      },
+      {
+        "room": "bedroom",
+        "floor_assembly": "Ground",
+        "floor_area_m2": 11.188799999999999,
+        "floor_boundary": "measured cellar",
+        "ceiling_assembly": "ceiling",
+        "ceiling_area_m2": 11.188799999999999,
+        "ceiling_boundary": "measured attic"
+      },
+      {
+        "room": "corridor",
+        "floor_assembly": "Ground",
+        "floor_area_m2": 5.461500000000001,
+        "floor_boundary": "measured cellar",
+        "ceiling_assembly": "ceiling",
+        "ceiling_area_m2": 5.461500000000001,
+        "ceiling_boundary": "measured attic"
+      },
+      {
+        "room": "bath",
+        "floor_assembly": "Ground",
+        "floor_area_m2": 6.9178999999999995,
+        "floor_boundary": "measured cellar",
+        "ceiling_assembly": "ceiling",
+        "ceiling_area_m2": 6.9178999999999995,
+        "ceiling_boundary": "measured attic"
+      },
+      {
+        "room": "child",
+        "floor_assembly": "Ground",
+        "floor_area_m2": 11.188799999999995,
+        "floor_boundary": "measured cellar",
+        "ceiling_assembly": "ceiling",
+        "ceiling_area_m2": 11.188799999999995,
+        "ceiling_boundary": "measured attic"
+      }
+    ]
+  },
+  "windows": {
+    "source": "Specification v6 Table 2 and section 3.5; Tables 3a/b; Window 6.3 exports",
+    "glazing_layers": [
+      {
+        "name": "outer clear float glass",
+        "thickness_m": 0.004,
+        "conductivity_W_mK": 1,
+        "density_kg_m3": 2500,
+        "specific_heat_J_kgK": 750
+      },
+      {
+        "name": "90% argon gas gap per spec",
+        "thickness_m": 0.016,
+        "conductivity_W_mK": null
+      },
+      {
+        "name": "inner Iplus E low-e glass",
+        "thickness_m": 0.004,
+        "conductivity_W_mK": 1,
+        "density_kg_m3": 2500,
+        "specific_heat_J_kgK": 750
+      }
+    ],
+    "glass_U_W_m2K": 1.1,
+    "frame_U_W_m2K": 1,
+    "glass_edge_psi_W_mK": 0.05,
+    "whole_window_U_W_m2K": 1.2,
+    "export_glazing_U_W_m2K": 1.13,
+    "export_gap_composition_note": "Export names the mixture Air (10%) / Ar but prints Ar: 0%; do not infer gas properties from that field.",
+    "export_outer_pane_emissivities": [
+      0.837,
+      0.837
+    ],
+    "export_inner_pane_emissivities": [
+      0.037,
+      0.837
+    ],
+    "optical_angle_axis": [
+      0,
+      10,
+      20,
+      30,
+      40,
+      50,
+      60,
+      70,
+      80,
+      90,
+      "hemispherical"
+    ],
+    "optics": {
+      "NFRC": {
+        "visible": [
+          0.803,
+          0.807,
+          0.796,
+          0.782,
+          0.762,
+          0.722,
+          0.632,
+          0.459,
+          0.214,
+          0,
+          0.671
+        ],
+        "solar_transmission": [
+          0.512,
+          0.515,
+          0.508,
+          0.498,
+          0.484,
+          0.458,
+          0.401,
+          0.293,
+          0.136,
+          0,
+          0.427
+        ],
+        "solar_reflectance_front": [
+          0.292,
+          0.287,
+          0.285,
+          0.286,
+          0.293,
+          0.31,
+          0.351,
+          0.448,
+          0.644,
+          1,
+          0.338
+        ],
+        "solar_reflectance_back": [
+          0.281,
+          0.275,
+          0.273,
+          0.275,
+          0.285,
+          0.303,
+          0.34,
+          0.423,
+          0.611,
+          0.999,
+          0.325
+        ],
+        "outer_absorptance": [
+          0.112,
+          0.112,
+          0.114,
+          0.117,
+          0.122,
+          0.127,
+          0.133,
+          0.137,
+          0.132,
+          0,
+          0.123
+        ],
+        "inner_absorptance": [
+          0.084,
+          0.086,
+          0.093,
+          0.098,
+          0.1,
+          0.104,
+          0.115,
+          0.123,
+          0.087,
+          0,
+          0.102
+        ],
+        "SHGC": [
+          0.571,
+          0.575,
+          0.572,
+          0.566,
+          0.554,
+          0.531,
+          0.481,
+          0.378,
+          0.197,
+          0,
+          0.497
+        ]
+      },
+      "EN410": {
+        "visible": [
+          0.803,
+          0.808,
+          0.797,
+          0.782,
+          0.762,
+          0.722,
+          0.632,
+          0.459,
+          0.214,
+          0,
+          0.671
+        ],
+        "solar_transmission": [
+          0.543,
+          0.546,
+          0.538,
+          0.528,
+          0.514,
+          0.486,
+          0.426,
+          0.31,
+          0.145,
+          0,
+          0.452
+        ],
+        "solar_reflectance_front": [
+          0.264,
+          0.26,
+          0.258,
+          0.259,
+          0.267,
+          0.286,
+          0.329,
+          0.433,
+          0.64,
+          1,
+          0.315
+        ],
+        "solar_reflectance_back": [
+          0.255,
+          0.249,
+          0.247,
+          0.249,
+          0.26,
+          0.279,
+          0.317,
+          0.404,
+          0.599,
+          0.999,
+          0.302
+        ],
+        "outer_absorptance": [
+          0.107,
+          0.108,
+          0.109,
+          0.112,
+          0.116,
+          0.121,
+          0.126,
+          0.13,
+          0.124,
+          0,
+          0.118
+        ],
+        "inner_absorptance": [
+          0.085,
+          0.087,
+          0.094,
+          0.1,
+          0.102,
+          0.106,
+          0.119,
+          0.127,
+          0.091,
+          0,
+          0.104
+        ],
+        "SHGC": [
+          0.602,
+          0.606,
+          0.604,
+          0.598,
+          0.585,
+          0.56,
+          0.508,
+          0.398,
+          0.208,
+          0,
+          0.525
+        ]
+      }
+    },
+    "optical_directional_front_energy_closure_max": {
+      "NFRC": 0.001000000000000112,
+      "EN410": 0.001000000000000112
+    },
+    "hemispherical_front_energy_signed_residual": {
+      "NFRC": -0.010000000000000009,
+      "EN410": -0.01100000000000001
+    },
+    "hemispherical_note": "Source values retained; deficits 0.010 and 0.011 exceed rounding tolerance; not qualified for conservative diffuse radiation.",
+    "export_rows_identical": true,
+    "export_spectrum_mismatch": "Both text exports match NFRC solar arrays; EN410 specification table differs. Supplier normal SHGC 0.62, EN410 table 0.602. Keep variants; no selection yet.",
+    "supplier_normal_SHGC": 0.62,
+    "blind_measured_absorptance": 0.32,
+    "assemblies": [
+      {
+        "room": "kitchen",
+        "facade": "W",
+        "type": 1,
+        "area_m2": 1.89,
+        "glass_area_m2": 1.29,
+        "frame_area_m2": 0.6,
+        "glass_edge_m": 4.62,
+        "components": {
+          "glass_W_K": 1.4190000000000003,
+          "frame_W_K": 0.6,
+          "edge_W_K": 0.231
+        },
+        "component_H_W_K": 2.25,
+        "component_U_W_m2K": 1.1904761904761905,
+        "published_whole_window_H_W_K": 2.268
+      },
+      {
+        "room": "living",
+        "facade": "W",
+        "type": 1,
+        "area_m2": 1.89,
+        "glass_area_m2": 1.29,
+        "frame_area_m2": 0.6,
+        "glass_edge_m": 4.62,
+        "components": {
+          "glass_W_K": 1.4190000000000003,
+          "frame_W_K": 0.6,
+          "edge_W_K": 0.231
+        },
+        "component_H_W_K": 2.25,
+        "component_U_W_m2K": 1.1904761904761905,
+        "published_whole_window_H_W_K": 2.268
+      },
+      {
+        "room": "bedroom",
+        "facade": "N",
+        "type": 1,
+        "area_m2": 1.89,
+        "glass_area_m2": 1.29,
+        "frame_area_m2": 0.6,
+        "glass_edge_m": 4.62,
+        "components": {
+          "glass_W_K": 1.4190000000000003,
+          "frame_W_K": 0.6,
+          "edge_W_K": 0.231
+        },
+        "component_H_W_K": 2.25,
+        "component_U_W_m2K": 1.1904761904761905,
+        "published_whole_window_H_W_K": 2.268
+      },
+      {
+        "room": "bath",
+        "facade": "E",
+        "type": 1,
+        "area_m2": 1.89,
+        "glass_area_m2": 1.29,
+        "frame_area_m2": 0.6,
+        "glass_edge_m": 4.62,
+        "components": {
+          "glass_W_K": 1.4190000000000003,
+          "frame_W_K": 0.6,
+          "edge_W_K": 0.231
+        },
+        "component_H_W_K": 2.25,
+        "component_U_W_m2K": 1.1904761904761905,
+        "published_whole_window_H_W_K": 2.268
+      },
+      {
+        "room": "child",
+        "facade": "S",
+        "type": 1,
+        "area_m2": 1.89,
+        "glass_area_m2": 1.29,
+        "frame_area_m2": 0.6,
+        "glass_edge_m": 4.62,
+        "components": {
+          "glass_W_K": 1.4190000000000003,
+          "frame_W_K": 0.6,
+          "edge_W_K": 0.231
+        },
+        "component_H_W_K": 2.25,
+        "component_U_W_m2K": 1.1904761904761905,
+        "published_whole_window_H_W_K": 2.268
+      },
+      {
+        "room": "living",
+        "facade": "S",
+        "type": 2,
+        "area_m2": 2.63,
+        "glass_area_m2": 1.84,
+        "frame_area_m2": 0.79,
+        "glass_edge_m": 6.04,
+        "components": {
+          "glass_W_K": 2.0240000000000005,
+          "frame_W_K": 0.79,
+          "edge_W_K": 0.30200000000000005
+        },
+        "component_H_W_K": 3.1160000000000005,
+        "component_U_W_m2K": 1.184790874524715,
+        "published_whole_window_H_W_K": 3.1559999999999997
+      },
+      {
+        "room": "living",
+        "facade": "S",
+        "type": 3,
+        "area_m2": 5.14,
+        "glass_area_m2": 4.11,
+        "frame_area_m2": 1.03,
+        "glass_edge_m": 14.4,
+        "components": {
+          "glass_W_K": 4.521000000000001,
+          "frame_W_K": 1.03,
+          "edge_W_K": 0.7200000000000001
+        },
+        "component_H_W_K": 6.271000000000001,
+        "component_U_W_m2K": 1.220038910505837,
+        "published_whole_window_H_W_K": 6.167999999999999
+      }
+    ],
+    "total_component_H_W_K": 20.637,
+    "total_whole_window_H_W_K": 20.663999999999998,
+    "note": "Choose whole-window or component method, never both. SHGC is not transmittance; do not add full SHGC to explicit absorbed/transmitted solar gains."
+  },
+  "external_door": {
+    "gross_area_m2": 1.9946249999999999,
+    "glass_area_m2": 0.312975,
+    "remaining_wood_candidate_m2": 1.6816499999999999,
+    "glass_U_W_m2K": null,
+    "whole_door_U_W_m2K": null,
+    "note": "Double-glazed door insert specified, but no matching U-value/frame/edge data; do not use facade-window U automatically."
+  },
+  "thermal_bridges": {
+    "source": "Specification v6 Tables 4a-d and p15; thermal_bridge_drawings.pdf; THERM_PSI_tab.ods",
+    "external_cases": [
+      {
+        "insulation_k": 0.035,
+        "thickness_m": 0.12,
+        "floor_psi": 0.107,
+        "ceiling_psi": 0.084,
+        "corner_psi": 0.091
+      },
+      {
+        "insulation_k": 0.022,
+        "thickness_m": 0.08,
+        "floor_psi": 0.11,
+        "ceiling_psi": 0.089,
+        "corner_psi": 0.093
+      }
+    ],
+    "internal": {
+      "thick_length_candidate_m": 13.875,
+      "thin_length_candidate_m": 13.415000000000001,
+      "floor_psi_spec": [
+        0.378,
+        0.243
+      ],
+      "floor_psi_ODS": [
+        0.338,
+        0.198
+      ],
+      "ceiling_psi_spec": [
+        0.204,
+        0.131
+      ],
+      "floor_spec_candidate_psiL_W_K": 8.504595,
+      "floor_ODS_candidate_psiL_W_K": 7.3459200000000004,
+      "ceiling_spec_candidate_psiL_W_K": 4.587865
+    },
+    "columns": {
+      "count": 4,
+      "floor_chi_each_W_K": 0.583,
+      "ceiling_chi_each_W_K": 0.436,
+      "floor_sum_W_K": 2.332,
+      "ceiling_sum_W_K": 1.744
+    },
+    "window": {
+      "sill_psi": 0.14,
+      "reveal_psi": 0.08,
+      "lintel_psi": 0.05,
+      "sill_length_candidate_m": 10.600000000000001,
+      "lintel_length_candidate_m": 10.600000000000001,
+      "reveal_length_candidate_m": 23.22
+    },
+    "reference_note": "Internal dimensions; external junction calculations use outdoor 0 C, room 20 C, attic/cellar 10 C. Do not assign psiL to a single boundary indiscriminately: multi-boundary reference gradients differ. West EPS/mineral wool and mixed corners have no matching case in Table 4a. Internal wall floor ODS disagrees with v6; do not resolve silently. All lengths provisional; do not sum into building UA."
+  },
+  "unresolved": [
+    "Under-window area and housing allocation, west opening split, door rough opening vs leaf and frame, wall junction end faces, N2 height and columns unresolved from B1.",
+    "No complete door insert U-value or dynamic gas-gap model; roof/cellar/soil omitted because measured boundary temperatures are specified.",
+    "Bridge coefficient alternatives and multi-boundary heat allocation unresolved; no aggregate building UA. Hemispherical optical energy deficits unresolved.",
+    "Film coefficients illustrative; source properties not fitted. No solver integration, no empirical validation."
+  ],
+  "checks": [
+    "exact source archive and CRC",
+    "B1 source checksums and key totals",
+    "positive layer properties",
+    "window area closure",
+    "optical export equality and NFRC mapping",
+    "ODS internal floor bridge values cross-checked",
+    "directional front solar energy closure within 0.002 rounding; hemispherical discrepancy flagged",
+    "partition opening classifications",
+    "west face gross closure",
+    "floor area closure"
+  ]
+}

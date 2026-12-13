@@ -1,0 +1,830 @@
+{
+  "status": "PASS_hypothetical_coupled_room_benchmark_not_building_validation",
+  "scope": "Civilian single-room sensible-energy sensitivity, one wall and fixed ventilation",
+  "room": {
+    "wall_area_m2": 20.0,
+    "volume_m3": 50.0,
+    "air_density_kg_m3": 1.2,
+    "air_cp_J_kgK": 1005.0,
+    "ACH": 0.6,
+    "ventilation_conductance_W_K": 10.05,
+    "air_capacity_J_K": 60300.0,
+    "film_R_m2K_W": [
+      0.13,
+      0.04
+    ]
+  },
+  "cases": {
+    "homogeneous_low": {
+      "meshes": [
+        {
+          "cells_per_layer": 16,
+          "initial_equilibrium_heater_W": 362.44054641415715,
+          "intervals": [
+            {
+              "duration_h": 6,
+              "heater_W": 0.0,
+              "outdoor_C": 0.0,
+              "air_endpoint_C": 9.267853551390626,
+              "indoor_interface_endpoint_C": 9.805970321179247,
+              "heating_J": 0.0,
+              "ventilation_loss_J": 2640403.2884464264,
+              "envelope_loss_J": 3466635.8285918282,
+              "air_to_fabric_J": -1993254.8575952637,
+              "air_storage_change_J": -647148.4308511453,
+              "fabric_storage_change_J": -5459890.6861870885,
+              "air_balance_residual_J": 1.7345882952213287e-08,
+              "fabric_balance_residual_J": 3.725290298461914e-09,
+              "total_balance_residual_J": 2.0489096641540527e-08,
+              "reference_temperature_error_K": 2.6787461138155777e-12,
+              "reference_energy_error_J": 2.39349901676178e-07
+            },
+            {
+              "duration_h": 8,
+              "heater_W": 500.0,
+              "outdoor_C": 0.0,
+              "air_endpoint_C": 22.14716246126094,
+              "indoor_interface_endpoint_C": 20.384361234738623,
+              "heating_J": 14400000.0,
+              "ventilation_loss_J": 5602614.098283445,
+              "envelope_loss_J": 4078166.8328190367,
+              "air_to_fabric_J": 8020763.574451374,
+              "air_storage_change_J": 776622.32726518,
+              "fabric_storage_change_J": 3942596.7416323656,
+              "air_balance_residual_J": 6.984919309616089e-10,
+              "fabric_balance_residual_J": 2.8405338525772095e-08,
+              "total_balance_residual_J": 2.7939677238464355e-08,
+              "reference_temperature_error_K": 2.9238833576528123e-12,
+              "reference_energy_error_J": 5.51808625459671e-07
+            },
+            {
+              "duration_h": 10,
+              "heater_W": 200.0,
+              "outdoor_C": 0.0,
+              "air_endpoint_C": 13.994477531276921,
+              "indoor_interface_endpoint_C": 13.588865847409396,
+              "heating_J": 7200000.0,
+              "ventilation_loss_J": 5683066.960804628,
+              "envelope_loss_J": 5095556.917439278,
+              "air_to_fabric_J": 2008539.940473425,
+              "air_storage_change_J": -491606.90127803636,
+              "fabric_storage_change_J": -3087016.9769658325,
+              "air_balance_residual_J": 1.682201400399208e-08,
+              "fabric_balance_residual_J": 2.0489096641540527e-08,
+              "total_balance_residual_J": 3.771856427192688e-08,
+              "reference_temperature_error_K": 2.1955770534987096e-12,
+              "reference_energy_error_J": 3.594905138015747e-07
+            }
+          ],
+          "totals": {
+            "heating_kWh": 6.0,
+            "ventilation_loss_kWh": 3.868356763204028,
+            "envelope_loss_kWh": 3.51121099412504,
+            "air_to_fabric_kWh": 2.232235738147093,
+            "air_storage_change_kWh": -0.10059250135111159,
+            "fabric_storage_change_kWh": -1.2789752559779322
+          }
+        },
+        {
+          "cells_per_layer": 32,
+          "initial_equilibrium_heater_W": 362.44054641415715,
+          "intervals": [
+            {
+              "duration_h": 6,
+              "heater_W": 0.0,
+              "outdoor_C": 0.0,
+              "air_endpoint_C": 9.278477723868658,
+              "indoor_interface_endpoint_C": 9.817075074976135,
+              "heating_J": 0.0,
+              "ventilation_loss_J": 2646900.9395923675,
+              "envelope_loss_J": 3467810.842067916,
+              "air_to_fabric_J": -2000393.1463416684,
+              "air_storage_change_J": -646507.7932507199,
+              "fabric_storage_change_J": -5468203.988409353,
+              "air_balance_residual_J": 2.0838342607021332e-08,
+              "fabric_balance_residual_J": 2.3096799850463867e-07,
+              "total_balance_residual_J": 2.0954757928848267e-07
+            },
+            {
+              "duration_h": 8,
+              "heater_W": 500.0,
+              "outdoor_C": 0.0,
+              "air_endpoint_C": 22.139927987760387,
+              "indoor_interface_endpoint_C": 20.37677696893552,
+              "heating_J": 14400000.0,
+              "ventilation_loss_J": 5594512.583366965,
+              "envelope_loss_J": 4078167.8818367226,
+              "air_to_fabric_J": 8029941.965720365,
+              "air_storage_change_J": 775545.4509126713,
+              "fabric_storage_change_J": 3951774.083883363,
+              "air_balance_residual_J": 1.1641532182693481e-10,
+              "fabric_balance_residual_J": 2.7939677238464355e-07,
+              "total_balance_residual_J": 2.7939677238464355e-07
+            },
+            {
+              "duration_h": 10,
+              "heater_W": 200.0,
+              "outdoor_C": 0.0,
+              "air_endpoint_C": 13.996915577263103,
+              "indoor_interface_endpoint_C": 13.591421047013808,
+              "heating_J": 7200000.0,
+              "ventilation_loss_J": 5687873.344012621,
+              "envelope_loss_J": 5094740.223721275,
+              "air_to_fabric_J": 2003150.3043403558,
+              "air_storage_change_J": -491023.64835298626,
+              "fabric_storage_change_J": -3091589.919380842,
+              "air_balance_residual_J": 9.604264050722122e-09,
+              "fabric_balance_residual_J": 7.729977369308472e-08,
+              "total_balance_residual_J": 6.798654794692993e-08
+            }
+          ],
+          "totals": {
+            "heating_kWh": 6.0,
+            "ventilation_loss_kWh": 3.869246351936654,
+            "envelope_loss_kWh": 3.5113108187849758,
+            "air_to_fabric_kWh": 2.231305312144181,
+            "air_storage_change_kWh": -0.10055166408084303,
+            "fabric_storage_change_kWh": -1.2800055066407867
+          }
+        },
+        {
+          "cells_per_layer": 64,
+          "initial_equilibrium_heater_W": 362.44054641415715,
+          "intervals": [
+            {
+              "duration_h": 6,
+              "heater_W": 0.0,
+              "outdoor_C": 0.0,
+              "air_endpoint_C": 9.281122335126728,
+              "indoor_interface_endpoint_C": 9.819839409625995,
+              "heating_J": 0.0,
+              "ventilation_loss_J": 2648528.593887433,
+              "envelope_loss_J": 3468106.2828085935,
+              "air_to_fabric_J": -2002180.2706955695,
+              "air_storage_change_J": -646348.3231918582,
+              "fabric_storage_change_J": -5470286.553504959,
+              "air_balance_residual_J": 5.238689482212067e-09,
+              "fabric_balance_residual_J": 7.953494787216187e-07,
+              "total_balance_residual_J": 7.906928658485413e-07
+            },
+            {
+              "duration_h": 8,
+              "heater_W": 500.0,
+              "outdoor_C": 0.0,
+              "air_endpoint_C": 22.138126702984646,
+              "indoor_interface_endpoint_C": 20.374888514719128,
+              "heating_J": 14400000.0,
+              "ventilation_loss_J": 5592482.0562666515,
+              "envelope_loss_J": 4078164.525913792,
+              "air_to_fabric_J": 8032240.580351508,
+              "air_storage_change_J": 775277.3633818325,
+              "fabric_storage_change_J": 3954076.054438494,
+              "air_balance_residual_J": 8.731149137020111e-09,
+              "fabric_balance_residual_J": 7.781200110912323e-07,
+              "total_balance_residual_J": 7.692724466323853e-07
+            },
+            {
+              "duration_h": 10,
+              "heater_W": 200.0,
+              "outdoor_C": 0.0,
+              "air_endpoint_C": 13.99752202427618,
+              "indoor_interface_endpoint_C": 13.592056661160521,
+              "heating_J": 7200000.0,
+              "ventilation_loss_J": 5689077.700726958,
+              "envelope_loss_J": 5094539.266464343,
+              "air_to_fabric_J": 2001800.7613991632,
+              "air_storage_change_J": -490878.4621261206,
+              "fabric_storage_change_J": -3092738.50506568,
+              "air_balance_residual_J": 5.820766091346741e-10,
+              "fabric_balance_residual_J": 4.996545612812042e-07,
+              "total_balance_residual_J": 4.991888999938965e-07
+            }
+          ],
+          "totals": {
+            "heating_kWh": 6.0,
+            "ventilation_loss_kWh": 3.869468986355845,
+            "envelope_loss_kWh": 3.511336131996314,
+            "air_to_fabric_kWh": 2.2310725197375283,
+            "air_storage_change_kWh": -0.10054150609337398,
+            "fabric_storage_change_kWh": -1.280263612258929
+          }
+        }
+      ],
+      "air_endpoint_refinement_difference_K": [
+        0.010624172478031824,
+        0.0026446112580700287
+      ],
+      "observed_endpoint_refinement_order": 2.0062228978540135
+    },
+    "homogeneous_cast": {
+      "meshes": [
+        {
+          "cells_per_layer": 16,
+          "initial_equilibrium_heater_W": 617.8952276467361,
+          "intervals": [
+            {
+              "duration_h": 6,
+              "heater_W": 0.0,
+              "outdoor_C": 0.0,
+              "air_endpoint_C": 10.315947007842881,
+              "indoor_interface_endpoint_C": 10.937948600494156,
+              "heating_J": 0.0,
+              "ventilation_loss_J": 2696608.3879236476,
+              "envelope_loss_J": 8974557.255144227,
+              "air_to_fabric_J": -2112659.9924965994,
+              "air_storage_change_J": -583948.3954270743,
+              "fabric_storage_change_J": -11087217.247641576,
+              "air_balance_residual_J": 2.60770320892334e-08,
+              "fabric_balance_residual_J": 7.506459951400757e-07,
+              "total_balance_residual_J": 7.767230272293091e-07,
+              "reference_temperature_error_K": 3.241851231905457e-12,
+              "reference_energy_error_J": 7.152557373046875e-07
+            },
+            {
+              "duration_h": 8,
+              "heater_W": 500.0,
+              "outdoor_C": 0.0,
+              "air_endpoint_C": 15.990666032932204,
+              "indoor_interface_endpoint_C": 13.789889316753214,
+              "heating_J": 14400000.0,
+              "ventilation_loss_J": 4459489.783376874,
+              "envelope_loss_J": 10938387.988241844,
+              "air_to_fabric_J": 9598324.659410238,
+              "air_storage_change_J": 342185.5572128861,
+              "fabric_storage_change_J": -1340063.3288316,
+              "air_balance_residual_J": 1.2223608791828156e-09,
+              "fabric_balance_residual_J": 5.587935447692871e-09,
+              "total_balance_residual_J": 4.423782229423523e-09,
+              "reference_temperature_error_K": 3.3164582191602676e-12,
+              "reference_energy_error_J": 2.3674219846725464e-06
+            },
+            {
+              "duration_h": 10,
+              "heater_W": 200.0,
+              "outdoor_C": 0.0,
+              "air_endpoint_C": 10.658803982936853,
+              "indoor_interface_endpoint_C": 10.037081114681337,
+              "heating_J": 7200000.0,
+              "ventilation_loss_J": 4284996.410578005,
+              "envelope_loss_J": 12151286.701778658,
+              "air_to_fabric_J": 3236514.87103669,
+              "air_storage_change_J": -321511.28161471966,
+              "fabric_storage_change_J": -8914771.83074252,
+              "air_balance_residual_J": 2.444721758365631e-08,
+              "fabric_balance_residual_J": 5.513429641723633e-07,
+              "total_balance_residual_J": 5.755573511123657e-07,
+              "reference_temperature_error_K": 2.701838752727781e-12,
+              "reference_energy_error_J": 1.5702098608016968e-06
+            }
+          ],
+          "totals": {
+            "heating_kWh": 6.0,
+            "ventilation_loss_kWh": 3.1780818282995913,
+            "envelope_loss_kWh": 8.906731095879092,
+            "air_to_fabric_kWh": 2.9783832049862027,
+            "air_storage_change_kWh": -0.15646503328580771,
+            "fabric_storage_change_kWh": -5.9283478908932485
+          }
+        },
+        {
+          "cells_per_layer": 32,
+          "initial_equilibrium_heater_W": 617.8952276467361,
+          "intervals": [
+            {
+              "duration_h": 6,
+              "heater_W": 0.0,
+              "outdoor_C": 0.0,
+              "air_endpoint_C": 10.327580167616366,
+              "indoor_interface_endpoint_C": 10.950192067429304,
+              "heating_J": 0.0,
+              "ventilation_loss_J": 2702132.885302705,
+              "envelope_loss_J": 8976674.521844698,
+              "air_to_fabric_J": -2118885.969409926,
+              "air_storage_change_J": -583246.9158927331,
+              "fabric_storage_change_J": -11095560.491254393,
+              "air_balance_residual_J": 4.621688276529312e-08,
+              "fabric_balance_residual_J": 2.3096799850463867e-07,
+              "total_balance_residual_J": 2.775341272354126e-07
+            },
+            {
+              "duration_h": 8,
+              "heater_W": 500.0,
+              "outdoor_C": 0.0,
+              "air_endpoint_C": 15.989009042463003,
+              "indoor_interface_endpoint_C": 13.7881557356429,
+              "heating_J": 14400000.0,
+              "ventilation_loss_J": 4456793.50525754,
+              "envelope_loss_J": 10943133.95297394,
+              "air_to_fabric_J": 9601822.333589206,
+              "air_storage_change_J": 341384.1611532522,
+              "fabric_storage_change_J": -1341311.6193847286,
+              "air_balance_residual_J": 2.852175384759903e-09,
+              "fabric_balance_residual_J": 5.3551048040390015e-09,
+              "total_balance_residual_J": 2.561137080192566e-09
+            },
+            {
+              "duration_h": 10,
+              "heater_W": 200.0,
+              "outdoor_C": 0.0,
+              "air_endpoint_C": 10.66180899652553,
+              "indoor_interface_endpoint_C": 10.040251435409518,
+              "heating_J": 7200000.0,
+              "ventilation_loss_J": 4287960.960688359,
+              "envelope_loss_J": 12151197.436184315,
+              "air_to_fabric_J": 3233269.202081696,
+              "air_storage_change_J": -321230.1627700297,
+              "fabric_storage_change_J": -8917928.234102426,
+              "air_balance_residual_J": 2.5553163141012192e-08,
+              "fabric_balance_residual_J": 1.9185245037078857e-07,
+              "total_balance_residual_J": 2.1792948246002197e-07
+            }
+          ],
+          "totals": {
+            "heating_kWh": 6.0,
+            "ventilation_loss_kWh": 3.1796909309023897,
+            "envelope_loss_kWh": 8.908612753056376,
+            "air_to_fabric_kWh": 2.9767237684058263,
+            "air_storage_change_kWh": -0.1564146993081974,
+            "fabric_storage_change_kWh": -5.9318889846504295
+          }
+        },
+        {
+          "cells_per_layer": 64,
+          "initial_equilibrium_heater_W": 617.8952276467361,
+          "intervals": [
+            {
+              "duration_h": 6,
+              "heater_W": 0.0,
+              "outdoor_C": 0.0,
+              "air_endpoint_C": 10.330481820403659,
+              "indoor_interface_endpoint_C": 10.953246051319512,
+              "heating_J": 0.0,
+              "ventilation_loss_J": 2703516.5530272885,
+              "envelope_loss_J": 8977205.048653802,
+              "air_to_fabric_J": -2120444.6067976733,
+              "air_storage_change_J": -583071.9462296594,
+              "fabric_storage_change_J": -11097649.65545215,
+              "air_balance_residual_J": 4.4121406972408295e-08,
+              "fabric_balance_residual_J": 6.761401891708374e-07,
+              "total_balance_residual_J": 7.189810276031494e-07
+            },
+            {
+              "duration_h": 8,
+              "heater_W": 500.0,
+              "outdoor_C": 0.0,
+              "air_endpoint_C": 15.988596923360495,
+              "indoor_interface_endpoint_C": 13.787724552178672,
+              "heating_J": 14400000.0,
+              "ventilation_loss_J": 4456116.785234902,
+              "envelope_loss_J": 10944322.423961505,
+              "air_to_fabric_J": 9602698.874056794,
+              "air_storage_change_J": 341184.3407082972,
+              "fabric_storage_change_J": -1341623.5499050836,
+              "air_balance_residual_J": 6.984919309616089e-09,
+              "fabric_balance_residual_J": 3.7206336855888367e-07,
+              "total_balance_residual_J": 3.7904828786849976e-07
+            },
+            {
+              "duration_h": 10,
+              "heater_W": 200.0,
+              "outdoor_C": 0.0,
+              "air_endpoint_C": 10.662558654251669,
+              "indoor_interface_endpoint_C": 10.041042340613751,
+              "heating_J": 7200000.0,
+              "ventilation_loss_J": 4288703.231824253,
+              "envelope_loss_J": 12151174.299966143,
+              "air_to_fabric_J": 3232456.8758029845,
+              "air_storage_change_J": -321160.10762726224,
+              "fabric_storage_change_J": -8918717.424163826,
+              "air_balance_residual_J": 2.5029294192790985e-08,
+              "fabric_balance_residual_J": 6.668269634246826e-07,
+              "total_balance_residual_J": 6.910413503646851e-07
+            }
+          ],
+          "totals": {
+            "heating_kWh": 6.0,
+            "ventilation_loss_kWh": 3.1800934916906787,
+            "envelope_loss_kWh": 8.909083825717069,
+            "air_to_fabric_kWh": 2.976308650850585,
+            "air_storage_change_kWh": -0.15640214254128457,
+            "fabric_storage_change_kWh": -5.932775174866961
+          }
+        }
+      ],
+      "air_endpoint_refinement_difference_K": [
+        0.011633159773484891,
+        0.0029016527872922637
+      ],
+      "observed_endpoint_refinement_order": 2.003296210227883
+    },
+    "external_insulation": {
+      "meshes": [
+        {
+          "cells_per_layer": 16,
+          "initial_equilibrium_heater_W": 361.0,
+          "intervals": [
+            {
+              "duration_h": 6,
+              "heater_W": 0.0,
+              "outdoor_C": 0.0,
+              "air_endpoint_C": 14.34535304920026,
+              "indoor_interface_endpoint_C": 15.252096480241534,
+              "heating_J": 0.0,
+              "ventilation_loss_J": 3382060.6487891986,
+              "envelope_loss_J": 3450199.8954254324,
+              "air_to_fabric_J": -3041085.4376559774,
+              "air_storage_change_J": -340975.21113322437,
+              "fabric_storage_change_J": -6491285.333079875,
+              "air_balance_residual_J": 3.2014213502407074e-09,
+              "fabric_balance_residual_J": 1.5338882803916931e-06,
+              "total_balance_residual_J": 1.5310943126678467e-06,
+              "reference_temperature_error_K": 5.575984118877386e-12,
+              "reference_energy_error_J": 3.394670784473419e-07
+            },
+            {
+              "duration_h": 8,
+              "heater_W": 500.0,
+              "outdoor_C": 0.0,
+              "air_endpoint_C": 21.185039620907016,
+              "indoor_interface_endpoint_C": 19.335574031878096,
+              "heating_J": 14400000.0,
+              "ventilation_loss_J": 5808778.520528301,
+              "envelope_loss_J": 4465007.561607127,
+              "air_to_fabric_J": 8178788.3791977875,
+              "air_storage_change_J": 412433.10027391743,
+              "fabric_storage_change_J": 3713780.8175898483,
+              "air_balance_residual_J": 6.51925802230835e-09,
+              "fabric_balance_residual_J": 8.121132850646973e-07,
+              "total_balance_residual_J": 8.055940270423889e-07,
+              "reference_temperature_error_K": 7.077005648170598e-12,
+              "reference_energy_error_J": 6.314367055892944e-07
+            },
+            {
+              "duration_h": 10,
+              "heater_W": 200.0,
+              "outdoor_C": 0.0,
+              "air_endpoint_C": 16.72105468201166,
+              "indoor_interface_endpoint_C": 16.502933322631172,
+              "heating_J": 7200000.0,
+              "ventilation_loss_J": 6334273.2554090135,
+              "envelope_loss_J": 5516208.9387656655,
+              "air_to_fabric_J": 1134905.0364063662,
+              "air_storage_change_J": -269178.29181539005,
+              "fabric_storage_change_J": -4381303.902358173,
+              "air_balance_residual_J": 1.0419171303510666e-08,
+              "fabric_balance_residual_J": 1.1259689927101135e-06,
+              "total_balance_residual_J": 1.1157244443893433e-06,
+              "reference_temperature_error_K": 3.9328540424321545e-12,
+              "reference_energy_error_J": 7.841736078262329e-07
+            }
+          ],
+          "totals": {
+            "heating_kWh": 6.0,
+            "ventilation_loss_kWh": 4.312531229090697,
+            "envelope_loss_kWh": 3.73094899883284,
+            "air_to_fabric_kWh": 1.7423911049856045,
+            "air_storage_change_kWh": -0.05492233407630472,
+            "fabric_storage_change_kWh": -1.9885578938467223
+          }
+        },
+        {
+          "cells_per_layer": 32,
+          "initial_equilibrium_heater_W": 361.0,
+          "intervals": [
+            {
+              "duration_h": 6,
+              "heater_W": 0.0,
+              "outdoor_C": 0.0,
+              "air_endpoint_C": 14.349730320857168,
+              "indoor_interface_endpoint_C": 15.256704931029846,
+              "heating_J": 0.0,
+              "ventilation_loss_J": 3384138.9373553055,
+              "envelope_loss_J": 3450439.3142005005,
+              "air_to_fabric_J": -3043427.675703065,
+              "air_storage_change_J": -340711.26165231277,
+              "fabric_storage_change_J": -6493866.989904171,
+              "air_balance_residual_J": 7.223570719361305e-08,
+              "fabric_balance_residual_J": 6.05359673500061e-07,
+              "total_balance_residual_J": 6.780028343200684e-07
+            },
+            {
+              "duration_h": 8,
+              "heater_W": 500.0,
+              "outdoor_C": 0.0,
+              "air_endpoint_C": 21.18276166285002,
+              "indoor_interface_endpoint_C": 19.333182763958643,
+              "heating_J": 14400000.0,
+              "ventilation_loss_J": 5806454.548560115,
+              "envelope_loss_J": 4465442.562720227,
+              "air_to_fabric_J": 8181513.661517753,
+              "air_storage_change_J": 412031.78992216894,
+              "fabric_storage_change_J": 3716071.0987979453,
+              "air_balance_residual_J": 3.67872416973114e-08,
+              "fabric_balance_residual_J": 4.1909515857696533e-07,
+              "total_balance_residual_J": 4.5588240027427673e-07
+            },
+            {
+              "duration_h": 10,
+              "heater_W": 200.0,
+              "outdoor_C": 0.0,
+              "air_endpoint_C": 16.722417026234048,
+              "indoor_interface_endpoint_C": 16.50437144818603,
+              "heating_J": 7200000.0,
+              "ventilation_loss_J": 6335881.029223937,
+              "envelope_loss_J": 5516121.546666556,
+              "air_to_fabric_J": 1133077.7523639558,
+              "air_storage_change_J": -268958.7815879431,
+              "fabric_storage_change_J": -4383043.794302985,
+              "air_balance_residual_J": 5.0640664994716644e-08,
+              "fabric_balance_residual_J": 3.8463622331619263e-07,
+              "total_balance_residual_J": 4.3585896492004395e-07
+            }
+          ],
+          "totals": {
+            "heating_kWh": 6.0,
+            "ventilation_loss_kWh": 4.3129095875387105,
+            "envelope_loss_kWh": 3.731112062107579,
+            "air_to_fabric_kWh": 1.7419899272718455,
+            "air_storage_change_kWh": -0.0548995148105797,
+            "fabric_storage_change_kWh": -1.9891221348358918
+          }
+        },
+        {
+          "cells_per_layer": 64,
+          "initial_equilibrium_heater_W": 361.0,
+          "intervals": [
+            {
+              "duration_h": 6,
+              "heater_W": 0.0,
+              "outdoor_C": 0.0,
+              "air_endpoint_C": 14.350822918825287,
+              "indoor_interface_endpoint_C": 15.257855248479485,
+              "heating_J": 0.0,
+              "ventilation_loss_J": 3384659.1189599,
+              "envelope_loss_J": 3450499.1334425276,
+              "air_to_fabric_J": -3044013.7409652853,
+              "air_storage_change_J": -340645.3779948352,
+              "fabric_storage_change_J": -6494512.874383934,
+              "air_balance_residual_J": 2.20548827201128e-07,
+              "fabric_balance_residual_J": 2.387911081314087e-05,
+              "total_balance_residual_J": 2.3658387362957e-05
+            },
+            {
+              "duration_h": 8,
+              "heater_W": 500.0,
+              "outdoor_C": 0.0,
+              "air_endpoint_C": 21.182193579630617,
+              "indoor_interface_endpoint_C": 19.33258642782298,
+              "heating_J": 14400000.0,
+              "ventilation_loss_J": 5805872.593475664,
+              "envelope_loss_J": 4465551.573372208,
+              "air_to_fabric_J": 8182195.755677885,
+              "air_storage_change_J": 411931.6508465614,
+              "fabric_storage_change_J": 3716644.182291655,
+              "air_balance_residual_J": 1.1082738637924194e-07,
+              "fabric_balance_residual_J": 1.402292400598526e-05,
+              "total_balance_residual_J": 1.3912096619606018e-05
+            },
+            {
+              "duration_h": 10,
+              "heater_W": 200.0,
+              "outdoor_C": 0.0,
+              "air_endpoint_C": 16.72275698344848,
+              "indoor_interface_endpoint_C": 16.504730318893653,
+              "heating_J": 7200000.0,
+              "ventilation_loss_J": 6336283.565423764,
+              "envelope_loss_J": 5516099.524241602,
+              "air_to_fabric_J": 1132620.4613258583,
+              "air_storage_change_J": -268904.02674978285,
+              "fabric_storage_change_J": -4383479.062899547,
+              "air_balance_residual_J": 1.6030389815568924e-07,
+              "fabric_balance_residual_J": 1.6197562217712402e-05,
+              "total_balance_residual_J": 1.6036443412303925e-05
+            }
+          ],
+          "totals": {
+            "heating_kWh": 6.0,
+            "ventilation_loss_kWh": 4.3130042438498135,
+            "envelope_loss_kWh": 3.7311528419600934,
+            "air_to_fabric_kWh": 1.7418895766773494,
+            "air_storage_change_kWh": -0.05489382052723795,
+            "fabric_storage_change_kWh": -1.9892632652755071
+          }
+        }
+      ],
+      "air_endpoint_refinement_difference_K": [
+        0.004377271656908377,
+        0.0010925979681193354
+      ],
+      "observed_endpoint_refinement_order": 2.0022692763374157
+    },
+    "internal_insulation": {
+      "meshes": [
+        {
+          "cells_per_layer": 16,
+          "initial_equilibrium_heater_W": 361.0,
+          "intervals": [
+            {
+              "duration_h": 6,
+              "heater_W": 0.0,
+              "outdoor_C": 0.0,
+              "air_endpoint_C": 1.950246435072562,
+              "indoor_interface_endpoint_C": 2.060865651405515,
+              "heating_J": 0.0,
+              "ventilation_loss_J": 1100190.2997191919,
+              "envelope_loss_J": 3428241.1587649127,
+              "air_to_fabric_J": -11790.159754068727,
+              "air_storage_change_J": -1088400.1399651247,
+              "fabric_storage_change_J": -3440031.318519203,
+              "air_balance_residual_J": 1.6298145055770874e-09,
+              "fabric_balance_residual_J": 2.2165477275848389e-07,
+              "total_balance_residual_J": 2.2258609533309937e-07,
+              "reference_temperature_error_K": 5.122569035620472e-13,
+              "reference_energy_error_J": 5.494803190231323e-08
+            },
+            {
+              "duration_h": 8,
+              "heater_W": 500.0,
+              "outdoor_C": 0.0,
+              "air_endpoint_C": 26.585778141496093,
+              "indoor_interface_endpoint_C": 25.080756956687615,
+              "heating_J": 14400000.0,
+              "ventilation_loss_J": 6760659.473389187,
+              "envelope_loss_J": 3985388.027495228,
+              "air_to_fabric_J": 6153817.964713473,
+              "air_storage_change_J": 1485522.561897339,
+              "fabric_storage_change_J": 2168429.9372184617,
+              "air_balance_residual_J": 1.1641532182693481e-09,
+              "fabric_balance_residual_J": 2.169981598854065e-07,
+              "total_balance_residual_J": 2.1560117602348328e-07,
+              "reference_temperature_error_K": 7.187139772213413e-12,
+              "reference_energy_error_J": 2.775341272354126e-07
+            },
+            {
+              "duration_h": 10,
+              "heater_W": 200.0,
+              "outdoor_C": 0.0,
+              "air_endpoint_C": 11.697088560249153,
+              "indoor_interface_endpoint_C": 11.157421794904977,
+              "heating_J": 7200000.0,
+              "ventilation_loss_J": 4820720.251702358,
+              "envelope_loss_J": 5104752.376428437,
+              "air_to_fabric_J": 3277067.730046846,
+              "air_storage_change_J": -897787.9817491905,
+              "fabric_storage_change_J": -1827684.646381719,
+              "air_balance_residual_J": 1.3504177331924438e-08,
+              "fabric_balance_residual_J": 1.2759119272232056e-07,
+              "total_balance_residual_J": 1.1408701539039612e-07,
+              "reference_temperature_error_K": 4.094502514817577e-12,
+              "reference_energy_error_J": 4.302710294723511e-07
+            }
+          ],
+          "totals": {
+            "heating_kWh": 6.0,
+            "ventilation_loss_kWh": 3.5226583402252047,
+            "envelope_loss_kWh": 3.4773282118579383,
+            "air_to_fabric_kWh": 2.6164154263906254,
+            "air_storage_change_kWh": -0.13907376661582668,
+            "fabric_storage_change_kWh": -0.8609127854673501
+          }
+        },
+        {
+          "cells_per_layer": 32,
+          "initial_equilibrium_heater_W": 361.0,
+          "intervals": [
+            {
+              "duration_h": 6,
+              "heater_W": 0.0,
+              "outdoor_C": 0.0,
+              "air_endpoint_C": 1.9523572695345983,
+              "indoor_interface_endpoint_C": 2.063077514208848,
+              "heating_J": 0.0,
+              "ventilation_loss_J": 1100804.898198685,
+              "envelope_loss_J": 3429160.6250446057,
+              "air_to_fabric_J": -12532.04155159404,
+              "air_storage_change_J": -1088272.8566470637,
+              "fabric_storage_change_J": -3441692.666595537,
+              "air_balance_residual_J": 2.7241185307502747e-08,
+              "fabric_balance_residual_J": 6.62636011838913e-07,
+              "total_balance_residual_J": 6.891787052154541e-07
+            },
+            {
+              "duration_h": 8,
+              "heater_W": 500.0,
+              "outdoor_C": 0.0,
+              "air_endpoint_C": 26.58447536963085,
+              "indoor_interface_endpoint_C": 25.0793885884485,
+              "heating_J": 14400000.0,
+              "ventilation_loss_J": 6760020.595530816,
+              "envelope_loss_J": 3985232.3984738113,
+              "air_to_fabric_J": 6154662.683033367,
+              "air_storage_change_J": 1485316.7214358042,
+              "fabric_storage_change_J": 2169430.284559163,
+              "air_balance_residual_J": 1.280568540096283e-08,
+              "fabric_balance_residual_J": 3.925524652004242e-07,
+              "total_balance_residual_J": 4.0512531995773315e-07
+            },
+            {
+              "duration_h": 10,
+              "heater_W": 200.0,
+              "outdoor_C": 0.0,
+              "air_endpoint_C": 11.69761673086748,
+              "indoor_interface_endpoint_C": 11.157978368454492,
+              "heating_J": 7200000.0,
+              "ventilation_loss_J": 4821121.84226673,
+              "envelope_loss_J": 5104598.392992505,
+              "air_to_fabric_J": 3276555.733650721,
+              "air_storage_change_J": -897677.5759174313,
+              "fabric_storage_change_J": -1828042.6593414326,
+              "air_balance_residual_J": 1.9907020032405853e-08,
+              "fabric_balance_residual_J": 3.511086106300354e-07,
+              "total_balance_residual_J": 3.711320459842682e-07
+            }
+          ],
+          "totals": {
+            "heating_kWh": 6.0,
+            "ventilation_loss_kWh": 3.522763148887842,
+            "envelope_loss_kWh": 3.477497615697478,
+            "air_to_fabric_kWh": 2.616301770870137,
+            "air_storage_change_kWh": -0.1390649197579697,
+            "fabric_storage_change_kWh": -0.8611958448271686
+          }
+        },
+        {
+          "cells_per_layer": 64,
+          "initial_equilibrium_heater_W": 361.0,
+          "intervals": [
+            {
+              "duration_h": 6,
+              "heater_W": 0.0,
+              "outdoor_C": 0.0,
+              "air_endpoint_C": 1.9528839444374986,
+              "indoor_interface_endpoint_C": 2.063629414259703,
+              "heating_J": 0.0,
+              "ventilation_loss_J": 1100958.8095132094,
+              "envelope_loss_J": 3429391.4434874556,
+              "air_to_fabric_J": -12717.71136283041,
+              "air_storage_change_J": -1088241.0981504188,
+              "fabric_storage_change_J": -3442109.1548435222,
+              "air_balance_residual_J": 3.9814040064811707e-08,
+              "fabric_balance_residual_J": 6.763730198144913e-06,
+              "total_balance_residual_J": 6.724148988723755e-06
+            },
+            {
+              "duration_h": 8,
+              "heater_W": 500.0,
+              "outdoor_C": 0.0,
+              "air_endpoint_C": 26.58415031028902,
+              "indoor_interface_endpoint_C": 25.079047145063438,
+              "heating_J": 14400000.0,
+              "ventilation_loss_J": 6759860.4840536695,
+              "envelope_loss_J": 3985191.476494051,
+              "air_to_fabric_J": 6154874.154085524,
+              "air_storage_change_J": 1485265.3618608466,
+              "fabric_storage_change_J": 2169682.677586224,
+              "air_balance_residual_J": 4.0512531995773315e-08,
+              "fabric_balance_residual_J": 5.249399691820145e-06,
+              "total_balance_residual_J": 5.208887159824371e-06
+            },
+            {
+              "duration_h": 10,
+              "heater_W": 200.0,
+              "outdoor_C": 0.0,
+              "air_endpoint_C": 11.697748564714772,
+              "indoor_interface_endpoint_C": 11.158117298398848,
+              "heating_J": 7200000.0,
+              "ventilation_loss_J": 4821222.437118703,
+              "envelope_loss_J": 5104561.646154465,
+              "air_to_fabric_J": 3276427.588139393,
+              "air_storage_change_J": -897650.0252581271,
+              "fabric_storage_change_J": -1828134.058010933,
+              "air_balance_residual_J": 3.166496753692627e-08,
+              "fabric_balance_residual_J": 4.139263182878494e-06,
+              "total_balance_residual_J": 4.107598215341568e-06
+            }
+          ],
+          "totals": {
+            "heating_kWh": 6.0,
+            "ventilation_loss_kWh": 3.5227893696348835,
+            "envelope_loss_kWh": 3.4775401572599924,
+            "air_to_fabric_kWh": 2.6162733419061355,
+            "air_storage_change_kWh": -0.1390627115410276,
+            "fabric_storage_change_kWh": -0.8612668153522864
+          }
+        }
+      ],
+      "air_endpoint_refinement_difference_K": [
+        0.002110834462036415,
+        0.0005266749029002593
+      ],
+      "observed_endpoint_refinement_order": 2.002828823679916
+    }
+  },
+  "limitations": [
+    "Hypothetical room and fixed heater schedule, not an actual FZK-Haus room or thermostat.",
+    "Fixed effective films and constant dry-air properties; no solar, moisture, other envelope paths or inter-room exchange.",
+    "Radau verifies time integration of the same spatial discretization; mesh differences are not a rigorous continuum error bound.",
+    "No change to the qualified whole-building baseline."
+  ],
+  "wall_report_sha256": "8be97a875a66109f3514927e8ca642f9892e70b728b4b04c470c72b1515779e7"
+}

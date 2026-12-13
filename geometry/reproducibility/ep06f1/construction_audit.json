@@ -1,0 +1,1604 @@
+{
+  "status": "PASS_inventory_not_physical_validation",
+  "active_paths": 52,
+  "unique_active_elements": 33,
+  "covered_boundary_records": 69,
+  "excluded_boundary_records": 12,
+  "material_records": 6,
+  "material_records_missing_properties": 6,
+  "families": {
+    "external_door": {
+      "paths": 2,
+      "unique_elements": 2,
+      "area_m2": 6.8038499767086,
+      "H_W_K": 9.525389967392039,
+      "declared_U_W_m2K": [
+        1.4
+      ],
+      "paths_with_explicit_layers": 0,
+      "baseline_storage_J_K": 0.0
+    },
+    "external_wall": {
+      "paths": 14,
+      "unique_elements": 8,
+      "area_m2": 124.54054140196857,
+      "H_W_K": 49.81621656078743,
+      "declared_U_W_m2K": [
+        0.4
+      ],
+      "paths_with_explicit_layers": 14,
+      "baseline_storage_J_K": 44834594.90470868
+    },
+    "external_window": {
+      "paths": 11,
+      "unique_elements": 11,
+      "area_m2": 23.168274249870265,
+      "H_W_K": 32.43558394981837,
+      "declared_U_W_m2K": [
+        1.4
+      ],
+      "paths_with_explicit_layers": 0,
+      "baseline_storage_J_K": 0.0
+    },
+    "ground_slab": {
+      "paths": 6,
+      "unique_elements": 1,
+      "area_m2": 101.3856,
+      "H_W_K": 40.55424,
+      "declared_U_W_m2K": [
+        0.4
+      ],
+      "paths_with_explicit_layers": 6,
+      "baseline_storage_J_K": 42581952.0
+    },
+    "intermediate_slab": {
+      "paths": 7,
+      "unique_elements": 1,
+      "area_m2": 84.85937386403566,
+      "H_W_K": 42.42968693201783,
+      "declared_U_W_m2K": [
+        0.5
+      ],
+      "paths_with_explicit_layers": 7,
+      "baseline_storage_J_K": 0.0
+    },
+    "internal_door": {
+      "paths": 3,
+      "unique_elements": 3,
+      "area_m2": 5.336549999999999,
+      "H_W_K": 10.673099999999998,
+      "declared_U_W_m2K": [
+        2.0
+      ],
+      "paths_with_explicit_layers": 0,
+      "baseline_storage_J_K": 0.0
+    },
+    "internal_wall": {
+      "paths": 7,
+      "unique_elements": 5,
+      "area_m2": 53.01345,
+      "H_W_K": 79.52017500000001,
+      "declared_U_W_m2K": [
+        1.5
+      ],
+      "paths_with_explicit_layers": 7,
+      "baseline_storage_J_K": 15267873.6
+    },
+    "roof": {
+      "paths": 2,
+      "unique_elements": 2,
+      "area_m2": 123.73771295617489,
+      "H_W_K": 37.12131388685246,
+      "declared_U_W_m2K": [
+        0.3
+      ],
+      "paths_with_explicit_layers": 2,
+      "baseline_storage_J_K": 0.0
+    }
+  },
+  "wall_consistency": {
+    "external_wall": {
+      "material_step_id": 15046,
+      "thickness_m": 0.3,
+      "declared_U_W_m2K": 0.4,
+      "assumed_film_R_m2K_W": 0.17,
+      "implied_homogeneous_k_W_mK": 0.12875536480686695,
+      "candidates": [
+        {
+          "candidate_id": "lightweight_low",
+          "U_W_m2K": 0.40360136603539276,
+          "relative_U_error": 0.009003415088481903,
+          "areal_capacity_J_m2K": 120779.09999999999,
+          "status": "scenario_only"
+        },
+        {
+          "candidate_id": "lightweight_cast",
+          "U_W_m2K": 1.0422380691168402,
+          "relative_U_error": 1.6055951727921003,
+          "areal_capacity_J_m2K": 360000.0,
+          "status": "scenario_only"
+        },
+        {
+          "candidate_id": "medium_block",
+          "U_W_m2K": 1.3188518231186965,
+          "relative_U_error": 2.297129557796741,
+          "areal_capacity_J_m2K": 420000.0,
+          "status": "scenario_only"
+        }
+      ]
+    },
+    "internal_wall": {
+      "material_step_id": 15046,
+      "thickness_m": 0.24,
+      "declared_U_W_m2K": 1.5,
+      "assumed_film_R_m2K_W": 0.26,
+      "implied_homogeneous_k_W_mK": 0.5901639344262296,
+      "candidates": [
+        {
+          "candidate_id": "lightweight_low",
+          "U_W_m2K": 0.47479912344777214,
+          "relative_U_error": -0.6834672510348185,
+          "areal_capacity_J_m2K": 96623.28,
+          "status": "scenario_only"
+        },
+        {
+          "candidate_id": "lightweight_cast",
+          "U_W_m2K": 1.1216056670602126,
+          "relative_U_error": -0.2522628886265249,
+          "areal_capacity_J_m2K": 288000.0,
+          "status": "scenario_only"
+        },
+        {
+          "candidate_id": "medium_block",
+          "U_W_m2K": 1.3687600644122384,
+          "relative_U_error": -0.08749329039184106,
+          "areal_capacity_J_m2K": 336000.0,
+          "status": "scenario_only"
+        }
+      ]
+    }
+  },
+  "paths": [
+    {
+      "path_id": "P001",
+      "family": "external_wall",
+      "element_id": "1bzfVsJqn8De5PukCrqylz",
+      "element_name": "Wand-Ext-ERDG-2",
+      "boundary_ids": [
+        76685
+      ],
+      "area_m2": 7.724999838186001,
+      "declared_U_W_m2K": 0.4,
+      "H_W_K": 3.0899999352744008,
+      "baseline_storage_mode": "distributed_wall",
+      "baseline_storage_J_K": 2780999.9417469604,
+      "layer_definition_class": "IfcMaterialLayerSet",
+      "layers": [
+        {
+          "material_step_id": 15046,
+          "material_name": "Leichtbeton 102890359",
+          "thickness_m": 0.3,
+          "missing_or_nonpositive_properties": [
+            "ThermalConductivity",
+            "SpecificHeatCapacity",
+            "MassDensity"
+          ],
+          "scenario_candidate_ids": [
+            "lightweight_low",
+            "lightweight_cast",
+            "medium_block"
+          ]
+        }
+      ],
+      "physical_construction_qualified": false
+    },
+    {
+      "path_id": "P002",
+      "family": "external_wall",
+      "element_id": "25fsbPyk15VvuXI$yNKenK",
+      "element_name": "Wand-Ext-ERDG-3",
+      "boundary_ids": [
+        76714
+      ],
+      "area_m2": 11.225000082720001,
+      "declared_U_W_m2K": 0.4,
+      "H_W_K": 4.490000033088001,
+      "baseline_storage_mode": "distributed_wall",
+      "baseline_storage_J_K": 4041000.0297792004,
+      "layer_definition_class": "IfcMaterialLayerSet",
+      "layers": [
+        {
+          "material_step_id": 15046,
+          "material_name": "Leichtbeton 102890359",
+          "thickness_m": 0.3,
+          "missing_or_nonpositive_properties": [
+            "ThermalConductivity",
+            "SpecificHeatCapacity",
+            "MassDensity"
+          ],
+          "scenario_candidate_ids": [
+            "lightweight_low",
+            "lightweight_cast",
+            "medium_block"
+          ]
+        }
+      ],
+      "physical_construction_qualified": false
+    },
+    {
+      "path_id": "P003",
+      "family": "external_window",
+      "element_id": "1DiYqhfzH9xxuJdVHwXCNa",
+      "element_name": "EG-Fenster-3",
+      "boundary_ids": [
+        76743
+      ],
+      "area_m2": 2.4,
+      "declared_U_W_m2K": 1.4,
+      "H_W_K": 3.36,
+      "baseline_storage_mode": "resistance_only",
+      "baseline_storage_J_K": 0.0,
+      "layer_definition_class": "IfcMaterialList",
+      "layers": [],
+      "physical_construction_qualified": false
+    },
+    {
+      "path_id": "P004",
+      "family": "external_window",
+      "element_id": "13aSY79zb8fP4HApEJ0z_e",
+      "element_name": "EG-Fenster-8",
+      "boundary_ids": [
+        76772
+      ],
+      "area_m2": 2.4,
+      "declared_U_W_m2K": 1.4,
+      "H_W_K": 3.36,
+      "baseline_storage_mode": "resistance_only",
+      "baseline_storage_J_K": 0.0,
+      "layer_definition_class": "IfcMaterialList",
+      "layers": [],
+      "physical_construction_qualified": false
+    },
+    {
+      "path_id": "P005",
+      "family": "external_wall",
+      "element_id": "1bzfVsJqn8De5PukCrqylz",
+      "element_name": "Wand-Ext-ERDG-2",
+      "boundary_ids": [
+        76973
+      ],
+      "area_m2": 6.0249998726944,
+      "declared_U_W_m2K": 0.4,
+      "H_W_K": 2.40999994907776,
+      "baseline_storage_mode": "distributed_wall",
+      "baseline_storage_J_K": 2168999.954169984,
+      "layer_definition_class": "IfcMaterialLayerSet",
+      "layers": [
+        {
+          "material_step_id": 15046,
+          "material_name": "Leichtbeton 102890359",
+          "thickness_m": 0.3,
+          "missing_or_nonpositive_properties": [
+            "ThermalConductivity",
+            "SpecificHeatCapacity",
+            "MassDensity"
+          ],
+          "scenario_candidate_ids": [
+            "lightweight_low",
+            "lightweight_cast",
+            "medium_block"
+          ]
+        }
+      ],
+      "physical_construction_qualified": false
+    },
+    {
+      "path_id": "P006",
+      "family": "external_window",
+      "element_id": "2Q9w7oRXP249jBobEMVqlZ",
+      "element_name": "EG-Fenster-2",
+      "boundary_ids": [
+        77001
+      ],
+      "area_m2": 2.4,
+      "declared_U_W_m2K": 1.4,
+      "H_W_K": 3.36,
+      "baseline_storage_mode": "resistance_only",
+      "baseline_storage_J_K": 0.0,
+      "layer_definition_class": "IfcMaterialList",
+      "layers": [],
+      "physical_construction_qualified": false
+    },
+    {
+      "path_id": "P007",
+      "family": "external_wall",
+      "element_id": "1bzfVsJqn8De5PukCrqylz",
+      "element_name": "Wand-Ext-ERDG-2",
+      "boundary_ids": [
+        77172
+      ],
+      "area_m2": 6.349999959769999,
+      "declared_U_W_m2K": 0.4,
+      "H_W_K": 2.539999983908,
+      "baseline_storage_mode": "distributed_wall",
+      "baseline_storage_J_K": 2285999.9855171996,
+      "layer_definition_class": "IfcMaterialLayerSet",
+      "layers": [
+        {
+          "material_step_id": 15046,
+          "material_name": "Leichtbeton 102890359",
+          "thickness_m": 0.3,
+          "missing_or_nonpositive_properties": [
+            "ThermalConductivity",
+            "SpecificHeatCapacity",
+            "MassDensity"
+          ],
+          "scenario_candidate_ids": [
+            "lightweight_low",
+            "lightweight_cast",
+            "medium_block"
+          ]
+        }
+      ],
+      "physical_construction_qualified": false
+    },
+    {
+      "path_id": "P008",
+      "family": "external_wall",
+      "element_id": "3rPX_Juz59peXXY6wDJl18",
+      "element_name": "Wand-Ext-ERDG-1",
+      "boundary_ids": [
+        77200
+      ],
+      "area_m2": 6.874999840421001,
+      "declared_U_W_m2K": 0.4,
+      "H_W_K": 2.7499999361684004,
+      "baseline_storage_mode": "distributed_wall",
+      "baseline_storage_J_K": 2474999.9425515602,
+      "layer_definition_class": "IfcMaterialLayerSet",
+      "layers": [
+        {
+          "material_step_id": 15046,
+          "material_name": "Leichtbeton 102890359",
+          "thickness_m": 0.3,
+          "missing_or_nonpositive_properties": [
+            "ThermalConductivity",
+            "SpecificHeatCapacity",
+            "MassDensity"
+          ],
+          "scenario_candidate_ids": [
+            "lightweight_low",
+            "lightweight_cast",
+            "medium_block"
+          ]
+        }
+      ],
+      "physical_construction_qualified": false
+    },
+    {
+      "path_id": "P009",
+      "family": "external_window",
+      "element_id": "1TAI4ouKX4Xx4lBDZIu5qM",
+      "element_name": "EG-Fenster-1",
+      "boundary_ids": [
+        77229
+      ],
+      "area_m2": 2.4,
+      "declared_U_W_m2K": 1.4,
+      "H_W_K": 3.36,
+      "baseline_storage_mode": "resistance_only",
+      "baseline_storage_J_K": 0.0,
+      "layer_definition_class": "IfcMaterialList",
+      "layers": [],
+      "physical_construction_qualified": false
+    },
+    {
+      "path_id": "P010",
+      "family": "external_window",
+      "element_id": "1srAI$R4T8ihLXSNHmUSET",
+      "element_name": "EG-Fenster-6",
+      "boundary_ids": [
+        77258
+      ],
+      "area_m2": 2.4,
+      "declared_U_W_m2K": 1.4,
+      "H_W_K": 3.36,
+      "baseline_storage_mode": "resistance_only",
+      "baseline_storage_J_K": 0.0,
+      "layer_definition_class": "IfcMaterialList",
+      "layers": [],
+      "physical_construction_qualified": false
+    },
+    {
+      "path_id": "P011",
+      "family": "external_wall",
+      "element_id": "16DNNqzfP2thtfaOflvsKA",
+      "element_name": "Wand-Ext-ERDG-4",
+      "boundary_ids": [
+        77484
+      ],
+      "area_m2": 10.338750057993098,
+      "declared_U_W_m2K": 0.4,
+      "H_W_K": 4.135500023197239,
+      "baseline_storage_mode": "distributed_wall",
+      "baseline_storage_J_K": 3721950.020877515,
+      "layer_definition_class": "IfcMaterialLayerSet",
+      "layers": [
+        {
+          "material_step_id": 15046,
+          "material_name": "Leichtbeton 102890359",
+          "thickness_m": 0.3,
+          "missing_or_nonpositive_properties": [
+            "ThermalConductivity",
+            "SpecificHeatCapacity",
+            "MassDensity"
+          ],
+          "scenario_candidate_ids": [
+            "lightweight_low",
+            "lightweight_cast",
+            "medium_block"
+          ]
+        }
+      ],
+      "physical_construction_qualified": false
+    },
+    {
+      "path_id": "P012",
+      "family": "external_wall",
+      "element_id": "25fsbPyk15VvuXI$yNKenK",
+      "element_name": "Wand-Ext-ERDG-3",
+      "boundary_ids": [
+        77513
+      ],
+      "area_m2": 6.874999840421001,
+      "declared_U_W_m2K": 0.4,
+      "H_W_K": 2.7499999361684004,
+      "baseline_storage_mode": "distributed_wall",
+      "baseline_storage_J_K": 2474999.9425515602,
+      "layer_definition_class": "IfcMaterialLayerSet",
+      "layers": [
+        {
+          "material_step_id": 15046,
+          "material_name": "Leichtbeton 102890359",
+          "thickness_m": 0.3,
+          "missing_or_nonpositive_properties": [
+            "ThermalConductivity",
+            "SpecificHeatCapacity",
+            "MassDensity"
+          ],
+          "scenario_candidate_ids": [
+            "lightweight_low",
+            "lightweight_cast",
+            "medium_block"
+          ]
+        }
+      ],
+      "physical_construction_qualified": false
+    },
+    {
+      "path_id": "P013",
+      "family": "external_door",
+      "element_id": "1M$gxUrX1Fiwe3P64ww7U5",
+      "element_name": "Terrassentuer",
+      "boundary_ids": [
+        77541
+      ],
+      "area_m2": 4.7737499955825005,
+      "declared_U_W_m2K": 1.4,
+      "H_W_K": 6.6832499938155,
+      "baseline_storage_mode": "resistance_only",
+      "baseline_storage_J_K": 0.0,
+      "layer_definition_class": null,
+      "layers": [],
+      "physical_construction_qualified": false
+    },
+    {
+      "path_id": "P014",
+      "family": "external_window",
+      "element_id": "3BFcylCsX74PQAoRAe5fNv",
+      "element_name": "EG-Fenster-5",
+      "boundary_ids": [
+        77570
+      ],
+      "area_m2": 2.4,
+      "declared_U_W_m2K": 1.4,
+      "H_W_K": 3.36,
+      "baseline_storage_mode": "resistance_only",
+      "baseline_storage_J_K": 0.0,
+      "layer_definition_class": "IfcMaterialList",
+      "layers": [],
+      "physical_construction_qualified": false
+    },
+    {
+      "path_id": "P015",
+      "family": "external_window",
+      "element_id": "2EQh_jhP1B_A_AMuSJc5E0",
+      "element_name": "EG-Fenster-9",
+      "boundary_ids": [
+        77599
+      ],
+      "area_m2": 2.4,
+      "declared_U_W_m2K": 1.4,
+      "H_W_K": 3.36,
+      "baseline_storage_mode": "resistance_only",
+      "baseline_storage_J_K": 0.0,
+      "layer_definition_class": "IfcMaterialList",
+      "layers": [],
+      "physical_construction_qualified": false
+    },
+    {
+      "path_id": "P016",
+      "family": "external_wall",
+      "element_id": "3rPX_Juz59peXXY6wDJl18",
+      "element_name": "Wand-Ext-ERDG-1",
+      "boundary_ids": [
+        78069
+      ],
+      "area_m2": 1.7199003243488984,
+      "declared_U_W_m2K": 0.4,
+      "H_W_K": 0.6879601297395594,
+      "baseline_storage_mode": "distributed_wall",
+      "baseline_storage_J_K": 619164.1167656033,
+      "layer_definition_class": "IfcMaterialLayerSet",
+      "layers": [
+        {
+          "material_step_id": 15046,
+          "material_name": "Leichtbeton 102890359",
+          "thickness_m": 0.3,
+          "missing_or_nonpositive_properties": [
+            "ThermalConductivity",
+            "SpecificHeatCapacity",
+            "MassDensity"
+          ],
+          "scenario_candidate_ids": [
+            "lightweight_low",
+            "lightweight_cast",
+            "medium_block"
+          ]
+        }
+      ],
+      "physical_construction_qualified": false
+    },
+    {
+      "path_id": "P017",
+      "family": "external_door",
+      "element_id": "2jTRqchjf7oB0yhQ6462T0",
+      "element_name": "Haustuer",
+      "boundary_ids": [
+        78097
+      ],
+      "area_m2": 2.0300999811261,
+      "declared_U_W_m2K": 1.4,
+      "H_W_K": 2.8421399735765394,
+      "baseline_storage_mode": "resistance_only",
+      "baseline_storage_J_K": 0.0,
+      "layer_definition_class": null,
+      "layers": [],
+      "physical_construction_qualified": false
+    },
+    {
+      "path_id": "P018",
+      "family": "external_wall",
+      "element_id": "16DNNqzfP2thtfaOflvsKA",
+      "element_name": "Wand-Ext-ERDG-4",
+      "boundary_ids": [
+        78271
+      ],
+      "area_m2": 8.5874997425924,
+      "declared_U_W_m2K": 0.4,
+      "H_W_K": 3.4349998970369597,
+      "baseline_storage_mode": "distributed_wall",
+      "baseline_storage_J_K": 3091499.9073332637,
+      "layer_definition_class": "IfcMaterialLayerSet",
+      "layers": [
+        {
+          "material_step_id": 15046,
+          "material_name": "Leichtbeton 102890359",
+          "thickness_m": 0.3,
+          "missing_or_nonpositive_properties": [
+            "ThermalConductivity",
+            "SpecificHeatCapacity",
+            "MassDensity"
+          ],
+          "scenario_candidate_ids": [
+            "lightweight_low",
+            "lightweight_cast",
+            "medium_block"
+          ]
+        }
+      ],
+      "physical_construction_qualified": false
+    },
+    {
+      "path_id": "P019",
+      "family": "external_wall",
+      "element_id": "3rPX_Juz59peXXY6wDJl18",
+      "element_name": "Wand-Ext-ERDG-1",
+      "boundary_ids": [
+        78299
+      ],
+      "area_m2": 6.874999840421001,
+      "declared_U_W_m2K": 0.4,
+      "H_W_K": 2.7499999361684004,
+      "baseline_storage_mode": "distributed_wall",
+      "baseline_storage_J_K": 2474999.9425515602,
+      "layer_definition_class": "IfcMaterialLayerSet",
+      "layers": [
+        {
+          "material_step_id": 15046,
+          "material_name": "Leichtbeton 102890359",
+          "thickness_m": 0.3,
+          "missing_or_nonpositive_properties": [
+            "ThermalConductivity",
+            "SpecificHeatCapacity",
+            "MassDensity"
+          ],
+          "scenario_candidate_ids": [
+            "lightweight_low",
+            "lightweight_cast",
+            "medium_block"
+          ]
+        }
+      ],
+      "physical_construction_qualified": false
+    },
+    {
+      "path_id": "P020",
+      "family": "external_window",
+      "element_id": "25nJxEpYf8LRDJNkMUVO0m",
+      "element_name": "EG-Fenster-4",
+      "boundary_ids": [
+        78327
+      ],
+      "area_m2": 2.4,
+      "declared_U_W_m2K": 1.4,
+      "H_W_K": 3.36,
+      "baseline_storage_mode": "resistance_only",
+      "baseline_storage_J_K": 0.0,
+      "layer_definition_class": "IfcMaterialList",
+      "layers": [],
+      "physical_construction_qualified": false
+    },
+    {
+      "path_id": "P021",
+      "family": "external_window",
+      "element_id": "0B1RwEzzP3CfME5NR$Vqh5",
+      "element_name": "EG-Fenster-7",
+      "boundary_ids": [
+        78356
+      ],
+      "area_m2": 2.4,
+      "declared_U_W_m2K": 1.4,
+      "H_W_K": 3.36,
+      "baseline_storage_mode": "resistance_only",
+      "baseline_storage_J_K": 0.0,
+      "layer_definition_class": "IfcMaterialList",
+      "layers": [],
+      "physical_construction_qualified": false
+    },
+    {
+      "path_id": "P022",
+      "family": "external_window",
+      "element_id": "1zOBw0Gej5Wf0QAJfHnOc0",
+      "element_name": "OG-Fenster-2",
+      "boundary_ids": [
+        78740
+      ],
+      "area_m2": 0.784137124935133,
+      "declared_U_W_m2K": 1.4,
+      "H_W_K": 1.097791974909186,
+      "baseline_storage_mode": "resistance_only",
+      "baseline_storage_J_K": 0.0,
+      "layer_definition_class": null,
+      "layers": [],
+      "physical_construction_qualified": false
+    },
+    {
+      "path_id": "P023",
+      "family": "roof",
+      "element_id": "2IxUUNUVPB6Ob$eicCfP2N",
+      "element_name": "Dach-2",
+      "boundary_ids": [
+        78769
+      ],
+      "area_m2": 61.868856478087444,
+      "declared_U_W_m2K": 0.3,
+      "H_W_K": 18.56065694342623,
+      "baseline_storage_mode": "resistance_only",
+      "baseline_storage_J_K": 0.0,
+      "layer_definition_class": "IfcMaterialLayerSet",
+      "layers": [
+        {
+          "material_step_id": 59294,
+          "material_name": "Solid 397409098",
+          "thickness_m": 0.2,
+          "missing_or_nonpositive_properties": [
+            "ThermalConductivity",
+            "SpecificHeatCapacity",
+            "MassDensity"
+          ],
+          "scenario_candidate_ids": []
+        }
+      ],
+      "physical_construction_qualified": false
+    },
+    {
+      "path_id": "P024",
+      "family": "roof",
+      "element_id": "07Enbsqm9C7AQC9iyBwfSD",
+      "element_name": "Dach-1",
+      "boundary_ids": [
+        78798
+      ],
+      "area_m2": 61.868856478087444,
+      "declared_U_W_m2K": 0.3,
+      "H_W_K": 18.56065694342623,
+      "baseline_storage_mode": "resistance_only",
+      "baseline_storage_J_K": 0.0,
+      "layer_definition_class": "IfcMaterialLayerSet",
+      "layers": [
+        {
+          "material_step_id": 59294,
+          "material_name": "Solid 397409098",
+          "thickness_m": 0.2,
+          "missing_or_nonpositive_properties": [
+            "ThermalConductivity",
+            "SpecificHeatCapacity",
+            "MassDensity"
+          ],
+          "scenario_candidate_ids": []
+        }
+      ],
+      "physical_construction_qualified": false
+    },
+    {
+      "path_id": "P025",
+      "family": "external_window",
+      "element_id": "2ACmFFQhT1Ouf0x4YRUh9m",
+      "element_name": "OG-Fenster-1",
+      "boundary_ids": [
+        78987
+      ],
+      "area_m2": 0.7841371249351334,
+      "declared_U_W_m2K": 1.4,
+      "H_W_K": 1.0977919749091867,
+      "baseline_storage_mode": "resistance_only",
+      "baseline_storage_J_K": 0.0,
+      "layer_definition_class": null,
+      "layers": [],
+      "physical_construction_qualified": false
+    },
+    {
+      "path_id": "P026",
+      "family": "external_wall",
+      "element_id": "3VCarUKgH1buLo22Ozxe6J",
+      "element_name": "Wand-Ext-OG-3",
+      "boundary_ids": [
+        79018
+      ],
+      "area_m2": 18.29765808057367,
+      "declared_U_W_m2K": 0.4,
+      "H_W_K": 7.3190632322294675,
+      "baseline_storage_mode": "distributed_wall",
+      "baseline_storage_J_K": 6587156.90900652,
+      "layer_definition_class": "IfcMaterialLayerSet",
+      "layers": [
+        {
+          "material_step_id": 15046,
+          "material_name": "Leichtbeton 102890359",
+          "thickness_m": 0.3,
+          "missing_or_nonpositive_properties": [
+            "ThermalConductivity",
+            "SpecificHeatCapacity",
+            "MassDensity"
+          ],
+          "scenario_candidate_ids": [
+            "lightweight_low",
+            "lightweight_cast",
+            "medium_block"
+          ]
+        }
+      ],
+      "physical_construction_qualified": false
+    },
+    {
+      "path_id": "P027",
+      "family": "external_wall",
+      "element_id": "3Ttjr$59XEWfWN1WUHjelZ",
+      "element_name": "Wand-Ext-OG-4",
+      "boundary_ids": [
+        79047
+      ],
+      "area_m2": 7.674537920629801,
+      "declared_U_W_m2K": 0.4,
+      "H_W_K": 3.0698151682519206,
+      "baseline_storage_mode": "distributed_wall",
+      "baseline_storage_J_K": 2762833.6514267283,
+      "layer_definition_class": "IfcMaterialLayerSet",
+      "layers": [
+        {
+          "material_step_id": 15046,
+          "material_name": "Leichtbeton 102890359",
+          "thickness_m": 0.3,
+          "missing_or_nonpositive_properties": [
+            "ThermalConductivity",
+            "SpecificHeatCapacity",
+            "MassDensity"
+          ],
+          "scenario_candidate_ids": [
+            "lightweight_low",
+            "lightweight_cast",
+            "medium_block"
+          ]
+        }
+      ],
+      "physical_construction_qualified": false
+    },
+    {
+      "path_id": "P028",
+      "family": "external_wall",
+      "element_id": "0knNIAVBPBFvBy_m5QVHsU",
+      "element_name": "Wand-Ext-OG-1",
+      "boundary_ids": [
+        79078
+      ],
+      "area_m2": 18.297658080567498,
+      "declared_U_W_m2K": 0.4,
+      "H_W_K": 7.319063232226999,
+      "baseline_storage_mode": "distributed_wall",
+      "baseline_storage_J_K": 6587156.909004299,
+      "layer_definition_class": "IfcMaterialLayerSet",
+      "layers": [
+        {
+          "material_step_id": 15046,
+          "material_name": "Leichtbeton 102890359",
+          "thickness_m": 0.3,
+          "missing_or_nonpositive_properties": [
+            "ThermalConductivity",
+            "SpecificHeatCapacity",
+            "MassDensity"
+          ],
+          "scenario_candidate_ids": [
+            "lightweight_low",
+            "lightweight_cast",
+            "medium_block"
+          ]
+        }
+      ],
+      "physical_construction_qualified": false
+    },
+    {
+      "path_id": "P029",
+      "family": "external_wall",
+      "element_id": "25OWQvmXj5BPgyergP43tY",
+      "element_name": "Wand-Ext-OG-2",
+      "boundary_ids": [
+        79107
+      ],
+      "area_m2": 7.674537920629801,
+      "declared_U_W_m2K": 0.4,
+      "H_W_K": 3.0698151682519206,
+      "baseline_storage_mode": "distributed_wall",
+      "baseline_storage_J_K": 2762833.6514267283,
+      "layer_definition_class": "IfcMaterialLayerSet",
+      "layers": [
+        {
+          "material_step_id": 15046,
+          "material_name": "Leichtbeton 102890359",
+          "thickness_m": 0.3,
+          "missing_or_nonpositive_properties": [
+            "ThermalConductivity",
+            "SpecificHeatCapacity",
+            "MassDensity"
+          ],
+          "scenario_candidate_ids": [
+            "lightweight_low",
+            "lightweight_cast",
+            "medium_block"
+          ]
+        }
+      ],
+      "physical_construction_qualified": false
+    },
+    {
+      "path_id": "P030",
+      "family": "ground_slab",
+      "element_id": "1pPHnf7cXCpPsNEnQf8_6B",
+      "element_name": "Bodenplatte",
+      "boundary_ids": [
+        76656
+      ],
+      "area_m2": 22.072499999999998,
+      "declared_U_W_m2K": 0.4,
+      "H_W_K": 8.828999999999999,
+      "baseline_storage_mode": "lumped_ground_proxy",
+      "baseline_storage_J_K": 9270449.999999998,
+      "layer_definition_class": "IfcMaterialLayerSet",
+      "layers": [
+        {
+          "material_step_id": 34513,
+          "material_name": "Stahlbeton 65690",
+          "thickness_m": 0.2,
+          "missing_or_nonpositive_properties": [
+            "ThermalConductivity",
+            "SpecificHeatCapacity",
+            "MassDensity"
+          ],
+          "scenario_candidate_ids": [
+            "reinforced_reference"
+          ]
+        }
+      ],
+      "physical_construction_qualified": false
+    },
+    {
+      "path_id": "P031",
+      "family": "ground_slab",
+      "element_id": "1pPHnf7cXCpPsNEnQf8_6B",
+      "element_name": "Bodenplatte",
+      "boundary_ids": [
+        76945
+      ],
+      "area_m2": 12.5027,
+      "declared_U_W_m2K": 0.4,
+      "H_W_K": 5.001080000000001,
+      "baseline_storage_mode": "lumped_ground_proxy",
+      "baseline_storage_J_K": 5251134.000000001,
+      "layer_definition_class": "IfcMaterialLayerSet",
+      "layers": [
+        {
+          "material_step_id": 34513,
+          "material_name": "Stahlbeton 65690",
+          "thickness_m": 0.2,
+          "missing_or_nonpositive_properties": [
+            "ThermalConductivity",
+            "SpecificHeatCapacity",
+            "MassDensity"
+          ],
+          "scenario_candidate_ids": [
+            "reinforced_reference"
+          ]
+        }
+      ],
+      "physical_construction_qualified": false
+    },
+    {
+      "path_id": "P032",
+      "family": "ground_slab",
+      "element_id": "1pPHnf7cXCpPsNEnQf8_6B",
+      "element_name": "Bodenplatte",
+      "boundary_ids": [
+        77144
+      ],
+      "area_m2": 12.985,
+      "declared_U_W_m2K": 0.4,
+      "H_W_K": 5.194,
+      "baseline_storage_mode": "lumped_ground_proxy",
+      "baseline_storage_J_K": 5453700.0,
+      "layer_definition_class": "IfcMaterialLayerSet",
+      "layers": [
+        {
+          "material_step_id": 34513,
+          "material_name": "Stahlbeton 65690",
+          "thickness_m": 0.2,
+          "missing_or_nonpositive_properties": [
+            "ThermalConductivity",
+            "SpecificHeatCapacity",
+            "MassDensity"
+          ],
+          "scenario_candidate_ids": [
+            "reinforced_reference"
+          ]
+        }
+      ],
+      "physical_construction_qualified": false
+    },
+    {
+      "path_id": "P033",
+      "family": "ground_slab",
+      "element_id": "1pPHnf7cXCpPsNEnQf8_6B",
+      "element_name": "Bodenplatte",
+      "boundary_ids": [
+        77456
+      ],
+      "area_m2": 25.9885499999629,
+      "declared_U_W_m2K": 0.4,
+      "H_W_K": 10.39541999998516,
+      "baseline_storage_mode": "lumped_ground_proxy",
+      "baseline_storage_J_K": 10915190.999984417,
+      "layer_definition_class": "IfcMaterialLayerSet",
+      "layers": [
+        {
+          "material_step_id": 34513,
+          "material_name": "Stahlbeton 65690",
+          "thickness_m": 0.2,
+          "missing_or_nonpositive_properties": [
+            "ThermalConductivity",
+            "SpecificHeatCapacity",
+            "MassDensity"
+          ],
+          "scenario_candidate_ids": [
+            "reinforced_reference"
+          ]
+        }
+      ],
+      "physical_construction_qualified": false
+    },
+    {
+      "path_id": "P034",
+      "family": "ground_slab",
+      "element_id": "1pPHnf7cXCpPsNEnQf8_6B",
+      "element_name": "Bodenplatte",
+      "boundary_ids": [
+        78041
+      ],
+      "area_m2": 11.5314,
+      "declared_U_W_m2K": 0.4,
+      "H_W_K": 4.61256,
+      "baseline_storage_mode": "lumped_ground_proxy",
+      "baseline_storage_J_K": 4843188.0,
+      "layer_definition_class": "IfcMaterialLayerSet",
+      "layers": [
+        {
+          "material_step_id": 34513,
+          "material_name": "Stahlbeton 65690",
+          "thickness_m": 0.2,
+          "missing_or_nonpositive_properties": [
+            "ThermalConductivity",
+            "SpecificHeatCapacity",
+            "MassDensity"
+          ],
+          "scenario_candidate_ids": [
+            "reinforced_reference"
+          ]
+        }
+      ],
+      "physical_construction_qualified": false
+    },
+    {
+      "path_id": "P035",
+      "family": "ground_slab",
+      "element_id": "1pPHnf7cXCpPsNEnQf8_6B",
+      "element_name": "Bodenplatte",
+      "boundary_ids": [
+        78243
+      ],
+      "area_m2": 16.305450000037098,
+      "declared_U_W_m2K": 0.4,
+      "H_W_K": 6.522180000014839,
+      "baseline_storage_mode": "lumped_ground_proxy",
+      "baseline_storage_J_K": 6848289.000015582,
+      "layer_definition_class": "IfcMaterialLayerSet",
+      "layers": [
+        {
+          "material_step_id": 34513,
+          "material_name": "Stahlbeton 65690",
+          "thickness_m": 0.2,
+          "missing_or_nonpositive_properties": [
+            "ThermalConductivity",
+            "SpecificHeatCapacity",
+            "MassDensity"
+          ],
+          "scenario_candidate_ids": [
+            "reinforced_reference"
+          ]
+        }
+      ],
+      "physical_construction_qualified": false
+    },
+    {
+      "path_id": "P036",
+      "family": "internal_wall",
+      "element_id": "2XPyKWY018sA1ygZKgQPtU",
+      "element_name": "Wand-Int-ERDG-4",
+      "boundary_ids": [
+        76511,
+        77287
+      ],
+      "area_m2": 10.125,
+      "declared_U_W_m2K": 1.5,
+      "H_W_K": 15.1875,
+      "baseline_storage_mode": "distributed_wall",
+      "baseline_storage_J_K": 2915999.9999999995,
+      "layer_definition_class": "IfcMaterialLayerSet",
+      "layers": [
+        {
+          "material_step_id": 15046,
+          "material_name": "Leichtbeton 102890359",
+          "thickness_m": 0.24,
+          "missing_or_nonpositive_properties": [
+            "ThermalConductivity",
+            "SpecificHeatCapacity",
+            "MassDensity"
+          ],
+          "scenario_candidate_ids": [
+            "lightweight_low",
+            "lightweight_cast",
+            "medium_block"
+          ]
+        }
+      ],
+      "physical_construction_qualified": false
+    },
+    {
+      "path_id": "P037",
+      "family": "internal_wall",
+      "element_id": "3PfS__Y_DBAfq5naM6zD2Z",
+      "element_name": "Wand-Int-ERDG-2",
+      "boundary_ids": [
+        76541,
+        76801
+      ],
+      "area_m2": 9.275,
+      "declared_U_W_m2K": 1.5,
+      "H_W_K": 13.912500000000001,
+      "baseline_storage_mode": "distributed_wall",
+      "baseline_storage_J_K": 2671200.0,
+      "layer_definition_class": "IfcMaterialLayerSet",
+      "layers": [
+        {
+          "material_step_id": 15046,
+          "material_name": "Leichtbeton 102890359",
+          "thickness_m": 0.24,
+          "missing_or_nonpositive_properties": [
+            "ThermalConductivity",
+            "SpecificHeatCapacity",
+            "MassDensity"
+          ],
+          "scenario_candidate_ids": [
+            "lightweight_low",
+            "lightweight_cast",
+            "medium_block"
+          ]
+        }
+      ],
+      "physical_construction_qualified": false
+    },
+    {
+      "path_id": "P038",
+      "family": "internal_wall",
+      "element_id": "3PfS__Y_DBAfq5naM6zD2Z",
+      "element_name": "Wand-Int-ERDG-2",
+      "boundary_ids": [
+        76570,
+        77837
+      ],
+      "area_m2": 1.9711500000000006,
+      "declared_U_W_m2K": 1.5,
+      "H_W_K": 2.956725000000001,
+      "baseline_storage_mode": "distributed_wall",
+      "baseline_storage_J_K": 567691.2000000001,
+      "layer_definition_class": "IfcMaterialLayerSet",
+      "layers": [
+        {
+          "material_step_id": 15046,
+          "material_name": "Leichtbeton 102890359",
+          "thickness_m": 0.24,
+          "missing_or_nonpositive_properties": [
+            "ThermalConductivity",
+            "SpecificHeatCapacity",
+            "MassDensity"
+          ],
+          "scenario_candidate_ids": [
+            "lightweight_low",
+            "lightweight_cast",
+            "medium_block"
+          ]
+        }
+      ],
+      "physical_construction_qualified": false
+    },
+    {
+      "path_id": "P039",
+      "family": "internal_door",
+      "element_id": "1Oms875aH3Wg$9l65H2ZGw",
+      "element_name": "Innentuer-1",
+      "boundary_ids": [
+        76598,
+        77865
+      ],
+      "area_m2": 1.7788499999999998,
+      "declared_U_W_m2K": 2.0,
+      "H_W_K": 3.5576999999999996,
+      "baseline_storage_mode": "resistance_only",
+      "baseline_storage_J_K": 0.0,
+      "layer_definition_class": "IfcMaterialList",
+      "layers": [],
+      "physical_construction_qualified": false
+    },
+    {
+      "path_id": "P040",
+      "family": "intermediate_slab",
+      "element_id": "2RGlQk4xH47RHK93zcTzUL",
+      "element_name": "Slab-033",
+      "boundary_ids": [
+        76627,
+        78418
+      ],
+      "area_m2": 22.0724996543445,
+      "declared_U_W_m2K": 0.5,
+      "H_W_K": 11.03624982717225,
+      "baseline_storage_mode": "resistance_only",
+      "baseline_storage_J_K": 0.0,
+      "layer_definition_class": "IfcMaterialLayerSet",
+      "layers": [
+        {
+          "material_step_id": 59294,
+          "material_name": "Solid 397409098",
+          "thickness_m": 0.2,
+          "missing_or_nonpositive_properties": [
+            "ThermalConductivity",
+            "SpecificHeatCapacity",
+            "MassDensity"
+          ],
+          "scenario_candidate_ids": []
+        }
+      ],
+      "physical_construction_qualified": false
+    },
+    {
+      "path_id": "P041",
+      "family": "intermediate_slab",
+      "element_id": "2RGlQk4xH47RHK93zcTzUL",
+      "element_name": "Slab-033",
+      "boundary_ids": [
+        76830,
+        78504
+      ],
+      "area_m2": 12.502699731059801,
+      "declared_U_W_m2K": 0.5,
+      "H_W_K": 6.2513498655299005,
+      "baseline_storage_mode": "resistance_only",
+      "baseline_storage_J_K": 0.0,
+      "layer_definition_class": "IfcMaterialLayerSet",
+      "layers": [
+        {
+          "material_step_id": 59294,
+          "material_name": "Solid 397409098",
+          "thickness_m": 0.2,
+          "missing_or_nonpositive_properties": [
+            "ThermalConductivity",
+            "SpecificHeatCapacity",
+            "MassDensity"
+          ],
+          "scenario_candidate_ids": []
+        }
+      ],
+      "physical_construction_qualified": false
+    },
+    {
+      "path_id": "P042",
+      "family": "internal_wall",
+      "element_id": "3jjW3rL656ex34Gws22EfM",
+      "element_name": "Wand-Int-ERDG-3",
+      "boundary_ids": [
+        76858,
+        77781
+      ],
+      "area_m2": 6.6461500000000004,
+      "declared_U_W_m2K": 1.5,
+      "H_W_K": 9.969225000000002,
+      "baseline_storage_mode": "distributed_wall",
+      "baseline_storage_J_K": 1914091.2,
+      "layer_definition_class": "IfcMaterialLayerSet",
+      "layers": [
+        {
+          "material_step_id": 15046,
+          "material_name": "Leichtbeton 102890359",
+          "thickness_m": 0.24,
+          "missing_or_nonpositive_properties": [
+            "ThermalConductivity",
+            "SpecificHeatCapacity",
+            "MassDensity"
+          ],
+          "scenario_candidate_ids": [
+            "lightweight_low",
+            "lightweight_cast",
+            "medium_block"
+          ]
+        }
+      ],
+      "physical_construction_qualified": false
+    },
+    {
+      "path_id": "P043",
+      "family": "internal_door",
+      "element_id": "0pGAjlJMP3ifYPATVF5xAR",
+      "element_name": "Innentuer-2",
+      "boundary_ids": [
+        76887,
+        77809
+      ],
+      "area_m2": 1.7788499999999998,
+      "declared_U_W_m2K": 2.0,
+      "H_W_K": 3.5576999999999996,
+      "baseline_storage_mode": "resistance_only",
+      "baseline_storage_J_K": 0.0,
+      "layer_definition_class": "IfcMaterialList",
+      "layers": [],
+      "physical_construction_qualified": false
+    },
+    {
+      "path_id": "P044",
+      "family": "internal_wall",
+      "element_id": "2ptk1k7qn8_Qk22vjh$0DE",
+      "element_name": "Wand-Int-ERDG-1",
+      "boundary_ids": [
+        76916,
+        77030
+      ],
+      "area_m2": 9.275,
+      "declared_U_W_m2K": 1.5,
+      "H_W_K": 13.912500000000001,
+      "baseline_storage_mode": "distributed_wall",
+      "baseline_storage_J_K": 2671200.0,
+      "layer_definition_class": "IfcMaterialLayerSet",
+      "layers": [
+        {
+          "material_step_id": 15046,
+          "material_name": "Leichtbeton 102890359",
+          "thickness_m": 0.24,
+          "missing_or_nonpositive_properties": [
+            "ThermalConductivity",
+            "SpecificHeatCapacity",
+            "MassDensity"
+          ],
+          "scenario_candidate_ids": [
+            "lightweight_low",
+            "lightweight_cast",
+            "medium_block"
+          ]
+        }
+      ],
+      "physical_construction_qualified": false
+    },
+    {
+      "path_id": "P045",
+      "family": "intermediate_slab",
+      "element_id": "2RGlQk4xH47RHK93zcTzUL",
+      "element_name": "Slab-033",
+      "boundary_ids": [
+        77059,
+        78476
+      ],
+      "area_m2": 12.984999857210498,
+      "declared_U_W_m2K": 0.5,
+      "H_W_K": 6.492499928605249,
+      "baseline_storage_mode": "resistance_only",
+      "baseline_storage_J_K": 0.0,
+      "layer_definition_class": "IfcMaterialLayerSet",
+      "layers": [
+        {
+          "material_step_id": 59294,
+          "material_name": "Solid 397409098",
+          "thickness_m": 0.2,
+          "missing_or_nonpositive_properties": [
+            "ThermalConductivity",
+            "SpecificHeatCapacity",
+            "MassDensity"
+          ],
+          "scenario_candidate_ids": []
+        }
+      ],
+      "physical_construction_qualified": false
+    },
+    {
+      "path_id": "P046",
+      "family": "internal_wall",
+      "element_id": "3jjW3rL656ex34Gws22EfM",
+      "element_name": "Wand-Int-ERDG-3",
+      "boundary_ids": [
+        77087,
+        77725
+      ],
+      "area_m2": 6.97115,
+      "declared_U_W_m2K": 1.5,
+      "H_W_K": 10.456724999999999,
+      "baseline_storage_mode": "distributed_wall",
+      "baseline_storage_J_K": 2007691.1999999997,
+      "layer_definition_class": "IfcMaterialLayerSet",
+      "layers": [
+        {
+          "material_step_id": 15046,
+          "material_name": "Leichtbeton 102890359",
+          "thickness_m": 0.24,
+          "missing_or_nonpositive_properties": [
+            "ThermalConductivity",
+            "SpecificHeatCapacity",
+            "MassDensity"
+          ],
+          "scenario_candidate_ids": [
+            "lightweight_low",
+            "lightweight_cast",
+            "medium_block"
+          ]
+        }
+      ],
+      "physical_construction_qualified": false
+    },
+    {
+      "path_id": "P047",
+      "family": "internal_door",
+      "element_id": "2qiPPF3FrF8OIqfrKiSUqm",
+      "element_name": "Innentuer-3",
+      "boundary_ids": [
+        77115,
+        77753
+      ],
+      "area_m2": 1.7788499999999998,
+      "declared_U_W_m2K": 2.0,
+      "H_W_K": 3.5576999999999996,
+      "baseline_storage_mode": "resistance_only",
+      "baseline_storage_J_K": 0.0,
+      "layer_definition_class": "IfcMaterialList",
+      "layers": [],
+      "physical_construction_qualified": false
+    },
+    {
+      "path_id": "P048",
+      "family": "intermediate_slab",
+      "element_id": "2RGlQk4xH47RHK93zcTzUL",
+      "element_name": "Slab-033",
+      "boundary_ids": [
+        77359,
+        78389
+      ],
+      "area_m2": 10.184324313329215,
+      "declared_U_W_m2K": 0.5,
+      "H_W_K": 5.092162156664608,
+      "baseline_storage_mode": "resistance_only",
+      "baseline_storage_J_K": 0.0,
+      "layer_definition_class": "IfcMaterialLayerSet",
+      "layers": [
+        {
+          "material_step_id": 59294,
+          "material_name": "Solid 397409098",
+          "thickness_m": 0.2,
+          "missing_or_nonpositive_properties": [
+            "ThermalConductivity",
+            "SpecificHeatCapacity",
+            "MassDensity"
+          ],
+          "scenario_candidate_ids": []
+        }
+      ],
+      "physical_construction_qualified": false
+    },
+    {
+      "path_id": "P049",
+      "family": "internal_wall",
+      "element_id": "1$wmdwWPjDYuku_ghVkynE",
+      "element_name": "Wand-Int-ERDG-5",
+      "boundary_ids": [
+        77668,
+        78183
+      ],
+      "area_m2": 8.75,
+      "declared_U_W_m2K": 1.5,
+      "H_W_K": 13.125,
+      "baseline_storage_mode": "distributed_wall",
+      "baseline_storage_J_K": 2520000.0,
+      "layer_definition_class": "IfcMaterialLayerSet",
+      "layers": [
+        {
+          "material_step_id": 15046,
+          "material_name": "Leichtbeton 102890359",
+          "thickness_m": 0.24,
+          "missing_or_nonpositive_properties": [
+            "ThermalConductivity",
+            "SpecificHeatCapacity",
+            "MassDensity"
+          ],
+          "scenario_candidate_ids": [
+            "lightweight_low",
+            "lightweight_cast",
+            "medium_block"
+          ]
+        }
+      ],
+      "physical_construction_qualified": false
+    },
+    {
+      "path_id": "P050",
+      "family": "intermediate_slab",
+      "element_id": "2RGlQk4xH47RHK93zcTzUL",
+      "element_name": "Slab-033",
+      "boundary_ids": [
+        77897,
+        78536
+      ],
+      "area_m2": 10.737200047823348,
+      "declared_U_W_m2K": 0.5,
+      "H_W_K": 5.368600023911674,
+      "baseline_storage_mode": "resistance_only",
+      "baseline_storage_J_K": 0.0,
+      "layer_definition_class": "IfcMaterialLayerSet",
+      "layers": [
+        {
+          "material_step_id": 59294,
+          "material_name": "Solid 397409098",
+          "thickness_m": 0.2,
+          "missing_or_nonpositive_properties": [
+            "ThermalConductivity",
+            "SpecificHeatCapacity",
+            "MassDensity"
+          ],
+          "scenario_candidate_ids": []
+        }
+      ],
+      "physical_construction_qualified": false
+    },
+    {
+      "path_id": "P051",
+      "family": "intermediate_slab",
+      "element_id": "2RGlQk4xH47RHK93zcTzUL",
+      "element_name": "Slab-033",
+      "boundary_ids": [
+        77925,
+        78564
+      ],
+      "area_m2": 0.0722,
+      "declared_U_W_m2K": 0.5,
+      "H_W_K": 0.0361,
+      "baseline_storage_mode": "resistance_only",
+      "baseline_storage_J_K": 0.0,
+      "layer_definition_class": "IfcMaterialLayerSet",
+      "layers": [
+        {
+          "material_step_id": 59294,
+          "material_name": "Solid 397409098",
+          "thickness_m": 0.2,
+          "missing_or_nonpositive_properties": [
+            "ThermalConductivity",
+            "SpecificHeatCapacity",
+            "MassDensity"
+          ],
+          "scenario_candidate_ids": []
+        }
+      ],
+      "physical_construction_qualified": false
+    },
+    {
+      "path_id": "P052",
+      "family": "intermediate_slab",
+      "element_id": "2RGlQk4xH47RHK93zcTzUL",
+      "element_name": "Slab-033",
+      "boundary_ids": [
+        78213,
+        78448
+      ],
+      "area_m2": 16.305450260268298,
+      "declared_U_W_m2K": 0.5,
+      "H_W_K": 8.152725130134149,
+      "baseline_storage_mode": "resistance_only",
+      "baseline_storage_J_K": 0.0,
+      "layer_definition_class": "IfcMaterialLayerSet",
+      "layers": [
+        {
+          "material_step_id": 59294,
+          "material_name": "Solid 397409098",
+          "thickness_m": 0.2,
+          "missing_or_nonpositive_properties": [
+            "ThermalConductivity",
+            "SpecificHeatCapacity",
+            "MassDensity"
+          ],
+          "scenario_candidate_ids": []
+        }
+      ],
+      "physical_construction_qualified": false
+    }
+  ],
+  "limitations": [
+    "IFC U values are declarations, not measurements.",
+    "Film resistances are illustrative assumptions from the existing candidate register.",
+    "Material candidates are unconfirmed and do not establish actual construction layers.",
+    "Ground U is an equivalent baseline parameter, not a soil or slab model.",
+    "No solar, moisture, surface temperature or transient validation is performed."
+  ],
+  "input_sha256": {
+    "bim": "eae806f3cdd47c014f434bae4565694321acc9740ba998b6759c82b48b5b2f5a",
+    "contract": "dc1794251e38859e831b968b2d24eaad0f4c131a22967927a71eb09a76b4919a",
+    "materials": "bfb87d1189853fac5902fabe573ea7a4a002b4828b086c6633c0c072046077eb"
+  }
+}

@@ -1,0 +1,596 @@
+{
+  "status": "PASS_hypothetical_partition_benchmark_not_building_validation",
+  "scope": "Civilian indoor two-room heat transfer only",
+  "target": {
+    "thickness_m": 0.24,
+    "U_W_m2K": 1.5,
+    "film_R_m2K_W": [
+      0.13,
+      0.13
+    ],
+    "internal_wall_area_m2": 53.01345
+  },
+  "forcing": {
+    "period_h": 24,
+    "room_A_only": [
+      1,
+      0
+    ],
+    "common_mode": [
+      1,
+      1
+    ],
+    "differential_mode": [
+      0.5,
+      -0.5
+    ],
+    "units": "K phasors; both fluxes positive into partition"
+  },
+  "cases": {
+    "lightweight_low": {
+      "layers_A_to_B": [
+        {
+          "material": "lightweight_low",
+          "thickness_m": 0.24,
+          "k_W_mK": 0.13,
+          "rho_kg_m3": 481.0,
+          "cp_J_kgK": 837.0
+        }
+      ],
+      "U_W_m2K": 0.47479912344777214,
+      "areal_capacity_J_m2K": 96623.28,
+      "harmonic_matrix_W_m2K": {
+        "real": [
+          [
+            1.320233880045365,
+            0.10156379404819763
+          ],
+          [
+            0.10156379404819763,
+            1.320233880045365
+          ]
+        ],
+        "imag": [
+          [
+            0.9809150906320623,
+            0.1899250903888515
+          ],
+          [
+            0.1899250903888515,
+            0.9809150906320623
+          ]
+        ],
+        "magnitude": [
+          [
+            1.6447528425418045,
+            0.21537582088219215
+          ],
+          [
+            0.21537582088219215,
+            1.6447528425418045
+          ]
+        ]
+      },
+      "room_A_only_flux_amplitudes_W_m2": [
+        1.6447528425418045,
+        0.21537582088219215
+      ],
+      "common_mode_flux_amplitudes_W_m2": [
+        1.8418402090167731,
+        1.8418402090167731
+      ],
+      "differential_mode_flux_amplitudes_W_m2": [
+        0.7264334035183642,
+        0.7264334035183642
+      ],
+      "mesh": [
+        {
+          "cells_per_layer": 8,
+          "complex_matrix_max_error_W_m2K": 0.03485638497844744,
+          "steady_matrix_max_error_W_m2K": 6.106226635438361e-16,
+          "harmonic_balance_residual_W_m2": 6.661338147750939e-16,
+          "reciprocity_error_W_m2K": 3.925231146709438e-17
+        },
+        {
+          "cells_per_layer": 16,
+          "complex_matrix_max_error_W_m2K": 0.00873859508598972,
+          "steady_matrix_max_error_W_m2K": 1.0547118733938987e-15,
+          "harmonic_balance_residual_W_m2": 3.2330182483522125e-15,
+          "reciprocity_error_W_m2K": 1.3877787807814457e-17,
+          "observed_order": 1.9959496928572582
+        },
+        {
+          "cells_per_layer": 32,
+          "complex_matrix_max_error_W_m2K": 0.002185908510975071,
+          "steady_matrix_max_error_W_m2K": 7.216449660063518e-16,
+          "harmonic_balance_residual_W_m2": 3.155846784686366e-15,
+          "reciprocity_error_W_m2K": 1.3877787807814457e-17,
+          "observed_order": 1.9991683349147156
+        },
+        {
+          "cells_per_layer": 64,
+          "complex_matrix_max_error_W_m2K": 0.0005465515786391146,
+          "steady_matrix_max_error_W_m2K": 1.970645868709653e-14,
+          "harmonic_balance_residual_W_m2": 2.3094773857792084e-14,
+          "reciprocity_error_W_m2K": 3.775166431889533e-16,
+          "observed_order": 1.999803463647303
+        }
+      ]
+    },
+    "lightweight_cast": {
+      "layers_A_to_B": [
+        {
+          "material": "lightweight_cast",
+          "thickness_m": 0.24,
+          "k_W_mK": 0.38,
+          "rho_kg_m3": 1200.0,
+          "cp_J_kgK": 1000.0
+        }
+      ],
+      "U_W_m2K": 1.1216056670602126,
+      "areal_capacity_J_m2K": 288000.0,
+      "harmonic_matrix_W_m2K": {
+        "real": [
+          [
+            3.211846706284298,
+            0.25969219653078407
+          ],
+          [
+            0.25969219653078407,
+            3.211846706284298
+          ]
+        ],
+        "imag": [
+          [
+            1.5555921850280745,
+            0.21335443848448354
+          ],
+          [
+            0.21335443848448354,
+            1.5555921850280745
+          ]
+        ],
+        "magnitude": [
+          [
+            3.568728948910202,
+            0.3360954527511681
+          ],
+          [
+            0.3360954527511681,
+            3.568728948910202
+          ]
+        ]
+      },
+      "room_A_only_flux_amplitudes_W_m2": [
+        3.568728948910202,
+        0.3360954527511681
+      ],
+      "common_mode_flux_amplitudes_W_m2": [
+        3.896248774217969,
+        3.896248774217969
+      ],
+      "differential_mode_flux_amplitudes_W_m2": [
+        1.6214822245174652,
+        1.6214822245174652
+      ],
+      "mesh": [
+        {
+          "cells_per_layer": 8,
+          "complex_matrix_max_error_W_m2K": 0.055942024249542754,
+          "steady_matrix_max_error_W_m2K": 4.440892098500626e-16,
+          "harmonic_balance_residual_W_m2": 3.084742237080508e-15,
+          "reciprocity_error_W_m2K": 8.777083671441753e-17
+        },
+        {
+          "cells_per_layer": 16,
+          "complex_matrix_max_error_W_m2K": 0.014039200246562508,
+          "steady_matrix_max_error_W_m2K": 1.3322676295501878e-15,
+          "harmonic_balance_residual_W_m2": 3.4684476073050936e-15,
+          "reciprocity_error_W_m2K": 0.0,
+          "observed_order": 1.994471704561639
+        },
+        {
+          "cells_per_layer": 32,
+          "complex_matrix_max_error_W_m2K": 0.0035128212579535194,
+          "steady_matrix_max_error_W_m2K": 3.9968028886505635e-15,
+          "harmonic_balance_residual_W_m2": 8.191610388096e-15,
+          "reciprocity_error_W_m2K": 3.554447978966673e-16,
+          "observed_order": 1.9987586785592721
+        },
+        {
+          "cells_per_layer": 64,
+          "complex_matrix_max_error_W_m2K": 0.0008783888314246044,
+          "steady_matrix_max_error_W_m2K": 3.597122599785507e-14,
+          "harmonic_balance_residual_W_m2": 4.0962866711348074e-14,
+          "reciprocity_error_W_m2K": 1.3877787807814457e-16,
+          "observed_order": 1.9996985541875003
+        }
+      ]
+    },
+    "medium_block": {
+      "layers_A_to_B": [
+        {
+          "material": "medium_block",
+          "thickness_m": 0.24,
+          "k_W_mK": 0.51,
+          "rho_kg_m3": 1400.0,
+          "cp_J_kgK": 1000.0
+        }
+      ],
+      "U_W_m2K": 1.3687600644122384,
+      "areal_capacity_J_m2K": 336000.0,
+      "harmonic_matrix_W_m2K": {
+        "real": [
+          [
+            3.7144816544830572,
+            0.2939524979688847
+          ],
+          [
+            0.2939524979688847,
+            3.7144816544830572
+          ]
+        ],
+        "imag": [
+          [
+            1.5916749459900814,
+            0.2847230095152602
+          ],
+          [
+            0.2847230095152602,
+            1.5916749459900814
+          ]
+        ],
+        "magnitude": [
+          [
+            4.041138836415264,
+            0.4092374166783557
+          ],
+          [
+            0.4092374166783557,
+            4.041138836415264
+          ]
+        ]
+      },
+      "room_A_only_flux_amplitudes_W_m2": [
+        4.041138836415264,
+        0.4092374166783557
+      ],
+      "common_mode_flux_amplitudes_W_m2": [
+        4.425879985038879,
+        4.425879985038879
+      ],
+      "differential_mode_flux_amplitudes_W_m2": [
+        1.8308565669392864,
+        1.8308565669392864
+      ],
+      "mesh": [
+        {
+          "cells_per_layer": 8,
+          "complex_matrix_max_error_W_m2K": 0.049773601084546655,
+          "steady_matrix_max_error_W_m2K": 2.886579864025407e-15,
+          "harmonic_balance_residual_W_m2": 1.4217791915866692e-15,
+          "reciprocity_error_W_m2K": 7.850462293418876e-17
+        },
+        {
+          "cells_per_layer": 16,
+          "complex_matrix_max_error_W_m2K": 0.01248360640185721,
+          "steady_matrix_max_error_W_m2K": 5.551115123125783e-15,
+          "harmonic_balance_residual_W_m2": 3.447059237218225e-15,
+          "reciprocity_error_W_m2K": 2.0014830212433607e-16,
+          "observed_order": 1.9953459926843664
+        },
+        {
+          "cells_per_layer": 32,
+          "complex_matrix_max_error_W_m2K": 0.003123207361698945,
+          "steady_matrix_max_error_W_m2K": 1.176836406102666e-14,
+          "harmonic_balance_residual_W_m2": 4.989831893063952e-15,
+          "reciprocity_error_W_m2K": 1.6653345369377348e-16,
+          "observed_order": 1.9989345123635571
+        },
+        {
+          "cells_per_layer": 64,
+          "complex_matrix_max_error_W_m2K": 0.0007809426736246885,
+          "steady_matrix_max_error_W_m2K": 2.5091040356528538e-14,
+          "harmonic_balance_residual_W_m2": 1.865174681370263e-14,
+          "reciprocity_error_W_m2K": 4.0412728104402656e-16,
+          "observed_order": 1.9997398046122312
+        }
+      ]
+    },
+    "effective_U_matched_cast_capacity": {
+      "layers_A_to_B": [
+        {
+          "material": "effective_not_identified",
+          "thickness_m": 0.24,
+          "k_W_mK": 0.5901639344262296,
+          "rho_kg_m3": 1200.0,
+          "cp_J_kgK": 1000.0
+        }
+      ],
+      "U_W_m2K": 1.5000000000000004,
+      "areal_capacity_J_m2K": 288000.0,
+      "harmonic_matrix_W_m2K": {
+        "real": [
+          [
+            3.7127755623235714,
+            0.2572965863680811
+          ],
+          [
+            0.2572965863680811,
+            3.7127755623235714
+          ]
+        ],
+        "imag": [
+          [
+            1.6105761380178796,
+            0.5114723847415784
+          ],
+          [
+            0.5114723847415784,
+            1.6105761380178796
+          ]
+        ],
+        "magnitude": [
+          [
+            4.047055457062542,
+            0.5725430409234791
+          ],
+          [
+            0.5725430409234791,
+            4.047055457062542
+          ]
+        ]
+      },
+      "room_A_only_flux_amplitudes_W_m2": [
+        4.047055457062542,
+        0.5725430409234791
+      ],
+      "common_mode_flux_amplitudes_W_m2": [
+        4.501617797943618,
+        4.501617797943618
+      ],
+      "differential_mode_flux_amplitudes_W_m2": [
+        1.8130336465256554,
+        1.8130336465256554
+      ],
+      "mesh": [
+        {
+          "cells_per_layer": 8,
+          "complex_matrix_max_error_W_m2K": 0.03778728163515423,
+          "steady_matrix_max_error_W_m2K": 2.220446049250313e-15,
+          "harmonic_balance_residual_W_m2": 3.552713678800501e-15,
+          "reciprocity_error_W_m2K": 8.326672684688674e-17
+        },
+        {
+          "cells_per_layer": 16,
+          "complex_matrix_max_error_W_m2K": 0.00947083443834449,
+          "steady_matrix_max_error_W_m2K": 1.3322676295501878e-15,
+          "harmonic_balance_residual_W_m2": 4.905125646631375e-15,
+          "reciprocity_error_W_m2K": 2.2887833992611187e-16,
+          "observed_order": 1.996337290193665
+        },
+        {
+          "cells_per_layer": 32,
+          "complex_matrix_max_error_W_m2K": 0.0023691279257129156,
+          "steady_matrix_max_error_W_m2K": 1.199040866595169e-14,
+          "harmonic_balance_residual_W_m2": 5.773159728050814e-15,
+          "reciprocity_error_W_m2K": 3.1401849173675503e-16,
+          "observed_order": 1.999135439703862
+        },
+        {
+          "cells_per_layer": 64,
+          "complex_matrix_max_error_W_m2K": 0.0005923694036524495,
+          "steady_matrix_max_error_W_m2K": 6.084022174945858e-14,
+          "harmonic_balance_residual_W_m2": 8.164480785155632e-15,
+          "reciprocity_error_W_m2K": 8.005932084973443e-16,
+          "observed_order": 1.9997870705067096
+        }
+      ]
+    },
+    "cast_reinforced": {
+      "layers_A_to_B": [
+        {
+          "material": "lightweight_cast",
+          "thickness_m": 0.12992929292929292,
+          "k_W_mK": 0.38,
+          "rho_kg_m3": 1200.0,
+          "cp_J_kgK": 1000.0
+        },
+        {
+          "material": "reinforced_reference",
+          "thickness_m": 0.11007070707070707,
+          "k_W_mK": 1.7,
+          "rho_kg_m3": 2500.0,
+          "cp_J_kgK": 840.0
+        }
+      ],
+      "U_W_m2K": 1.5,
+      "areal_capacity_J_m2K": 387063.63636363635,
+      "harmonic_matrix_W_m2K": {
+        "real": [
+          [
+            3.1132946310715415,
+            0.2805681230864117
+          ],
+          [
+            0.2805681230864117,
+            5.526796114340399
+          ]
+        ],
+        "imag": [
+          [
+            1.4872021435257112,
+            0.3466841188931052
+          ],
+          [
+            0.3466841188931052,
+            1.7974349973874457
+          ]
+        ],
+        "magnitude": [
+          [
+            3.4502715364977226,
+            0.44599142366745187
+          ],
+          [
+            0.44599142366745187,
+            5.811733636301766
+          ]
+        ]
+      },
+      "room_A_only_flux_amplitudes_W_m2": [
+        3.4502715364977226,
+        0.44599142366745187
+      ],
+      "common_mode_flux_amplitudes_W_m2": [
+        3.857647368221863,
+        6.1905352087637455
+      ],
+      "differential_mode_flux_amplitudes_W_m2": [
+        1.5268530408616185,
+        2.721561419831865
+      ],
+      "mesh": [
+        {
+          "cells_per_layer": 8,
+          "complex_matrix_max_error_W_m2K": 0.01717962607904178,
+          "steady_matrix_max_error_W_m2K": 4.440892098500626e-15,
+          "harmonic_balance_residual_W_m2": 1.7273871523195015e-14,
+          "reciprocity_error_W_m2K": 1.2412670766236366e-16
+        },
+        {
+          "cells_per_layer": 16,
+          "complex_matrix_max_error_W_m2K": 0.004301602502686749,
+          "steady_matrix_max_error_W_m2K": 4.440892098500626e-15,
+          "harmonic_balance_residual_W_m2": 3.0171932066492655e-14,
+          "reciprocity_error_W_m2K": 0.0,
+          "observed_order": 1.997752514819654
+        },
+        {
+          "cells_per_layer": 32,
+          "complex_matrix_max_error_W_m2K": 0.0010758108314671089,
+          "steady_matrix_max_error_W_m2K": 7.549516567451064e-14,
+          "harmonic_balance_residual_W_m2": 3.3339241374938417e-14,
+          "reciprocity_error_W_m2K": 3.1401849173675503e-16,
+          "observed_order": 1.9994497966510845
+        },
+        {
+          "cells_per_layer": 64,
+          "complex_matrix_max_error_W_m2K": 0.00026897821543954317,
+          "steady_matrix_max_error_W_m2K": 7.993605777301127e-14,
+          "harmonic_balance_residual_W_m2": 3.137835179918636e-13,
+          "reciprocity_error_W_m2K": 2.0014830212433607e-16,
+          "observed_order": 1.9998631807647869
+        }
+      ]
+    },
+    "reinforced_cast": {
+      "layers_A_to_B": [
+        {
+          "material": "reinforced_reference",
+          "thickness_m": 0.11007070707070707,
+          "k_W_mK": 1.7,
+          "rho_kg_m3": 2500.0,
+          "cp_J_kgK": 840.0
+        },
+        {
+          "material": "lightweight_cast",
+          "thickness_m": 0.12992929292929292,
+          "k_W_mK": 0.38,
+          "rho_kg_m3": 1200.0,
+          "cp_J_kgK": 1000.0
+        }
+      ],
+      "U_W_m2K": 1.5,
+      "areal_capacity_J_m2K": 387063.63636363635,
+      "harmonic_matrix_W_m2K": {
+        "real": [
+          [
+            5.5267961143404,
+            0.28056812308641177
+          ],
+          [
+            0.28056812308641177,
+            3.113294631071541
+          ]
+        ],
+        "imag": [
+          [
+            1.7974349973874462,
+            0.34668411889310524
+          ],
+          [
+            0.34668411889310524,
+            1.4872021435257108
+          ]
+        ],
+        "magnitude": [
+          [
+            5.811733636301767,
+            0.445991423667452
+          ],
+          [
+            0.445991423667452,
+            3.450271536497722
+          ]
+        ]
+      },
+      "room_A_only_flux_amplitudes_W_m2": [
+        5.811733636301767,
+        0.445991423667452
+      ],
+      "common_mode_flux_amplitudes_W_m2": [
+        6.190535208763746,
+        3.8576473682218624
+      ],
+      "differential_mode_flux_amplitudes_W_m2": [
+        2.7215614198318656,
+        1.5268530408616183
+      ],
+      "mesh": [
+        {
+          "cells_per_layer": 8,
+          "complex_matrix_max_error_W_m2K": 0.017179626079042283,
+          "steady_matrix_max_error_W_m2K": 2.3092638912203256e-14,
+          "harmonic_balance_residual_W_m2": 2.3914935841127266e-15,
+          "reciprocity_error_W_m2K": 2.9893669801409083e-16
+        },
+        {
+          "cells_per_layer": 16,
+          "complex_matrix_max_error_W_m2K": 0.004301602502690711,
+          "steady_matrix_max_error_W_m2K": 3.375077994860476e-14,
+          "harmonic_balance_residual_W_m2": 1.2370893888999141e-14,
+          "reciprocity_error_W_m2K": 1.6653345369377348e-16,
+          "observed_order": 1.9977525148183675
+        },
+        {
+          "cells_per_layer": 32,
+          "complex_matrix_max_error_W_m2K": 0.0010758108314736419,
+          "steady_matrix_max_error_W_m2K": 1.9095836023552692e-13,
+          "harmonic_balance_residual_W_m2": 6.752492896832582e-14,
+          "reciprocity_error_W_m2K": 1.7554167342883506e-16,
+          "observed_order": 1.9994497966436524
+        },
+        {
+          "cells_per_layer": 64,
+          "complex_matrix_max_error_W_m2K": 0.0002689782154303556,
+          "steady_matrix_max_error_W_m2K": 2.8954616482224083e-13,
+          "harmonic_balance_residual_W_m2": 3.887188728252832e-13,
+          "reciprocity_error_W_m2K": 7.2377686124476805e-16,
+          "observed_order": 1.9998631808228264
+        }
+      ]
+    }
+  },
+  "layer_reversal_error_W_m2K": 9.930136612989092e-16,
+  "limitations": [
+    "Reference properties are scenarios only; reinforced concrete layer is a mathematical hypothesis, not a structural specification.",
+    "No actual partition identification, whole-building integration, moisture, thermal bridges, or room convection/radiation split.",
+    "A and B are arbitrary side labels, not mapped IFC orientations."
+  ],
+  "input_sha256": {
+    "audit": "7ea1b3b6d69021a0ad4109697e2ebd5a882605c14ecdebf8dc58e83d39334d9a",
+    "materials": "bfb87d1189853fac5902fabe573ea7a4a002b4828b086c6633c0c072046077eb"
+  },
+  "numpy_version": "2.2.6"
+}

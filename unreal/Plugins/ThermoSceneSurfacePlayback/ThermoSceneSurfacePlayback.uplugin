@@ -1,0 +1,12 @@
+{
+  "FileVersion": 3,
+  "Version": 1,
+  "VersionName": "0.1.0",
+  "FriendlyName": "ThermoScene Surface Playback",
+  "Description": "IFC-derived civilian building thermal surface and idealized LWIR playback.",
+  "Category": "Scientific Visualization",
+  "EnabledByDefault": true,
+  "CanContainContent": false,
+  "Modules": [{"Name":"ThermoSceneSurfacePlayback","Type":"Runtime","LoadingPhase":"Default"}],
+  "Plugins": [{"Name":"ProceduralMeshComponent","Enabled":true}]
+}

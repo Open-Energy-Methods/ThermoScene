@@ -1,0 +1,362 @@
+{
+  "status": "PASS_F2B_smoke_only",
+  "hours": 2,
+  "identity": {
+    "inputs": {
+      "geometry": "d2be877fa2847532cb1e2d9f7ceeb4bf9fd50f12e4d53207adde2d4603593667",
+      "construction": "6bf0f5be550c75cfac60f242e1e202793dcab585a661dd04f30d3f0a8876317e",
+      "network": "db5d0dc3b6475ce8b2b9cf98190b3776ea580149cfb0f199c493d9cfc8f942fe",
+      "prepared": "0076e30be5e1b7bb27c4bddabb90e952bd9438d0824228dfd1b13ae125623743",
+      "solar": "620a1b0249abe47e1537fd90c9b4d10408b24a69c76865692e9b0a78c2297689",
+      "glazing": "ccfee3df8882d7b5f750ba4937cc55c713c7cf367a71fe681f7b4b7fcd09318b",
+      "longwave": "86c7c785224baab3230c7fd7e6d8f6f0dd0fcdc46fd35a62dbf941dc53cf4939",
+      "airflow": "67d5753dac60d34b8b3ca3fed9adb30ebdb99edef1bb18126c1c1508d2a36096"
+    },
+    "consumed_tables": {
+      "prepared/weather_10min.csv": "9f619a8a862b9e20a3d3f760661d6bddff951f19ed190de620f325e5117396b7",
+      "prepared/N2_inputs_10min.csv": "af3da3382b2992a2f3b0fc58b3b383c5a4e7ef20427c9f972c092a12a0e6e2eb",
+      "prepared/O5_inputs_10min.csv": "8bffc1f53ebe5fd63d2d952f218f0964c1f36b5f8c054a08b3521d95c74f9686",
+      "exterior_longwave_10min.csv": "b8766fef60fd7521df4f48f4f1146f142bc5ede5171f8a631c57ef6197ec80a4",
+      "glazing_10min.csv": "75f252ab9fdf2a7f15cb741cbd64df25ccd581e58ca15e279af9ea1b742a2b3a",
+      "prepared/weather_60min.csv": "7a1eb74ee7599d8500c8da4b85ddd32a899d21d3337b97fb34df63615337a01c",
+      "prepared/N2_inputs_60min.csv": "708cbbb801c1cbc572abfae104f6623b52aa3e35d715054711f4c8d8520e1555",
+      "prepared/O5_inputs_60min.csv": "9a852a0794c80d2ad51e30b3e9a9bddcb52cc383d88a38d98872d2de61cb4f9d",
+      "exterior_longwave_60min.csv": "32ecf7b4adcc24c073490c35decadbe2028ff4510761054e3d6623cfad58785c",
+      "glazing_60min.csv": "80c88488f1810c911e2ade66536f983bb6c4349576a1d29b84fc4e98df2fb436"
+    },
+    "scripts": {
+      "qualify_ep07e3c_full.py": "f3b37409b7dd64e76a7209dbc17ddc084622bf3133a95d1ec69a0959ad688cb6",
+      "replay_ep07e3b_experiment.py": "acb4466e634d01e5ffad1fe617d180a0c556a2f7269af6b5e18c82c991f730ef",
+      "benchmark_ep07e3a_network.py": "964d5896a6852079cddbebdd6c0fdcd98cca9b97bd2314bb8234f5eb66202e4b",
+      "benchmark_ep07e2_airflow.py": "7134f0cec2eac3b3da21f598720a7c9d225baeaeb2833d99e2edfdd62ada474e",
+      "benchmark_ep07d2_glazing.py": "304a003fb748a7624beeaa58ba88305091b408ea63bb9dd1e2530eaf92bd64f4",
+      "assess_ep07f2b_coupled_wall.py": "8f4a45b2c7ed4b45fe6d2996caab78c5b6b69b6c2d7f168176c4bbab2755d403",
+      "assess_ep07f_empirical.py": "b9922e5f2f2e35b45937e5268727d7e4ebfa6f3bf10d8bd908543a3bdb96a42b",
+      "assess_ep07f2a_wall.py": "6bf8c7255f25f20ba9316a819166a3b3865bf793691cbf76decbbf0f3690d6c2"
+    },
+    "environment": {
+      "python": "3.13.5",
+      "numpy": "2.3.5",
+      "scipy": "1.17.0",
+      "platform": "Linux-6.18.64-x86_64-with-glibc2.41"
+    },
+    "integration": "F2B_local_wall_probe_v1"
+  },
+  "baseline_sha256": {
+    "N2": "c74a1de1c3e809ad46d8fe16ec1ee6281c10157d60dfc6c2f1def116e118df91",
+    "O5": "20d7d5377a5dba9a84131e312aecc5211637d79d630126a4a0ee9be4bec4f50c"
+  },
+  "observation_sha256": {
+    "N2": "d66bbcc62b4882a91fbb787de8966ae6438716cfe166f0080122823e8720253f",
+    "O5": "72f5619ff08212dd02e5332c612739fc38a680348eb8167f2fba82b62909e21f"
+  },
+  "reports": {
+    "N2": {
+      "intervals": 2,
+      "blind_switches": 0,
+      "heater_kWh": 16.032211747351194,
+      "phase_heater_kWh": {
+        "initialization": 16.032211747351194
+      },
+      "final_air_C": [
+        29.10523792307731,
+        29.284831119777152,
+        26.294414617409018,
+        28.98391144764713,
+        27.189372037717987,
+        28.892344538323755,
+        28.708579903514703
+      ],
+      "max_integrated_energy_J": 1.1332333087921143e-05,
+      "max_surface_W": 2.7028299598441663e-09,
+      "max_instant_energy_W": 1.7496404325356707e-08,
+      "max_heater_ledger_W": 2.7284841053187847e-12,
+      "max_wall_residual_J_m2": 4.6759669203311205e-07,
+      "probe_jacobian_max_abs_delta": 1.2237210810644994e-10,
+      "steady_probe_max_abs_delta": 7.706280058528137e-11,
+      "retries": 0,
+      "wall_mapping": {
+        "assembly": "extwall_Ws",
+        "room": "living",
+        "boundary": "W",
+        "area_m2": 10.7316,
+        "outer_surface_id": 12,
+        "inner_surface_id": 13,
+        "first_cell": 487,
+        "last_cell": 566,
+        "BL1_left_cell": 518,
+        "BL1_right_cell": 519,
+        "BL1_depth_m": 0.09,
+        "flux_sign": "outside to room positive"
+      },
+      "file": "N2_replay_60min.csv",
+      "sha256": "f4d52ad7e004bcd1d3f490953684053932f60fe8e3eea71d60f95dc7359f8876"
+    },
+    "O5": {
+      "intervals": 2,
+      "blind_switches": 0,
+      "heater_kWh": 16.004311267892035,
+      "phase_heater_kWh": {
+        "initialization": 16.004311267892035
+      },
+      "final_air_C": [
+        29.109502869237815,
+        29.28491307185385,
+        26.3604086305441,
+        28.983939584991163,
+        27.21169832867264,
+        28.89743420135028,
+        28.71335964792803
+      ],
+      "max_integrated_energy_J": 5.560694262385368e-06,
+      "max_surface_W": 2.7502007338142676e-09,
+      "max_instant_energy_W": 1.5249497664626688e-08,
+      "max_heater_ledger_W": 9.094947017729282e-13,
+      "max_wall_residual_J_m2": 2.183551259804517e-07,
+      "probe_jacobian_max_abs_delta": 1.2237210810644994e-10,
+      "steady_probe_max_abs_delta": 7.706280058528137e-11,
+      "retries": 0,
+      "wall_mapping": {
+        "assembly": "extwall_Ws",
+        "room": "living",
+        "boundary": "W",
+        "area_m2": 10.7316,
+        "outer_surface_id": 12,
+        "inner_surface_id": 13,
+        "first_cell": 487,
+        "last_cell": 566,
+        "BL1_left_cell": 518,
+        "BL1_right_cell": 519,
+        "BL1_depth_m": 0.09,
+        "flux_sign": "outside to room positive"
+      },
+      "file": "O5_replay_60min.csv",
+      "sha256": "53c8a3ad4e5eee83183591d88bb81e1a4a9e79d98a58946156da36fa250a7730"
+    }
+  },
+  "baseline_comparisons": {
+    "N2": {
+      "all": {
+        "hours": 2,
+        "air_mean_max_K": 9.098267039320262e-06,
+        "air_mean_rms_K": 3.005316774410177e-06,
+        "air_endpoint_max_K": 1.7678884773886239e-06,
+        "surface_endpoint_max_K": 9.855483085630112e-06,
+        "base_heating_kWh": 16.032209255326382,
+        "other_heating_kWh": 16.032211747351194,
+        "heating_delta_kWh": 2.492024812283944e-06,
+        "heating_relative_delta": 1.5543861642768475e-07
+      },
+      "initialization": {
+        "hours": 2,
+        "air_mean_max_K": 9.098267039320262e-06,
+        "air_mean_rms_K": 3.005316774410177e-06,
+        "air_endpoint_max_K": 1.7678884773886239e-06,
+        "surface_endpoint_max_K": 9.855483085630112e-06,
+        "base_heating_kWh": 16.032209255326382,
+        "other_heating_kWh": 16.032211747351194,
+        "heating_delta_kWh": 2.492024812283944e-06,
+        "heating_relative_delta": 1.5543861642768475e-07
+      }
+    },
+    "O5": {
+      "all": {
+        "hours": 2,
+        "air_mean_max_K": 6.677819040845634e-06,
+        "air_mean_rms_K": 2.836405774813992e-06,
+        "air_endpoint_max_K": 1.4870512927700474e-06,
+        "surface_endpoint_max_K": 3.561753453595884e-05,
+        "base_heating_kWh": 16.004313805321512,
+        "other_heating_kWh": 16.004311267892035,
+        "heating_delta_kWh": -2.5374294772007033e-06,
+        "heating_relative_delta": 1.5854662126519074e-07
+      },
+      "initialization": {
+        "hours": 2,
+        "air_mean_max_K": 6.677819040845634e-06,
+        "air_mean_rms_K": 2.836405774813992e-06,
+        "air_endpoint_max_K": 1.4870512927700474e-06,
+        "surface_endpoint_max_K": 3.561753453595884e-05,
+        "base_heating_kWh": 16.004313805321512,
+        "other_heating_kWh": 16.004311267892035,
+        "heating_delta_kWh": -2.5374294772007033e-06,
+        "heating_relative_delta": 1.5854662126519074e-07
+      }
+    }
+  },
+  "smoke_ROLBS": {
+    "N2": {
+      "interval_end": "2013-08-30T01:00:00+01:00",
+      "blind": "down",
+      "heater_max_delta_W": 5.551115123125783e-17,
+      "wall_residual_J_m2": -2.7203350327908993e-07
+    },
+    "O5": {
+      "interval_end": "2013-08-30T01:00:00+01:00",
+      "blind": "up",
+      "heater_max_delta_W": 1.7763568394002505e-15,
+      "wall_residual_J_m2": -3.0995579436421394e-07
+    }
+  },
+  "metrics": {
+    "N2": {
+      "initialization": {
+        "intervals": 2,
+        "metrics": {
+          "wall_outer_mean_C": {
+            "samples": 2,
+            "predicted_mean": 9.768398941236754,
+            "observed_mean": 6.9880655,
+            "bias": 2.7803334412367544,
+            "MAE": 2.7803334412367544,
+            "RMSE": 2.9825487673205866,
+            "p95_abs": 3.7518929685117284,
+            "max_abs": 3.8598440270978367
+          },
+          "wall_inner_mean_C": {
+            "samples": 2,
+            "predicted_mean": 21.872916520098418,
+            "observed_mean": 29.436971,
+            "bias": -7.564054479901582,
+            "MAE": 7.564054479901582,
+            "RMSE": 7.588626728379466,
+            "p95_abs": 8.113228143401923,
+            "max_abs": 8.174247439346406
+          },
+          "wall_BL1_mean_C": {
+            "samples": 2,
+            "predicted_mean": 19.79544462138803,
+            "observed_mean": 22.945698,
+            "bias": -3.1502533786119695,
+            "MAE": 3.1502533786119695,
+            "RMSE": 3.151006722717432,
+            "p95_abs": 3.212262119084589,
+            "max_abs": 3.219151979137102
+          },
+          "wall_inner_inward_mean_W_m2": {
+            "samples": 2,
+            "predicted_mean": -16.17694395084533,
+            "observed_mean": -5.543877,
+            "bias": -10.633066950845333,
+            "MAE": 10.633066950845333,
+            "RMSE": 10.662450305691705,
+            "p95_abs": 11.344996954111496,
+            "max_abs": 11.424100287807736
+          },
+          "wall_BL1_inward_mean_W_m2": {
+            "samples": 2,
+            "predicted_mean": -3.3540939738284257,
+            "observed_mean": -8.323015999999999,
+            "bias": 4.968922026171574,
+            "MAE": 4.968922026171574,
+            "RMSE": 5.187078264107995,
+            "p95_abs": 6.308560709102518,
+            "max_abs": 6.457409451650401
+          },
+          "inner_flux_opposite_sign": {
+            "samples": 2,
+            "predicted_mean": 16.17694395084533,
+            "observed_mean": -5.543877,
+            "bias": 21.72082095084533,
+            "MAE": 21.72082095084533,
+            "RMSE": 21.7374045686409,
+            "p95_abs": 22.484864554111493,
+            "max_abs": 22.569758287807733
+          },
+          "BL1_flux_opposite_sign": {
+            "samples": 2,
+            "predicted_mean": 3.3540939738284257,
+            "observed_mean": -8.323015999999999,
+            "bias": 11.677109973828426,
+            "MAE": 11.677109973828426,
+            "RMSE": 11.796163910222308,
+            "p95_abs": 13.181641256759372,
+            "max_abs": 13.348811399307255
+          }
+        }
+      }
+    },
+    "O5": {
+      "initialization": {
+        "intervals": 2,
+        "metrics": {
+          "wall_outer_mean_C": {
+            "samples": 2,
+            "predicted_mean": 9.768398894697459,
+            "observed_mean": 6.9938994999999995,
+            "bias": 2.7744993946974597,
+            "MAE": 2.7744993946974597,
+            "RMSE": 2.9618746624318053,
+            "p95_abs": 3.7075761579227318,
+            "max_abs": 3.811251353836651
+          },
+          "wall_inner_mean_C": {
+            "samples": 2,
+            "predicted_mean": 21.888857621338968,
+            "observed_mean": 29.6204775,
+            "bias": -7.731619878661032,
+            "MAE": 7.731619878661032,
+            "RMSE": 7.755850148003563,
+            "p95_abs": 8.282950189678099,
+            "max_abs": 8.344209113124439
+          },
+          "wall_BL1_mean_C": {
+            "samples": 2,
+            "predicted_mean": 19.79544462427883,
+            "observed_mean": 23.4944315,
+            "bias": -3.6989868757211717,
+            "MAE": 3.6989868757211717,
+            "RMSE": 3.6997056803707444,
+            "p95_abs": 3.7646203567667667,
+            "max_abs": 3.7719129657718327
+          },
+          "wall_inner_inward_mean_W_m2": {
+            "samples": 2,
+            "predicted_mean": -16.312869230032042,
+            "observed_mean": -6.300860500000001,
+            "bias": -10.01200873003204,
+            "MAE": 10.01200873003204,
+            "RMSE": 10.04121695674082,
+            "p95_abs": 10.70079935228403,
+            "max_abs": 10.777331643645361
+          },
+          "wall_BL1_inward_mean_W_m2": {
+            "samples": 2,
+            "predicted_mean": -3.3540939937252205,
+            "observed_mean": -7.3677415,
+            "bias": 4.013647506274779,
+            "MAE": 4.013647506274779,
+            "RMSE": 4.278870283446608,
+            "p95_abs": 5.348370445438082,
+            "max_abs": 5.496672994234005
+          },
+          "inner_flux_opposite_sign": {
+            "samples": 2,
+            "predicted_mean": 16.312869230032042,
+            "observed_mean": -6.300860500000001,
+            "bias": 22.61372973003204,
+            "MAE": 22.61372973003204,
+            "RMSE": 22.631569813124628,
+            "p95_abs": 23.42231845228403,
+            "max_abs": 23.512161643645364
+          },
+          "BL1_flux_opposite_sign": {
+            "samples": 2,
+            "predicted_mean": 3.3540939937252205,
+            "observed_mean": -7.3677415,
+            "bias": 10.721835493725221,
+            "MAE": 10.721835493725221,
+            "RMSE": 10.852217762536997,
+            "p95_abs": 12.231281732888522,
+            "max_abs": 12.398997981684445
+          }
+        }
+      }
+    }
+  },
+  "notes": [
+    "Point observations compared with area-uniform west-south living-room patch; exact sensor position not resolved. Both flux channels and signs provisional.",
+    "Interval averages integrated as six passive states; no measured surface or embedded temperatures consumed in simulation. Original hourly baseline preserved.",
+    "Only the hourly 16-cell mesh is qualified for building temperature outputs; local flux discretization uncertainty remains. Initialization and reinitialization diagnostic. No empirical acceptance criteria or parameter fitting."
+  ]
+}

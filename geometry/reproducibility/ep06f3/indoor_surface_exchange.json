@@ -1,0 +1,238 @@
+{
+  "status": "PASS_controlled_indoor_surface_exchange_not_building_validation",
+  "scope": "Civilian indoor sensible heat exchange, prescribed effective surface films, hypothetical walls",
+  "cells_per_layer": 16,
+  "cases": {
+    "homogeneous_low": {
+      "steady_indoor_surface_C": 18.95063644830798,
+      "steady_flux_W_m2": 8.072027320707868,
+      "intervals": [
+        {
+          "duration_h": 6,
+          "indoor_air_C": 17.0,
+          "outdoor_air_C": 0.0,
+          "indoor_effective_R_m2K_W": 0.25,
+          "indoor_flux_start_W_m2": -4.24853688712599,
+          "indoor_flux_end_W_m2": 4.799611114218022,
+          "indoor_surface_start_C": 18.0621342217815,
+          "indoor_surface_end_C": 15.800097221445494,
+          "indoor_energy_into_wall_J_m2": 65426.94428086362,
+          "outdoor_energy_into_wall_J_m2": -173705.00481609863,
+          "storage_change_J_m2": -108278.06053523591,
+          "energy_residual_J_m2": 9.022187441587448e-10,
+          "reference_temperature_error_K": 4.796163466380676e-13,
+          "reference_boundary_energy_error_J_m2": 5.537003744393587e-09
+        },
+        {
+          "duration_h": 8,
+          "indoor_air_C": 20.0,
+          "outdoor_air_C": 0.0,
+          "indoor_effective_R_m2K_W": 0.08,
+          "indoor_flux_start_W_m2": 29.88539648080302,
+          "indoor_flux_end_W_m2": 8.954285452840505,
+          "indoor_surface_start_C": 17.60916828153576,
+          "indoor_surface_end_C": 19.28365716377276,
+          "indoor_energy_into_wall_J_m2": 313213.08097191557,
+          "outdoor_energy_into_wall_J_m2": -221383.04679539165,
+          "storage_change_J_m2": 91830.03417652246,
+          "energy_residual_J_m2": 1.4551915228366852e-09,
+          "reference_temperature_error_K": 6.927791673660977e-13,
+          "reference_boundary_energy_error_J_m2": 2.019805833697319e-08
+        },
+        {
+          "duration_h": 10,
+          "indoor_air_C": 20.0,
+          "outdoor_air_C": 0.0,
+          "indoor_effective_R_m2K_W": 0.13,
+          "indoor_flux_start_W_m2": 6.7391434759246795,
+          "indoor_flux_end_W_m2": 8.166973077318483,
+          "indoor_surface_start_C": 19.12391134812979,
+          "indoor_surface_end_C": 18.938293499948596,
+          "indoor_energy_into_wall_J_m2": 292602.9066968443,
+          "outdoor_energy_into_wall_J_m2": -282607.2125544336,
+          "storage_change_J_m2": 9995.69414241024,
+          "energy_residual_J_m2": 4.656612873077393e-10,
+          "reference_temperature_error_K": 9.237055564881302e-13,
+          "reference_boundary_energy_error_J_m2": 2.805609256029129e-08
+        }
+      ],
+      "total_indoor_energy_kWh_m2": 0.18645636998600654,
+      "total_storage_change_J_m2": -6452.332216303218
+    },
+    "homogeneous_cast": {
+      "steady_indoor_surface_C": 17.29018102029621,
+      "steady_flux_W_m2": 20.844761382336834,
+      "intervals": [
+        {
+          "duration_h": 6,
+          "indoor_air_C": 17.0,
+          "outdoor_air_C": 0.0,
+          "indoor_effective_R_m2K_W": 0.25,
+          "indoor_flux_start_W_m2": 0.8158165293111153,
+          "indoor_flux_end_W_m2": 10.59583229580163,
+          "indoor_surface_start_C": 16.79604586767222,
+          "indoor_surface_end_C": 14.351041926049593,
+          "indoor_energy_into_wall_J_m2": 170093.56962062677,
+          "outdoor_energy_into_wall_J_m2": -449223.4634045777,
+          "storage_change_J_m2": -279129.8937839486,
+          "energy_residual_J_m2": 2.3283064365386963e-09,
+          "reference_temperature_error_K": 7.016609515630989e-13,
+          "reference_boundary_energy_error_J_m2": 1.1583324521780014e-08
+        },
+        {
+          "duration_h": 8,
+          "indoor_air_C": 20.0,
+          "outdoor_air_C": 0.0,
+          "indoor_effective_R_m2K_W": 0.08,
+          "indoor_flux_start_W_m2": 56.466121832163296,
+          "indoor_flux_end_W_m2": 24.74874538091465,
+          "indoor_surface_start_C": 15.482710253426937,
+          "indoor_surface_end_C": 18.02010036952683,
+          "indoor_energy_into_wall_J_m2": 849275.4864265912,
+          "outdoor_energy_into_wall_J_m2": -576723.1446328312,
+          "storage_change_J_m2": 272552.34179376217,
+          "energy_residual_J_m2": 2.2118911147117615e-09,
+          "reference_temperature_error_K": 8.455458555545192e-13,
+          "reference_boundary_energy_error_J_m2": 5.168840289115906e-08
+        },
+        {
+          "duration_h": 10,
+          "indoor_air_C": 20.0,
+          "outdoor_air_C": 0.0,
+          "indoor_effective_R_m2K_W": 0.13,
+          "indoor_flux_start_W_m2": 16.74830025565087,
+          "indoor_flux_end_W_m2": 20.88015282704829,
+          "indoor_surface_start_C": 17.822720966765388,
+          "indoor_surface_end_C": 17.285580132483723,
+          "indoor_energy_into_wall_J_m2": 734351.8325914583,
+          "outdoor_energy_into_wall_J_m2": -734339.9944822122,
+          "storage_change_J_m2": 11.83810924424688,
+          "energy_residual_J_m2": 1.8590071704238653e-09,
+          "reference_temperature_error_K": 7.86926079854311e-13,
+          "reference_boundary_energy_error_J_m2": 6.51925802230835e-08
+        }
+      ],
+      "total_indoor_energy_kWh_m2": 0.48714469128852117,
+      "total_storage_change_J_m2": -6565.713880942204
+    },
+    "external_insulation": {
+      "steady_indoor_surface_C": 18.96000000000001,
+      "steady_flux_W_m2": 7.99999999999992,
+      "intervals": [
+        {
+          "duration_h": 6,
+          "indoor_air_C": 17.0,
+          "outdoor_air_C": 0.0,
+          "indoor_effective_R_m2K_W": 0.25,
+          "indoor_flux_start_W_m2": -6.678238681193283,
+          "indoor_flux_end_W_m2": 0.6230007272725804,
+          "indoor_surface_start_C": 18.66955967029832,
+          "indoor_surface_end_C": 16.844249818181854,
+          "indoor_energy_into_wall_J_m2": -29076.012366422256,
+          "outdoor_energy_into_wall_J_m2": -172563.72993977187,
+          "storage_change_J_m2": -201639.74230620387,
+          "energy_residual_J_m2": 9.74978320300579e-09,
+          "reference_temperature_error_K": 2.6645352591003757e-13,
+          "reference_boundary_energy_error_J_m2": 5.158653948456049e-09
+        },
+        {
+          "duration_h": 8,
+          "indoor_air_C": 20.0,
+          "outdoor_air_C": 0.0,
+          "indoor_effective_R_m2K_W": 0.08,
+          "indoor_flux_start_W_m2": 31.748356116865626,
+          "indoor_flux_end_W_m2": 10.132014804918605,
+          "indoor_surface_start_C": 17.46013151065075,
+          "indoor_surface_end_C": 19.18943881560651,
+          "indoor_energy_into_wall_J_m2": 376072.9285801631,
+          "outdoor_energy_into_wall_J_m2": -226143.6670784563,
+          "storage_change_J_m2": 149929.26150171523,
+          "energy_residual_J_m2": 8.41100700199604e-09,
+          "reference_temperature_error_K": 1.1617373729677638e-12,
+          "reference_boundary_energy_error_J_m2": 5.640322342514992e-08
+        },
+        {
+          "duration_h": 10,
+          "indoor_air_C": 20.0,
+          "outdoor_air_C": 0.0,
+          "indoor_effective_R_m2K_W": 0.13,
+          "indoor_flux_start_W_m2": 6.749877005314656,
+          "indoor_flux_end_W_m2": 8.360623380848168,
+          "indoor_surface_start_C": 19.122515989309093,
+          "indoor_surface_end_C": 18.91311896048974,
+          "indoor_energy_into_wall_J_m2": 296627.4822146467,
+          "outdoor_energy_into_wall_J_m2": -283156.52609437215,
+          "storage_change_J_m2": 13470.956120279941,
+          "energy_residual_J_m2": 5.387846613302827e-09,
+          "reference_temperature_error_K": 1.3820056210533949e-12,
+          "reference_boundary_energy_error_J_m2": 1.0506482794880867e-07
+        }
+      ],
+      "total_indoor_energy_kWh_m2": 0.17878455511899652,
+      "total_storage_change_J_m2": -38239.52468420871
+    },
+    "internal_insulation": {
+      "steady_indoor_surface_C": 18.959999999999997,
+      "steady_flux_W_m2": 8.000000000000014,
+      "intervals": [
+        {
+          "duration_h": 6,
+          "indoor_air_C": 17.0,
+          "outdoor_air_C": 0.0,
+          "indoor_effective_R_m2K_W": 0.25,
+          "indoor_flux_start_W_m2": -5.068213068691328,
+          "indoor_flux_end_W_m2": 6.191865389961313,
+          "indoor_surface_start_C": 18.267053267172834,
+          "indoor_surface_end_C": 15.452033652509671,
+          "indoor_energy_into_wall_J_m2": 130217.40379837583,
+          "outdoor_energy_into_wall_J_m2": -172273.78239923582,
+          "storage_change_J_m2": -42056.37860085436,
+          "energy_residual_J_m2": 5.624315235763788e-09,
+          "reference_temperature_error_K": 5.284661597215745e-13,
+          "reference_boundary_energy_error_J_m2": 5.122274160385132e-09
+        },
+        {
+          "duration_h": 8,
+          "indoor_air_C": 20.0,
+          "outdoor_air_C": 0.0,
+          "indoor_effective_R_m2K_W": 0.08,
+          "indoor_flux_start_W_m2": 36.65686127984242,
+          "indoor_flux_end_W_m2": 8.27393971797062,
+          "indoor_surface_start_C": 17.067451097612608,
+          "indoor_surface_end_C": 19.33808482256235,
+          "indoor_energy_into_wall_J_m2": 242049.96704999,
+          "outdoor_energy_into_wall_J_m2": -222775.3610911614,
+          "storage_change_J_m2": 19274.605958827917,
+          "energy_residual_J_m2": 6.693881005048752e-10,
+          "reference_temperature_error_K": 4.156675004196586e-13,
+          "reference_boundary_energy_error_J_m2": 3.899913281202316e-09
+        },
+        {
+          "duration_h": 10,
+          "indoor_air_C": 20.0,
+          "outdoor_air_C": 0.0,
+          "indoor_effective_R_m2K_W": 0.13,
+          "indoor_flux_start_W_m2": 6.013613713655178,
+          "indoor_flux_end_W_m2": 8.034019839936722,
+          "indoor_surface_start_C": 19.21823021722483,
+          "indoor_surface_end_C": 18.955577420808225,
+          "indoor_energy_into_wall_J_m2": 289357.77573028253,
+          "outdoor_energy_into_wall_J_m2": -279711.1681425371,
+          "storage_change_J_m2": 9646.607587746064,
+          "energy_residual_J_m2": 6.511982064694166e-10,
+          "reference_temperature_error_K": 6.492584248007915e-13,
+          "reference_boundary_energy_error_J_m2": 3.2421667128801346e-08
+        }
+      ],
+      "total_indoor_energy_kWh_m2": 0.18378476293851342,
+      "total_storage_change_J_m2": -13135.16505428038
+    }
+  },
+  "limitations": [
+    "Combined fixed film resistances are illustrative; not measured or a convection correlation.",
+    "Massless interfaces, one-dimensional sensible conduction, no coupled air balance, moisture, solar or radiative exchange.",
+    "Adaptive reference solves the same discrete spatial model, not an independent continuum transient or experimental validation.",
+    "No change to the qualified whole-building model."
+  ],
+  "wall_report_sha256": "8be97a875a66109f3514927e8ca642f9892e70b728b4b04c470c72b1515779e7"
+}

@@ -1,0 +1,1 @@
+{"FileVersion":3,"Version":1,"VersionName":"0.1.0","FriendlyName":"ThermoScene Live IR","Description":"Local building thermography laboratory receiver","Category":"ThermoScene","EnabledByDefault":true,"CanContainContent":false,"Modules":[{"Name":"ThermoSceneLiveIR","Type":"Runtime","LoadingPhase":"Default","PlatformAllowList":["Win64"]}]}
