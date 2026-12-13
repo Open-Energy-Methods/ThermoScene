@@ -1,10 +1,13 @@
 # Changelog
 
-## Unreleased — v0.2.0 research candidate
+## 0.2.0-rc1 — research candidate
 
 - Reorganize the project overview around civilian building thermodynamics and experimental thermography.
 - Document EP07–EP11 development-workspace evidence, remaining empirical errors and release gates.
-- Preserve the original public baseline. Later source import and fresh-clone verification are pending; no new version or tag is released.
+- Consolidate building solvers, frozen fixtures, audit reports, spectral LWIR and native Unreal plugin source, and the independent P1 laboratory.
+- Record 271 passing Python tests and one optional skip from an independent local Windows checkout; verify 210 selected file digests.
+- Add benchmark figure, reproduction guide and third-party notices. Original data archives and new Unreal binary assets remain external.
+- Candidate scope: full empirical replay, fresh native Unreal build and radiometric calibration remain outstanding.
 
 ## 0.1.3-rc1
 

@@ -1,12 +1,12 @@
 # Research candidate — reproduction guide
 
-**Status:** source consolidation, not a released or independently qualified digital twin.
+**Status:** source-only research candidate. Independent Windows checkout regression passed using the existing Python environment; full empirical replay and native Unreal rebuild remain unverified.
 
 ## Core software
 
 Install Python 3.10 or 3.11 in a separate environment, then `python -m pip install -r requirements.txt` and `python -m pytest -q`. The original baseline and building regressions must pass together. The original EP06 evidence archive is optional for the archived-evidence integration test; its absence is reported as a skip. Do not waive failed tests.
 
-The six frozen FZK fixtures used by the building suite are listed in `docs/research/FROZEN_INPUTS.json`. Preserve their exact bytes (including BOM and line endings). The network contract's normalized content digest and BIM byte digest are also enforced by `thermoscene.building_reproduction.preflight`. Data redistribution and attribution must be resolved before publication. Raw benchmark observations and weather archives remain external inputs; generated prediction caches are not distributed. The original full EnergyPlus output archive is not included.
+The six frozen FZK fixtures used by the building suite are listed in `docs/research/FROZEN_INPUTS.json`. Preserve their exact bytes (including BOM and line endings). The network contract's normalized content digest and BIM byte digest are also enforced by `thermoscene.building_reproduction.preflight`. See [third-party notices](THIRD_PARTY_NOTICES.md) for source terms and exclusions. Raw benchmark observations and weather archives remain external inputs; generated prediction caches are not distributed. The original full EnergyPlus output archive is not included.
 
 ## Research workflows
 

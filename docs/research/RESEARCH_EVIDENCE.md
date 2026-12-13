@@ -2,7 +2,7 @@
 
 **Status date:** 2026-12-12  
 **Scope:** civilian building energy analysis and experimental thermography  
-**Evidence status:** development-workspace observations; the release-review branch does not yet contain all later source or original audit artifacts.
+**Evidence status:** development-workspace observations with selected source and audit artifacts consolidated; core Python regressions and selected byte integrity verified in an independent checkout. The later hardware, empirical replay and Unreal observations have not all been repeated there.
 
 ## Evidence classes
 
@@ -25,9 +25,9 @@ RMSE is equal-room weighted; heating error is (predicted − observed) / observe
 
 G4 hourly and native refinement reports pass analyst-selected same-input numerical screens. This does not resolve the heating deficit. In addition, hourly versus native forcing leads to maximum exposed-surface endpoint differences of approximately 13.12 K (N2) and 19.22 K (O5); these are model-to-model differences, not errors against a surface sensor.
 
-Evidence to import: `validation/annex58/experiment1/audit/Annex58_EP07G4A_consolidated.json`, `Annex58_EP07G4_10min_numerical.json`, `Annex58_EP07G4_60min_numerical.json`, and the G3B scoring reports. The source supplementary archive is not needed in Git history.
+Included audit evidence: `validation/annex58/experiment1/audit/Annex58_EP07G4A_consolidated.json`, `Annex58_EP07G4_10min_numerical.json`, `Annex58_EP07G4_60min_numerical.json`, and the G3B scoring reports. The source supplementary archive is not needed in Git history.
 
-Dataset: Paul Strachan and Ingo Heusler, IEA EBC Annex 58 Twin Houses Experiment 1, [DOI 10.15129/8a86bbbb-7be8-4a87-be76-0372985ea228](https://doi.org/10.15129/8a86bbbb-7be8-4a87-be76-0372985ea228). Consult the original record for attribution and reuse terms.
+Dataset: Strachan, P. (Creator), 2015, *Twin Houses Empirical Dataset: Experiment 1*, University of Strathclyde, [DOI 10.15129/8a86bbbb-7be8-4a87-be76-0372985ea228](https://doi.org/10.15129/8a86bbbb-7be8-4a87-be76-0372985ea228), CC BY 4.0. See [third-party notices](THIRD_PARTY_NOTICES.md) for attribution and adaptations.
 
 ## EP08 — IFC-derived building thermal network
 
@@ -35,7 +35,7 @@ FZK-Haus provides a separate geometric case, not the Annex 58 houses. The candid
 
 The final graded N32→N64 comparison yielded maximum room-air endpoint difference about 0.00386 K, surface difference 0.06469 K and heating-energy difference 0.0189%. These are discretization sensitivity metrics, not measurement errors. Uniform-grid and earlier graded-grid failures are retained in the development history.
 
-Geometry source: KIT / Institute for Automation and Applied Informatics, [KIT IFC examples](https://www.ifcwiki.org/index.php?title=KIT_IFC_Examples), AC20-FZK-Haus.ifc. Confirm distribution terms before shipping the original IFC or its derived engine assets; preserve attribution and source digest.
+Geometry source: KIT / Institute for Automation and Applied Informatics, [KIT IFC examples](https://www.ifcwiki.org/index.php?title=KIT_IFC_Examples), AC20-FZK-Haus.ifc. KIT publishes the model for unrestricted use and requests attribution. Original IFC and new derived engine assets are excluded from this candidate; preserve the attribution and source digest.
 
 ## EP09–EP10 — spectral camera and Unreal playback
 

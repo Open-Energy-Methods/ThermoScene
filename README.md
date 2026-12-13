@@ -4,7 +4,7 @@
 
 ThermoScene is an independent, AI-assisted engineering research project investigating the relationship between transient heat transfer, surface temperature and long-wave infrared (LWIR) observations. Its civilian applications are building-envelope analysis, energy modelling and controlled heat-transfer experiments.
 
-> **Development status — 12 December 2026:** this branch is a release-review candidate. The existing public synthetic solver and demonstrator are reproducible from this checkout. The later building and measurement milestones described below were executed in a separate Windows development workspace; their source and evidence must be imported and verified before the v0.2.0 candidate is released.
+> **v0.2.0-rc1 research candidate — 12 December 2026:** selected building and thermography source, frozen reference inputs and compact audit evidence are consolidated. The independent Windows checkout of `a748e61` passed 271 Python tests (one optional evidence test skipped), and all 210 selected source/reference byte hashes matched. Full empirical replay, fresh-checkout native Unreal builds and radiometric calibration remain outstanding. This is a source-only research candidate, not a production digital twin. See [qualification record](docs/research/WINDOWS_REGRESSION_2026-12-12.md).
 
 ![Synthetic building-envelope thermal simulation](results/figures/building_frames.png)
 
@@ -39,9 +39,9 @@ The simulated and experimental paths remain separate. The planned comparison doe
 
 Detailed interpretation, provenance and outstanding checks: [Research evidence](docs/research/RESEARCH_EVIDENCE.md) · [Release qualification](docs/research/RELEASE_QUALIFICATION.md).
 
-## Run the released baseline
+## Run the software
 
-Python 3.11+ and a C++17 compiler:
+Python 3.10 (tested on Windows) or a compatible newer environment, and a C++17 compiler for the separate C++ baseline:
 
 ```sh
 python -m pip install -r requirements.txt
@@ -90,4 +90,4 @@ The [original README at the baseline commit](https://github.com/Open-Energy-Meth
 
 ## License and citation
 
-Project-owned code is licensed under [MIT](LICENSE). Third-party geometry, benchmark observations, tools and Unreal assets retain their own terms. Cite the software using [CITATION.cff](CITATION.cff); cite the underlying benchmark and geometry separately (see the research evidence).
+Project-owned code is licensed under [MIT](LICENSE). Third-party geometry, benchmark observations, tools and Unreal assets retain their own terms. Cite the software using [CITATION.cff](CITATION.cff); cite the underlying benchmark and geometry separately (see [third-party notices](docs/research/THIRD_PARTY_NOTICES.md)).
